@@ -1,0 +1,360 @@
+{
+  "version": 2,
+  "name": "bathroom-remodeling-website",
+  "installCommand": "pnpm install --no-frozen-lockfile",
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).avif",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "crons": [],
+  "redirects": [
+    {
+      "source": "/remodeling-gilbert-az/",
+      "destination": "/bathroom-remodeling-gilbert-az/",
+      "permanent": true
+    },
+    {
+      "source": "/remodeling-mesa-az/",
+      "destination": "/bathroom-remodeling-mesa-az/",
+      "permanent": true
+    },
+    {
+      "source": "/remodeling-tempe-az/",
+      "destination": "/bathroom-remodeling-tempe-az/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-we-use-schluter-kerdi-waterproofing-chandler/",
+      "destination": "/blog/schluter-kerdi-vs-redgard-arizona/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-financing/",
+      "destination": "/financing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/walk-in-shower-cost-chandler-az-2026-price-guide/",
+      "destination": "/blog/walk-in-shower-cost-chandler-az/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chandler-hard-water-bathroom-tile-grout-solutions/",
+      "destination": "/blog/chandler-az-hard-water-bathroom-tile/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/small-bathroom-remodel-ideas-chandler-az/",
+      "destination": "/blog/small-bathroom-layout-ideas-chandler/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/adu-casita-construction-guide-arizona/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/garage-conversions-chandler-az-guide/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bathroom-remodel-cost-chandler-az-2025/",
+      "destination": "/blog/bathroom-remodel-cost-chandler-az-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-bathroom-design-trends-chandler-arizona/",
+      "destination": "/blog/2026-bathroom-design-trends-chandler-arizona/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/ocotillo/",
+      "destination": "/bathroom-remodeling-ocotillo/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/sun-lakes/",
+      "destination": "/bathroom-remodeling-sun-lakes/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/downtown-chandler/",
+      "destination": "/bathroom-remodeling-downtown-chandler/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/fulton-ranch/",
+      "destination": "/bathroom-remodeling-fulton-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/cooper-commons/",
+      "destination": "/bathroom-remodeling-cooper-commons/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/fox-crossing/",
+      "destination": "/bathroom-remodeling-cooper-commons/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/chandler-heights/",
+      "destination": "/bathroom-remodeling-chandler-heights/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/andersen-springs/",
+      "destination": "/bathroom-remodeling-andersen-springs/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/layton-lakes/",
+      "destination": "/bathroom-remodeling-layton-lakes/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/the-islands/",
+      "destination": "/bathroom-remodeling-the-islands/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodeling-areas/pecos-ranch/",
+      "destination": "/bathroom-remodeling-pecos-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-ocotillo/",
+      "destination": "/bathroom-remodeling-ocotillo/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-fulton-ranch/",
+      "destination": "/bathroom-remodeling-fulton-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-chandler-heights/",
+      "destination": "/bathroom-remodeling-chandler-heights/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-layton-lakes/",
+      "destination": "/bathroom-remodeling-layton-lakes/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-andersen-springs/",
+      "destination": "/bathroom-remodeling-andersen-springs/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-pecos-ranch/",
+      "destination": "/bathroom-remodeling-pecos-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-downtown-chandler/",
+      "destination": "/bathroom-remodeling-downtown-chandler/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-the-islands/",
+      "destination": "/bathroom-remodeling-the-islands/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-ocotillo-85248/",
+      "destination": "/bathroom-remodeling-ocotillo/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-fulton-ranch-85248/",
+      "destination": "/bathroom-remodeling-fulton-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-arden-park-85248/",
+      "destination": "/chandler-az-arden-park/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-circle-g-85249/",
+      "destination": "/chandler-az-circle-g/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-riggs-ranch-85249/",
+      "destination": "/chandler-az-riggs-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-sun-groves-85249/",
+      "destination": "/chandler-az-sun-groves/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-chandler-heights-85249/",
+      "destination": "/bathroom-remodeling-chandler-heights/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-layton-lakes-85249/",
+      "destination": "/bathroom-remodeling-layton-lakes/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-warner-ranch-85224/",
+      "destination": "/chandler-az-warner-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-dobson-place-85224/",
+      "destination": "/chandler-az-dobson-place/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-copper-ridge-condominiums-85224/",
+      "destination": "/chandler-az-copper-ridge-condominiums/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-andersen-springs-85224/",
+      "destination": "/bathroom-remodeling-andersen-springs/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-pecos-ranch-85224/",
+      "destination": "/bathroom-remodeling-pecos-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-downtown-chandler-85225/",
+      "destination": "/bathroom-remodeling-downtown-chandler/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-clemente-ranch-85225/",
+      "destination": "/chandler-az-clemente-ranch/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-the-islands-85225/",
+      "destination": "/bathroom-remodeling-the-islands/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-kyrene-corridor-85226/",
+      "destination": "/chandler-az-kyrene-corridor/",
+      "permanent": true
+    },
+    {
+      "source": "/chandler-az-stellar-airpark-85226/",
+      "destination": "/chandler-az-stellar-airpark/",
+      "permanent": true
+    },
+    {
+      "source": "/walk-in-showers/",
+      "destination": "/shower-remodeling/",
+      "permanent": true
+    },
+    {
+      "source": "/shower-replacement/",
+      "destination": "/shower-remodeling/",
+      "permanent": true
+    },
+    {
+      "source": "/shower-bathtub-upgrade/",
+      "destination": "/shower-remodeling/",
+      "permanent": true
+    },
+    {
+      "source": "/tub-removal/",
+      "destination": "/tub-to-shower-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/handicap-accessible-bathroom-chandler/",
+      "destination": "/handicap-accessible-bathroom/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-remodel-cost-chandler/",
+      "destination": "/bathroom-remodeling-cost-chandler-az/",
+      "permanent": true
+    }
+  ]
+}
