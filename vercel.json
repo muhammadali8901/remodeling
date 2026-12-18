@@ -1,7 +1,7 @@
 {
   "version": 2,
   "name": "bathroom-remodeling-website",
-  "installCommand": "pnpm install --no-frozen-lockfile",
+  "installCommand": "npm install",
   "headers": [
     {
       "source": "/images/(.*)",
