@@ -54,7 +54,7 @@ export default function CabinetCountertopInstallationPage() {
   const serviceData = serviceContent["cabinet-countertop-installation"];
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Cabinet Countertop Installation", url: "https://arzhomeremodeling.com/cabinet-countertop-installation/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Cabinet Countertop Installation", url: "https://www.arzhomeremodeling.com/cabinet-countertop-installation/" } ]} />
       <ServiceSchema
         serviceName="Cabinet & Countertop Installation in Chandler, Arizona"
         serviceDescription="Professional cabinet and countertop installation in Chandler, Arizona. Granite, quartz, marble countertops and custom cabinetry with expert installation."

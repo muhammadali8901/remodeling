@@ -97,7 +97,7 @@ const otherServices = getRelatedServices("/master-bathroom-remodel/");
 export default function MasterBathPage() {
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Master Bathroom Remodel", url: "https://arzhomeremodeling.com/master-bathroom-remodel/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Master Bathroom Remodel", url: "https://www.arzhomeremodeling.com/master-bathroom-remodel/" } ]} />
       <ServiceSchema
         serviceName="Master Bathroom Remodel in Chandler, Arizona"
         serviceDescription="Full-scope master bathroom renovations in Chandler, AZ. Shower enclosures, vanity replacement, tile flooring, plumbing and lighting upgrades managed by one professional local team."

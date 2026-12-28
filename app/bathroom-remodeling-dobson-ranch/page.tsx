@@ -285,11 +285,11 @@ export default function DobsonRanchBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Dobson Ranch",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-dobson-ranch/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-dobson-ranch/",
           },
         ]}
       />

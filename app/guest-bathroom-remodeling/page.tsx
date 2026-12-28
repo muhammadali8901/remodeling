@@ -84,7 +84,7 @@ const otherServices = getRelatedServices("/guest-bathroom-remodeling/");
 export default function GuestBathPage() {
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Guest Bathroom Remodeling", url: "https://arzhomeremodeling.com/guest-bathroom-remodeling/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Guest Bathroom Remodeling", url: "https://www.arzhomeremodeling.com/guest-bathroom-remodeling/" } ]} />
       <ServiceSchema
         serviceName="Guest Bathroom Remodeling in Chandler, Arizona"
         serviceDescription="Professional guest bathroom and powder room remodeling in Chandler, Arizona. Custom vanities, space-saving layouts, and modern finishes."

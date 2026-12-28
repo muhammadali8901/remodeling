@@ -46,7 +46,7 @@ export default function BathroomRemodelingPage() {
   return (
     <>
       
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling", url: "https://arzhomeremodeling.com/bathroom-remodeling/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling", url: "https://www.arzhomeremodeling.com/bathroom-remodeling/" } ]} />
 <ServiceSchema
         serviceName="Bathroom Remodeling Services in Chandler, Arizona"
         serviceDescription="Comprehensive renovation services including custom showers, bathtub installation, vanity upgrades, tile work, flooring, and complete bathroom makeovers. Serving Chandler, Arizona and surrounding areas."

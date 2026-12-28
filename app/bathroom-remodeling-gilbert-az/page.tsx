@@ -320,11 +320,11 @@ export default function GilbertBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Gilbert AZ",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-gilbert-az/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-gilbert-az/",
           },
         ]}
       />

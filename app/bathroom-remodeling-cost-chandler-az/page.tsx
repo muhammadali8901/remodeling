@@ -62,7 +62,7 @@ const faqs = [
   {
     question: "How long does it take to get an estimate?",
     answer:
-      "We schedule a free in-home evaluation within 48 hours of your call. After the visit you receive a fixed, itemized written quote — the price you see is the price you pay, backed by our 2-year workmanship warranty. Call (662) 653-8071 to book your visit.",
+      "We schedule a free in-home evaluation within 48 hours of your call. After the visit you receive a fixed, itemized written quote — the price you see is the price you pay, backed by our 2-year workmanship warranty. Call (480) 806-1275 to book your visit.",
   },
   {
     question: "Is the free estimate really free?",
@@ -165,9 +165,9 @@ export default function CostPage() {
   return (
     <>
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://arzhomeremodeling.com/" },
-        { name: "Services", url: "https://arzhomeremodeling.com/services/" },
-        { name: "Bathroom Remodeling Cost Chandler", url: "https://arzhomeremodeling.com/bathroom-remodeling-cost-chandler-az/" }
+        { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+        { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
+        { name: "Bathroom Remodeling Cost Chandler", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-cost-chandler-az/" }
       ]} />
       <ServiceSchema
         serviceName="Bathroom Remodeling Cost Guide - Chandler, AZ"
@@ -344,8 +344,8 @@ export default function CostPage() {
                 <p className="font-semibold text-foreground mb-1">Call us</p>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   Call{" "}
-                  <a href="tel:+16626538071" className="text-primary hover:underline font-medium">
-                    (662) 653-8071
+                  <a href="tel:+14808061275" className="text-primary hover:underline font-medium">
+                    (480) 806-1275
                   </a>{" "}
                   and describe your bathroom. We give you a ballpark on the call and book your free
                   visit.
@@ -370,10 +370,10 @@ export default function CostPage() {
             </div>
             <div className="text-center">
               <a
-                href="tel:+16626538071"
+                href="tel:+14808061275"
                 className="inline-block bg-primary text-white px-8 py-3.5 rounded-lg hover:bg-primary/90 transition font-medium"
               >
-                Call (662) 653-8071 for Your Free Estimate
+                Call (480) 806-1275 for Your Free Estimate
               </a>
             </div>
           </div>

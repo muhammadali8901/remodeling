@@ -161,7 +161,7 @@ const neighborhoods = [
 export default function MaricopaPage() {
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling Maricopa Az", url: "https://arzhomeremodeling.com/bathroom-remodeling-maricopa-az/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling Maricopa Az", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-maricopa-az/" } ]} />
       <ServiceSchema
         serviceName="Bathroom Remodeling in Maricopa, Arizona"
         serviceDescription="expert bathroom remodeling contractor serving Maricopa, AZ. Specialized curbless tile walk-in showers, active-adult safety tub conversions, and complete bathroom renovations in Province and Rancho El Dorado."

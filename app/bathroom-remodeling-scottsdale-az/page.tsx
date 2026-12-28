@@ -52,7 +52,7 @@ const scottsdaleFaqs = [
   {
     question: "Do you work in North Scottsdale and DC Ranch?",
     answer:
-      "Yes. We serve Scottsdale across 85250, 85251, 85255, 85258, and 85260, including Old Town, Gainey Ranch, McCormick Ranch, DC Ranch, and North Scottsdale. Call (662) 653-8071 to confirm your neighborhood and book a free on-site evaluation."
+      "Yes. We serve Scottsdale across 85250, 85251, 85255, 85258, and 85260, including Old Town, Gainey Ranch, McCormick Ranch, DC Ranch, and North Scottsdale. Call (480) 806-1275 to confirm your neighborhood and book a free on-site evaluation."
   },
   {
     question: "How long does a Scottsdale master bathroom remodel take?",
@@ -65,7 +65,7 @@ export default function ScottsdalePage() {
   return (
     <>
       
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling Scottsdale Az", url: "https://arzhomeremodeling.com/bathroom-remodeling-scottsdale-az/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling Scottsdale Az", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-scottsdale-az/" } ]} />
 <ServiceSchema
         serviceName="Luxury Bathroom Remodeling in Scottsdale, Arizona"
         serviceDescription="expert bathroom remodeling team specializing in high-end renovations in Scottsdale, AZ. Custom showers, luxury master baths, and premium stone installation."

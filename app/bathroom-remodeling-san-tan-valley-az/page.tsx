@@ -161,7 +161,7 @@ const neighborhoods = [
 export default function SanTanValleyPage() {
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling San Tan Valley Az", url: "https://arzhomeremodeling.com/bathroom-remodeling-san-tan-valley-az/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling San Tan Valley Az", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-san-tan-valley-az/" } ]} />
       <ServiceSchema
         serviceName="Bathroom Remodeling in San Tan Valley, Arizona"
         serviceDescription="expert bathroom remodeling team serving San Tan Valley, AZ. High-end master suite overhauls, zero-threshold tile walk-in showers, and tub-to-shower conversions in Encanterra and Johnson Ranch."

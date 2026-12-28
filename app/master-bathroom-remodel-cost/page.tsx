@@ -123,9 +123,9 @@ export default function MasterBathroomRemodelCostPage() {
     <>
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
-          { name: "Master Bathroom Remodel Cost", url: "https://arzhomeremodeling.com/master-bathroom-remodel-cost/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
+          { name: "Master Bathroom Remodel Cost", url: "https://www.arzhomeremodeling.com/master-bathroom-remodel-cost/" },
         ]}
       />
       <ServiceSchema
@@ -168,7 +168,7 @@ export default function MasterBathroomRemodelCostPage() {
             <div className="flex items-start gap-3 bg-secondary border border-border rounded-xl p-5 mt-6">
               <Info className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
               <p className="text-sm text-muted-foreground">
-                We provide <strong className="text-foreground">free, itemized written bids</strong>. No estimates scribbled on a napkin. We detail every line item of labor and materials so you know exactly what you are paying for. Call us at <a href="tel:+16626538071" className="text-primary hover:underline font-medium">(662) 653-8071</a> to set up your consultation.
+                We provide <strong className="text-foreground">free, itemized written bids</strong>. No estimates scribbled on a napkin. We detail every line item of labor and materials so you know exactly what you are paying for. Call us at <a href="tel:+14808061275" className="text-primary hover:underline font-medium">(480) 806-1275</a> to set up your consultation.
               </p>
             </div>
           </div>

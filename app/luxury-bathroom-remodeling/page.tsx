@@ -85,7 +85,7 @@ const otherServices = getRelatedServices("/luxury-bathroom-remodeling/");
 export default function LuxuryPage() {
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Luxury Bathroom Remodeling", url: "https://arzhomeremodeling.com/luxury-bathroom-remodeling/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Luxury Bathroom Remodeling", url: "https://www.arzhomeremodeling.com/luxury-bathroom-remodeling/" } ]} />
       <ServiceSchema 
         serviceName="Luxury Bathroom Renovation in Chandler" 
         serviceDescription="Premium high end bathroom renovations in Chandler, AZ. Spa inspired master baths, custom tile, and luxury fixtures." 

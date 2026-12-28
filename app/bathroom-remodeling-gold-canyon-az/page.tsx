@@ -161,7 +161,7 @@ const neighborhoods = [
 export default function GoldCanyonPage() {
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling Gold Canyon Az", url: "https://arzhomeremodeling.com/bathroom-remodeling-gold-canyon-az/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Remodeling Gold Canyon Az", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-gold-canyon-az/" } ]} />
       <ServiceSchema
         serviceName="Bathroom Remodeling in Gold Canyon, Arizona"
         serviceDescription="expert bathroom remodeling contractor serving Gold Canyon, AZ. Specializing in luxury master suite renovations, zero-threshold tiled walk-in showers, and custom tile installations in Superstition Mountain and Mountainbrook Village."

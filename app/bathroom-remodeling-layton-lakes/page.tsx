@@ -286,11 +286,11 @@ export default function LaytonLakesBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Layton Lakes",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-layton-lakes/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-layton-lakes/",
           },
         ]}
       />

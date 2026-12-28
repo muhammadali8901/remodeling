@@ -131,9 +131,9 @@ export default function ChandlerHeightsPage() {
   return (
     <>
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://arzhomeremodeling.com/" },
-        { name: "Services", url: "https://arzhomeremodeling.com/services/" },
-        { name: "Home Remodeling Chandler Heights", url: "https://arzhomeremodeling.com/bathroom-remodeling-chandler-heights/" }
+        { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+        { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
+        { name: "Home Remodeling Chandler Heights", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-chandler-heights/" }
       ]} />
       <ServiceSchema
         serviceName="Home & Bathroom Remodeling in Chandler Heights, AZ"

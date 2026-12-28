@@ -307,11 +307,11 @@ export default function AhwatukeeBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Ahwatukee AZ",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-ahwatukee-az/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-ahwatukee-az/",
           },
         ]}
       />

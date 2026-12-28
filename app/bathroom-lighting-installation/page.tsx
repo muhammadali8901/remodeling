@@ -41,7 +41,7 @@ export default function BathroomLightingInstallationPage() {
 
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Lighting Installation", url: "https://arzhomeremodeling.com/bathroom-lighting-installation/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Lighting Installation", url: "https://www.arzhomeremodeling.com/bathroom-lighting-installation/" } ]} />
       <ServiceSchema 
         serviceName="Bathroom Lighting Installation in Chandler, Arizona" 
         serviceDescription="Professional bathroom lighting installation in Chandler, Arizona. Recessed LED layout, layered vanity lights, and GFCI shock safety." 

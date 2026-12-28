@@ -581,11 +581,11 @@ export default function TempeBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Tempe AZ",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-tempe-az/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-tempe-az/",
           },
         ]}
       />

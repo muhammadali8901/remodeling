@@ -45,7 +45,7 @@ export default function BathtubRemodelingPage() {
   const serviceData = serviceContent["bathtub-remodeling"];
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathtub Remodeling", url: "https://arzhomeremodeling.com/bathtub-remodeling/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathtub Remodeling", url: "https://www.arzhomeremodeling.com/bathtub-remodeling/" } ]} />
       <ServiceSchema
         serviceName="Bathtub Remodeling in Chandler, Arizona"
         serviceDescription="Expert tub replacements in Chandler, Arizona. Modern installations, luxury upgrades, and professional renovations."

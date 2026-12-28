@@ -55,7 +55,7 @@ export default function BathroomTileInstallationPage() {
   
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Tile Installation", url: "https://arzhomeremodeling.com/bathroom-tile-installation/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Tile Installation", url: "https://www.arzhomeremodeling.com/bathroom-tile-installation/" } ]} />
       <ServiceSchema 
         serviceName="Bathroom Tile Installation in Chandler, Arizona" 
         serviceDescription="Professional bathroom tile installation in Chandler, Arizona. Custom wall tiles, floor tiling, accent niches, and waterproof backer board preparation." 

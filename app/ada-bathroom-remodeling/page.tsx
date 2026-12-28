@@ -65,7 +65,7 @@ export default function ADAPage() {
   return (
     <>
       
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Ada Bathroom Remodeling", url: "https://arzhomeremodeling.com/ada-bathroom-remodeling/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Ada Bathroom Remodeling", url: "https://www.arzhomeremodeling.com/ada-bathroom-remodeling/" } ]} />
       <ServiceSchema
         serviceName="ADA Bathroom Remodeling in Chandler, Arizona"
         serviceDescription="Certified ADA compliant bathroom remodeling in Chandler, Arizona. Roll-in curbless showers, grab bar installations, and senior safety solutions."

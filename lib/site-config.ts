@@ -7,10 +7,10 @@ export const siteConfig = {
   googleReviewsCount: 0,
   googleRating: 0,
   warranty: "",
-  url: "https://arzhomeremodeling.com",
+  url: "https://www.arzhomeremodeling.com",
   googleBusinessLink: "https://www.google.com/maps/search/?api=1&query=ARZ+Home+Remodeling+Chandler+AZ",
-  phone: "(662) 653-8071",
-  phoneClean: "+16626538071",
+  phone: "(480) 806-1275",
+  phoneClean: "+14808061275",
   email: "sales@arzhomeremodeling.com",
   license: "",
   address: {

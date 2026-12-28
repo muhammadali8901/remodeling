@@ -251,11 +251,11 @@ export default function OcotilloBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Ocotillo",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-ocotillo/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-ocotillo/",
           },
         ]}
       />

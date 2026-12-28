@@ -131,9 +131,9 @@ export default function PecosRanchPage() {
   return (
     <>
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://arzhomeremodeling.com/" },
-        { name: "Services", url: "https://arzhomeremodeling.com/services/" },
-        { name: "Home Remodeling Pecos Ranch", url: "https://arzhomeremodeling.com/bathroom-remodeling-pecos-ranch/" }
+        { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+        { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
+        { name: "Home Remodeling Pecos Ranch", url: "https://www.arzhomeremodeling.com/bathroom-remodeling-pecos-ranch/" }
       ]} />
       <ServiceSchema
         serviceName="Home & Bathroom Remodeling in Pecos Ranch, AZ"

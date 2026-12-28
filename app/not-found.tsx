@@ -33,7 +33,7 @@ export default function NotFound() {
         </div>
 
         <div className="pt-8 text-sm text-muted-foreground">
-          <p>Need help? Call us at <a href="tel:+16626538071" className="font-semibold hover:text-primary">(662) 653-8071</a></p>
+          <p>Need help? Call us at <a href="tel:+14808061275" className="font-semibold hover:text-primary">(480) 806-1275</a></p>
         </div>
       </div>
     </div>

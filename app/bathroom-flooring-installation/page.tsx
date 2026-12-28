@@ -41,7 +41,7 @@ export default function BathroomFlooringInstallationPage() {
 
   return (
     <>
-      <BreadcrumbSchema items={[ { name: "Home", url: "https://arzhomeremodeling.com/" }, { name: "Services", url: "https://arzhomeremodeling.com/services/" }, { name: "Bathroom Flooring Installation", url: "https://arzhomeremodeling.com/bathroom-flooring-installation/" } ]} />
+      <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Bathroom Flooring Installation", url: "https://www.arzhomeremodeling.com/bathroom-flooring-installation/" } ]} />
       <ServiceSchema 
         serviceName="Bathroom Flooring Installation in Chandler, Arizona" 
         serviceDescription="Professional bathroom flooring installation in Chandler, Arizona. Dense porcelain tile, natural stone, and slip resistant textured floors." 

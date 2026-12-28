@@ -5,34 +5,34 @@ DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 # --- BEGIN REDIRECTS ---
-RedirectMatch 301 ^/bathroom-remodeling-areas/ocotillo/?$ https://arzhomeremodeling.com/bathroom-remodeling-ocotillo/
-RedirectMatch 301 ^/bathroom-remodeling-areas/sun-lakes/?$ https://arzhomeremodeling.com/bathroom-remodeling-sun-lakes/
-RedirectMatch 301 ^/bathroom-remodeling-areas/downtown-chandler/?$ https://arzhomeremodeling.com/bathroom-remodeling-downtown-chandler/
-RedirectMatch 301 ^/bathroom-remodeling-areas/fulton-ranch/?$ https://arzhomeremodeling.com/bathroom-remodeling-fulton-ranch/
-RedirectMatch 301 ^/bathroom-remodeling-areas/cooper-commons/?$ https://arzhomeremodeling.com/bathroom-remodeling-cooper-commons/
-RedirectMatch 301 ^/bathroom-remodeling-areas/fox-crossing/?$ https://arzhomeremodeling.com/bathroom-remodeling-cooper-commons/
-RedirectMatch 301 ^/chandler-az-ocotillo/?$ https://arzhomeremodeling.com/bathroom-remodeling-ocotillo/
-RedirectMatch 301 ^/chandler-az-ocotillo-85248/?$ https://arzhomeremodeling.com/bathroom-remodeling-ocotillo/
-RedirectMatch 301 ^/chandler-az-fulton-ranch/?$ https://arzhomeremodeling.com/bathroom-remodeling-fulton-ranch/
-RedirectMatch 301 ^/chandler-az-fulton-ranch-85248/?$ https://arzhomeremodeling.com/bathroom-remodeling-fulton-ranch/
-RedirectMatch 301 ^/chandler-az-arden-park-85248/?$ https://arzhomeremodeling.com/chandler-az-arden-park/
-RedirectMatch 301 ^/chandler-az-circle-g-85249/?$ https://arzhomeremodeling.com/chandler-az-circle-g/
-RedirectMatch 301 ^/chandler-az-riggs-ranch-85249/?$ https://arzhomeremodeling.com/chandler-az-riggs-ranch/
-RedirectMatch 301 ^/chandler-az-sun-groves-85249/?$ https://arzhomeremodeling.com/chandler-az-sun-groves/
-RedirectMatch 301 ^/chandler-az-warner-ranch-85224/?$ https://arzhomeremodeling.com/chandler-az-warner-ranch/
-RedirectMatch 301 ^/chandler-az-dobson-place-85224/?$ https://arzhomeremodeling.com/chandler-az-dobson-place/
-RedirectMatch 301 ^/chandler-az-copper-ridge-condominiums-85224/?$ https://arzhomeremodeling.com/chandler-az-copper-ridge-condominiums/
-RedirectMatch 301 ^/chandler-az-downtown-chandler/?$ https://arzhomeremodeling.com/bathroom-remodeling-downtown-chandler/
-RedirectMatch 301 ^/chandler-az-downtown-chandler-85225/?$ https://arzhomeremodeling.com/bathroom-remodeling-downtown-chandler/
-RedirectMatch 301 ^/chandler-az-clemente-ranch-85225/?$ https://arzhomeremodeling.com/chandler-az-clemente-ranch/
-RedirectMatch 301 ^/chandler-az-kyrene-corridor-85226/?$ https://arzhomeremodeling.com/chandler-az-kyrene-corridor/
-RedirectMatch 301 ^/chandler-az-stellar-airpark-85226/?$ https://arzhomeremodeling.com/chandler-az-stellar-airpark/
-RedirectMatch 301 ^/walk-in-showers/?$ https://arzhomeremodeling.com/shower-remodeling/
-RedirectMatch 301 ^/shower-replacement/?$ https://arzhomeremodeling.com/shower-remodeling/
-RedirectMatch 301 ^/shower-bathtub-upgrade/?$ https://arzhomeremodeling.com/shower-remodeling/
-RedirectMatch 301 ^/tub-removal/?$ https://arzhomeremodeling.com/tub-to-shower-conversion/
-RedirectMatch 301 ^/handicap-accessible-bathroom-chandler/?$ https://arzhomeremodeling.com/handicap-accessible-bathroom/
-RedirectMatch 301 ^/bathroom-remodel-cost-chandler/?$ https://arzhomeremodeling.com/bathroom-remodeling-cost-chandler-az/
+RedirectMatch 301 ^/bathroom-remodeling-areas/ocotillo/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-ocotillo/
+RedirectMatch 301 ^/bathroom-remodeling-areas/sun-lakes/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-sun-lakes/
+RedirectMatch 301 ^/bathroom-remodeling-areas/downtown-chandler/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-downtown-chandler/
+RedirectMatch 301 ^/bathroom-remodeling-areas/fulton-ranch/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-fulton-ranch/
+RedirectMatch 301 ^/bathroom-remodeling-areas/cooper-commons/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-cooper-commons/
+RedirectMatch 301 ^/bathroom-remodeling-areas/fox-crossing/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-cooper-commons/
+RedirectMatch 301 ^/chandler-az-ocotillo/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-ocotillo/
+RedirectMatch 301 ^/chandler-az-ocotillo-85248/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-ocotillo/
+RedirectMatch 301 ^/chandler-az-fulton-ranch/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-fulton-ranch/
+RedirectMatch 301 ^/chandler-az-fulton-ranch-85248/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-fulton-ranch/
+RedirectMatch 301 ^/chandler-az-arden-park-85248/?$ https://www.arzhomeremodeling.com/chandler-az-arden-park/
+RedirectMatch 301 ^/chandler-az-circle-g-85249/?$ https://www.arzhomeremodeling.com/chandler-az-circle-g/
+RedirectMatch 301 ^/chandler-az-riggs-ranch-85249/?$ https://www.arzhomeremodeling.com/chandler-az-riggs-ranch/
+RedirectMatch 301 ^/chandler-az-sun-groves-85249/?$ https://www.arzhomeremodeling.com/chandler-az-sun-groves/
+RedirectMatch 301 ^/chandler-az-warner-ranch-85224/?$ https://www.arzhomeremodeling.com/chandler-az-warner-ranch/
+RedirectMatch 301 ^/chandler-az-dobson-place-85224/?$ https://www.arzhomeremodeling.com/chandler-az-dobson-place/
+RedirectMatch 301 ^/chandler-az-copper-ridge-condominiums-85224/?$ https://www.arzhomeremodeling.com/chandler-az-copper-ridge-condominiums/
+RedirectMatch 301 ^/chandler-az-downtown-chandler/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-downtown-chandler/
+RedirectMatch 301 ^/chandler-az-downtown-chandler-85225/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-downtown-chandler/
+RedirectMatch 301 ^/chandler-az-clemente-ranch-85225/?$ https://www.arzhomeremodeling.com/chandler-az-clemente-ranch/
+RedirectMatch 301 ^/chandler-az-kyrene-corridor-85226/?$ https://www.arzhomeremodeling.com/chandler-az-kyrene-corridor/
+RedirectMatch 301 ^/chandler-az-stellar-airpark-85226/?$ https://www.arzhomeremodeling.com/chandler-az-stellar-airpark/
+RedirectMatch 301 ^/walk-in-showers/?$ https://www.arzhomeremodeling.com/shower-remodeling/
+RedirectMatch 301 ^/shower-replacement/?$ https://www.arzhomeremodeling.com/shower-remodeling/
+RedirectMatch 301 ^/shower-bathtub-upgrade/?$ https://www.arzhomeremodeling.com/shower-remodeling/
+RedirectMatch 301 ^/tub-removal/?$ https://www.arzhomeremodeling.com/tub-to-shower-conversion/
+RedirectMatch 301 ^/handicap-accessible-bathroom-chandler/?$ https://www.arzhomeremodeling.com/handicap-accessible-bathroom/
+RedirectMatch 301 ^/bathroom-remodel-cost-chandler/?$ https://www.arzhomeremodeling.com/bathroom-remodeling-cost-chandler-az/
 # --- END REDIRECTS ---
 
 # Enable Rewrite Engine
@@ -53,12 +53,12 @@ RedirectMatch 301 ^/bathroom-remodel-cost-chandler/?$ https://arzhomeremodeling.
   RewriteCond %{REQUEST_URI} !\.xml$
   RewriteCond %{REQUEST_URI} !\.html$
   RewriteCond %{REQUEST_URI} !(.*)/$
-  RewriteRule ^(.*)$ https://arzhomeremodeling.com/$1/ [L,R=301]
+  RewriteRule ^(.*)$ https://www.arzhomeremodeling.com/$1/ [L,R=301]
   
   # Consolidate HTTP to HTTPS & Enforce non-www (for URLs that already end in slash or are files)
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
-  RewriteRule ^(.*)$ https://arzhomeremodeling.com/$1 [L,R=301]
+  RewriteRule ^(.*)$ https://www.arzhomeremodeling.com/$1 [L,R=301]
   
   # Ensure index.html is served for directories
   RewriteCond %{REQUEST_FILENAME} -d

@@ -526,11 +526,11 @@ export default function SunLakesBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Sun Lakes",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-sun-lakes/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-sun-lakes/",
           },
         ]}
       />

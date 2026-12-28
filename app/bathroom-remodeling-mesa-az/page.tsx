@@ -270,11 +270,11 @@ export default function MesaBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Mesa AZ",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-mesa-az/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-mesa-az/",
           },
         ]}
       />

@@ -302,11 +302,11 @@ export default function PhoenixBathroomRemodelingPage() {
       <LocalBusinessSchema />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://arzhomeremodeling.com/" },
-          { name: "Services", url: "https://arzhomeremodeling.com/services/" },
+          { name: "Home", url: "https://www.arzhomeremodeling.com/" },
+          { name: "Services", url: "https://www.arzhomeremodeling.com/services/" },
           {
             name: "Bathroom Remodeling Phoenix AZ",
-            url: "https://arzhomeremodeling.com/bathroom-remodeling-phoenix-az/",
+            url: "https://www.arzhomeremodeling.com/bathroom-remodeling-phoenix-az/",
           },
         ]}
       />
