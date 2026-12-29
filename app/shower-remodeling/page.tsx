@@ -4,7 +4,7 @@ import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   Phone,
@@ -21,9 +21,9 @@ import {
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
-  title: "Shower Remodeling Chandler AZ | Tile, Glass & ARZ Home",
+  title: "Shower Remodeling Chandler AZ | Walk-In Showers & ARZ Home",
   description:
-    "Shower remodeling in Chandler, AZ with tile, glass, fixtures, niches, and layout options. Discuss a practical update for your existing bathroom.",
+    "Shower remodeling in Chandler, AZ: walk-in shower installation, tub-to-shower conversion, tile, glass, benches, niches, and accessible features. Call (480) 806-1275.",
   keywords: [
     "shower remodeling Chandler AZ",
     "walk-in shower company services",
@@ -35,11 +35,17 @@ export const metadata: Metadata = {
     "zero-threshold shower Chandler",
     "tub-to-shower conversion Chandler",
     "primary bathroom shower remodeling",
+    "walk in shower installation Chandler AZ",
+    "walk in shower conversion from tub",
+    "replace bathtub with walk in shower Chandler",
+    "accessible shower remodeling Chandler",
+    "shower remodel Gilbert AZ",
+    "shower remodel Mesa AZ",
   ],
   openGraph: {
-    title: "Shower Remodeling Chandler AZ | Tile, Glass & ARZ Home",
+    title: "Shower Remodeling Chandler AZ | Walk-In Showers & ARZ Home",
     description:
-      "Shower remodeling in Chandler, AZ with tile, glass, fixtures, niches, and layout options. Discuss a practical update for your existing bathroom.",
+      "Shower remodeling in Chandler, AZ: walk-in shower installation, tub-to-shower conversion, tile, glass, benches, niches, and accessible features. Call (480) 806-1275.",
     url: `${siteConfig.url}/shower-remodeling/`,
     type: "website",
     images: [
@@ -53,9 +59,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shower Remodeling Chandler AZ | Tile, Glass & ARZ Home",
+    title: "Shower Remodeling Chandler AZ | Walk-In Showers & ARZ Home",
     description:
-      "Shower remodeling in Chandler, AZ with tile, glass, fixtures, niches, and layout options. Discuss a practical update for your existing bathroom.",
+      "Shower remodeling in Chandler, AZ: walk-in shower installation, tub-to-shower conversion, tile, glass, benches, niches, and accessible features. Call (480) 806-1275.",
     images: [`${siteConfig.url}/images/og-shower.png`],
   },
   alternates: {
@@ -64,11 +70,6 @@ export const metadata: Metadata = {
 };
 
 const showerFaqs = [
-  {
-    question: "How much does a shower remodel cost in Chandler, AZ?",
-    answer:
-      "The cost depends on the shower size, existing conditions, demolition, waterproofing, tile, fixtures, glass, plumbing, drainage, storage, and overall project scope. A focused shower update can have a very different cost from a complete shower renovation.",
-  },
   {
     question: "How long does a shower remodel take?",
     answer:
@@ -113,6 +114,11 @@ const showerFaqs = [
     question: "Can shower remodeling improve accessibility?",
     answer:
       "Yes. Depending on the bathroom, accessibility improvements can include easier shower entry, curbless or low-threshold configurations, seating, handheld fixtures, practical controls, and other features.",
+  },
+  {
+    question: "Can a walk-in shower be made safer for seniors?",
+    answer:
+      "A walk-in shower can include a low-threshold or curbless entry, properly placed grab bars, a bench or seat, a handheld shower, slip-resistant tile, and controls that are easy to reach. The right combination depends on the bathroom layout and the homeowner's needs, so call (480) 806-1275 to discuss the space before choosing features.",
   },
   {
     question: "Do shower remodels in Chandler require permits?",
@@ -187,6 +193,11 @@ const chandlerNeighborhoods = [
   "Fox Crossing",
   "Cooper Commons",
   "Downtown Chandler",
+  "Sun Groves",
+  "Pecos Ranch",
+  "Layton Lakes",
+  "Andersen Springs",
+  "The Islands",
 ];
 
 const chandlerZipCodes = ["85224", "85225", "85226", "85248", "85249", "85286"];
@@ -211,11 +222,6 @@ export default function ShowerRemodelingPage() {
         serviceUrl={`${siteConfig.url}/shower-remodeling/`}
       />
       <FAQSchema faqs={showerFaqs} />
-      <PriceSchema
-        serviceName="Shower Remodeling"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/shower-remodeling/`}
-      />
       <Header />
       <main className="min-h-screen bg-background">
         {/* HERO SECTION */}
@@ -592,6 +598,34 @@ export default function ShowerRemodelingPage() {
           </div>
         </section>
 
+        {/* SECTION: WALK-IN + ACCESSIBLE */}
+        <section className="py-16 lg:py-24 bg-background">
+          <div className="w-full max-w-[1400px] mx-auto px-8 lg:px-12">
+            <div className="max-w-4xl mx-auto">
+              <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-3 block">
+                Easier Entry, Everyday Comfort
+              </span>
+              <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6 text-foreground">
+                Walk-In Shower Installation &amp; Accessible Features in Chandler
+              </h2>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
+                Replacing a bathtub with a walk-in shower can make daily bathing easier to enter and use. The layout is planned around the existing footprint, drain location, waterproofing, and the slope needed to keep water moving toward the drain.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                {["Low-threshold or curbless entry", "Grab bars placed for the user", "Built-in bench or shower seat", "Handheld shower on a slide bar", "Slip-resistant shower floor tile", "Glass door or open entry"].map((item) => (
+                  <div key={item} className="flex items-center gap-3 bg-secondary/60 border border-border p-4 rounded-xl">
+                    <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                    <span className="text-foreground font-semibold text-base">{item}</span>
+                  </div>
+                ))}
+              </div>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                Planning a <Link href="/tub-to-shower-conversion/" className="text-primary font-semibold hover:underline">tub-to-shower conversion</Link> or an <Link href="/handicap-accessible-bathroom/" className="text-primary font-semibold hover:underline">accessible bathroom remodel</Link>? Call <a href="tel:+14808061275" className="text-primary font-semibold hover:underline">(480) 806-1275</a> to talk through your bathroom layout.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* SECTION 11: RELATED HUB LINKS */}
         <section className="py-16 lg:py-24 bg-secondary">
           <div className="w-full max-w-[1400px] mx-auto px-8 lg:px-12">
@@ -603,7 +637,7 @@ export default function ShowerRemodelingPage() {
                 Related Remodeling Services
               </h2>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
               <div className="bg-card border border-border p-6 rounded-2xl shadow-sm flex flex-col justify-between">
                 <div>
                   <h3 className="font-serif font-bold text-foreground text-lg mb-2">Chandler Remodeling Hub</h3>
@@ -644,6 +678,36 @@ export default function ShowerRemodelingPage() {
                 </div>
                 <Link href="/master-bathroom-remodel/" className="text-primary font-bold hover:underline text-xs inline-flex items-center">
                   <span>Primary Bathroom Remodeling</span>
+                  <ArrowRight className="w-3 h-3 ml-1" />
+                </Link>
+              </div>
+              <div className="bg-card border border-border p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                <div>
+                  <h3 className="font-serif font-bold text-foreground text-lg mb-2">Shower Remodel in Gilbert</h3>
+                  <p className="text-muted-foreground text-xs mb-4">Bathroom and shower remodeling for Gilbert homes.</p>
+                </div>
+                <Link href="/bathroom-remodeling-gilbert-az/" className="text-primary font-bold hover:underline text-xs inline-flex items-center">
+                  <span>Bathroom Remodeling in Gilbert</span>
+                  <ArrowRight className="w-3 h-3 ml-1" />
+                </Link>
+              </div>
+              <div className="bg-card border border-border p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                <div>
+                  <h3 className="font-serif font-bold text-foreground text-lg mb-2">Shower Remodel in Mesa</h3>
+                  <p className="text-muted-foreground text-xs mb-4">Bathroom and shower remodeling for Mesa homes.</p>
+                </div>
+                <Link href="/bathroom-remodeling-mesa-az/" className="text-primary font-bold hover:underline text-xs inline-flex items-center">
+                  <span>Bathroom Remodeling in Mesa</span>
+                  <ArrowRight className="w-3 h-3 ml-1" />
+                </Link>
+              </div>
+              <div className="bg-card border border-border p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                <div>
+                  <h3 className="font-serif font-bold text-foreground text-lg mb-2">Apache Junction Bathrooms</h3>
+                  <p className="text-muted-foreground text-xs mb-4">Walk-in showers and accessible upgrades in Apache Junction.</p>
+                </div>
+                <Link href="/bathroom-remodeling-apache-junction-az/" className="text-primary font-bold hover:underline text-xs inline-flex items-center">
+                  <span>Bathroom Remodeling in Apache Junction</span>
                   <ArrowRight className="w-3 h-3 ml-1" />
                 </Link>
               </div>
@@ -699,7 +763,7 @@ export default function ShowerRemodelingPage() {
                 </Button>
                 <Button asChild size="lg" variant="outline" className="bg-white text-primary hover:bg-white/90 font-extrabold text-lg px-8 py-6 rounded-xl">
                   <Link href="/contact/">
-                    Request a Free Shower Remodeling Estimate
+                    Call (480) 806-1275 About Your Shower
                   </Link>
                 </Button>
               </div>

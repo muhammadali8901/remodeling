@@ -9,7 +9,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import {
   ShieldCheck,
   Star,
@@ -56,7 +56,8 @@ export const metadata: Metadata = {
     "accessible bathroom remodeling Apache Junction",
     "bathroom tile installation Apache Junction",
     "bathroom vanity installation Apache Junction",
-    "bathroom remodel cost Apache Junction",
+    "walk in shower installation Apache Junction",
+    "accessible shower remodeling Apache Junction",
     "bathroom remodeling near Apache Junction",
   ],
   openGraph: {
@@ -88,11 +89,6 @@ export const metadata: Metadata = {
 
 const apacheJunctionFaqs = [
   {
-    question: "How much does a bathroom remodel cost in Apache Junction?",
-    answer:
-      "Bathroom remodeling costs vary depending on the existing bathroom, project size, materials, plumbing requirements, fixtures, tile, glass, and overall scope. An evaluation and defined project scope provide a more useful estimate than a generic price per square foot.",
-  },
-  {
     question: "How long does a bathroom remodel take?",
     answer:
       "The timeline depends on the size and complexity of the project, material availability, demolition, plumbing or electrical work, and other project requirements. A specific timeline can be discussed after evaluating the bathroom.",
@@ -116,6 +112,11 @@ const apacheJunctionFaqs = [
     question: "Can you make a bathroom more accessible?",
     answer:
       "Accessibility improvements can include low-threshold or curbless showers, seating, grab bars, handheld fixtures, slip-conscious flooring, and other features depending on the bathroom and homeowner's needs.",
+  },
+  {
+    question: "Can an Apache Junction bathroom be made safer for seniors?",
+    answer:
+      "Yes. A walk-in shower with a low-threshold or curbless entry, grab bars, a bench or seat, a handheld shower, and slip-resistant tile can make bathing easier to use. Call (480) 806-1275 to discuss the existing layout and the features that fit your home.",
   },
   {
     question: "Do bathroom remodels in Apache Junction require permits?",
@@ -280,26 +281,26 @@ const popularDesignChoices = [
   "Improved bathroom lighting",
 ];
 
-const costTypes = [
+const scopeTypes = [
   {
     title: "Guest Bathroom Update",
     desc: "May include selected improvements such as a vanity, fixtures, flooring, lighting, or finishes.",
-    est: "Free Custom Estimate",
+    est: "Call (480) 806-1275 to discuss scope",
   },
   {
     title: "Tub-to-Shower Conversion",
     desc: "May include bathtub removal, preparation, waterproofing, tile, fixtures, storage, and glass.",
-    est: "Free Custom Estimate",
+    est: "Call (480) 806-1275 to discuss scope",
   },
   {
     title: "Complete Bathroom Remodel",
     desc: "May combine shower or tub improvements with a new vanity, flooring, tile, lighting, fixtures, and other coordinated upgrades.",
-    est: "Free Custom Estimate",
+    est: "Call (480) 806-1275 to discuss scope",
   },
   {
     title: "Primary Bathroom Remodel",
     desc: "A larger renovation may involve multiple areas of the bathroom and potentially more extensive layout or plumbing work.",
-    est: "Free Custom Estimate",
+    est: "Call (480) 806-1275 to discuss scope",
   },
 ];
 
@@ -436,11 +437,6 @@ export default function ApacheJunctionPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-apache-junction-az/`}
       />
       <FAQSchema faqs={apacheJunctionFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Apache Junction, AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-apache-junction-az/`}
-      />
       <Header />
       <main>
         {/* HERO SECTION */}
@@ -506,7 +502,7 @@ export default function ApacheJunctionPage() {
             <div className="text-center pt-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
                 <a href="#contact">
-                  Request a Free Project Estimate
+                  Call (480) 806-1275 About Your Project
                 </a>
               </Button>
             </div>
@@ -592,7 +588,7 @@ export default function ApacheJunctionPage() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
-                <a href="#contact">Request an Estimate</a>
+                <a href="#contact">Discuss Your Project</a>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-border bg-background">
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-2">
@@ -640,24 +636,24 @@ export default function ApacheJunctionPage() {
           </div>
         </section>
 
-        {/* SECTION 6: COST GUIDE */}
+        {/* SECTION 6: WALK-IN + ACCESSIBLE SCOPE */}
         <section className="py-16 lg:py-24 bg-secondary">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
             <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
+              <span className="text-primary text-sm font-medium tracking-wider uppercase">Walk-In &amp; Accessible Scope</span>
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does Bathroom Remodeling Cost in Apache Junction, AZ?
+                Walk-In Shower &amp; Accessible Bathroom Remodeling in Apache Junction, AZ
               </h2>
               <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a bathroom remodel depends on the size and condition of the bathroom, materials selected, shower or bathtub configuration, plumbing requirements, cabinetry, tile, glass, fixtures, and overall project scope.
+                A walk-in shower or accessible remodel is planned around the size and condition of the bathroom, shower or bathtub configuration, drain and plumbing locations, waterproofing, tile, glass, grab bars, seating, and overall project scope.
               </p>
               <p className="text-muted-foreground text-base mt-2 max-w-2xl mx-auto">
-                A focused bathroom update can have a very different budget from a complete renovation.
+                A focused tub-to-shower conversion is a different scope from a complete bathroom renovation, so the existing room should be evaluated first.
               </p>
             </div>
 
             <div className="grid sm:grid-cols-2 gap-6 mb-8">
-              {costTypes.map((c) => (
+              {scopeTypes.map((c) => (
                 <div key={c.title} className="bg-background p-6 rounded-2xl border border-border shadow-sm flex flex-col justify-between">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{c.title}</h3>
@@ -669,7 +665,7 @@ export default function ApacheJunctionPage() {
             </div>
 
             <p className="text-muted-foreground text-sm leading-relaxed text-center mb-8">
-              The most reliable way to determine your project&apos;s cost is to evaluate the existing bathroom and define the exact scope of work.
+              See our <Link href="/shower-remodeling/" className="text-primary font-semibold hover:underline">shower remodeling</Link>, <Link href="/tub-to-shower-conversion/" className="text-primary font-semibold hover:underline">tub-to-shower conversion</Link>, and <Link href="/handicap-accessible-bathroom/" className="text-primary font-semibold hover:underline">accessible bathroom</Link> pages, then call (480) 806-1275 to define the exact scope of work.
             </p>
 
             <div className="text-center">
@@ -677,7 +673,7 @@ export default function ApacheJunctionPage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
               >
-                Request a Bathroom Remodeling Estimate →
+                Call (480) 806-1275 to Discuss Your Bathroom →
               </a>
             </div>
           </div>

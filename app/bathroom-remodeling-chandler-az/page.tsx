@@ -4,7 +4,7 @@ import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   ShieldCheck,
@@ -26,7 +26,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Chandler AZ | ARZ Home Remodeling",
   description:
-    "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Get an estimate.",
+    "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Call (480) 806-1275.",
   keywords: [
     "bathroom remodeling in chandler, AZ",
     "bathroom remodeling chandler",
@@ -36,11 +36,16 @@ export const metadata: Metadata = {
     "tub-to-shower conversion chandler",
     "bathroom remodeling contractor chandler",
     "bathroom remodeler chandler",
+    "bathroom remodeling services chandler az",
+    "master bathroom remodeling chandler",
+    "walk in shower installation chandler az",
+    "accessible bathroom remodeling chandler",
+    "best bathroom remodeler near me",
   ],
   openGraph: {
     title: "Bathroom Remodeling Chandler AZ | ARZ Home Remodeling",
     description:
-      "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Get an estimate.",
+      "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Call (480) 806-1275.",
     url: `${siteConfig.url}/bathroom-remodeling-chandler-az/`,
     type: "website",
     images: [
@@ -56,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Bathroom Remodeling Chandler AZ | ARZ Home Remodeling",
     description:
-      "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Get an estimate.",
+      "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Call (480) 806-1275.",
     images: [`${siteConfig.url}/images/bathroom-remodeling-chandler.jpg`],
   },
   alternates: {
@@ -65,11 +70,6 @@ export const metadata: Metadata = {
 };
 
 const chandlerFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Chandler, AZ?",
-    answer:
-      "The cost depends on the size and condition of the bathroom, materials, fixtures, demolition, shower or tub configuration, tile, cabinetry, glass, plumbing, electrical work, and overall project scope. A focused update and a complete renovation can have very different costs.",
-  },
   {
     question: "How long does a bathroom remodel take?",
     answer:
@@ -113,7 +113,12 @@ const chandlerFaqs = [
   {
     question: "Do bathroom remodels in Chandler require permits?",
     answer:
-      "Permit requirements depend on the type and scope of work. Projects involving plumbing, electrical work, structural changes, or other regulated construction may have different requirements from cosmetic updates. The applicable requirements should be confirmed for the specific project before work begins.",
+      "Permit requirements depend on the type and scope of work. Moving a drain or supply lines, plumbing or electrical changes, and structural work can have different requirements from cosmetic updates. Waterproofing and tile backer board should be planned as part of the shower assembly. The applicable requirements should be confirmed for the specific project before work begins, so call (480) 806-1275 to discuss the planned scope.",
+  },
+  {
+    question: "Can a Chandler bathroom be remodeled for seniors or easier access?",
+    answer:
+      "Yes. An accessible remodel can include a low-threshold or curbless walk-in shower, grab bars, a bench or seat, a handheld shower, slip-resistant flooring, and easier-to-reach controls. Features are planned around the existing layout and the homeowner's needs rather than a one-size-fits-all package.",
   },
   {
     question: "What areas of Chandler do you serve?",
@@ -296,6 +301,11 @@ const chandlerNeighborhoods = [
   "Fox Crossing",
   "Cooper Commons",
   "Downtown Chandler",
+  "Sun Groves",
+  "Pecos Ranch",
+  "Layton Lakes",
+  "Andersen Springs",
+  "The Islands",
 ];
 
 const chandlerZipCodes = ["85224", "85225", "85226", "85248", "85249", "85286"];
@@ -320,11 +330,6 @@ export default function ChandlerBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-chandler-az/`}
       />
       <FAQSchema faqs={chandlerFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Chandler AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-chandler-az/`}
-      />
       <Header />
       <main className="min-h-screen bg-background">
         {/* HERO SECTION */}
@@ -426,7 +431,7 @@ export default function ChandlerBathroomRemodelingPage() {
                   </Button>
                   <Button asChild size="lg" variant="outline" className="font-bold border-primary text-primary hover:bg-primary hover:text-white">
                     <Link href="/contact/">
-                      Request a Free Bathroom Remodeling Estimate
+                      Call (480) 806-1275 About Your Bathroom
                     </Link>
                   </Button>
                 </div>
@@ -629,18 +634,18 @@ export default function ChandlerBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION: COST GUIDE */}
+        {/* SECTION: PROJECT SCOPE */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="w-full max-w-[1400px] mx-auto px-8 lg:px-12">
             <div className="max-w-4xl mx-auto">
               <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-3 block">
-                Investment Overview
+                Project Scope
               </span>
               <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Chandler, AZ?
+                What Is Included in a Chandler Bathroom Remodel?
               </h2>
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                Bathroom remodeling costs vary from project to project. The final scope can depend on the size of the bathroom, condition of the existing space, demolition requirements, material selections, fixtures, shower configuration, tile, cabinetry, glass, plumbing, electrical work, and the number of components being replaced.
+                The final scope depends on the size of the bathroom, condition of the existing space, demolition requirements, material selections, fixtures, shower configuration, waterproofing, tile, cabinetry, glass, plumbing, electrical work, and the number of components being replaced.
               </p>
               <p className="text-muted-foreground text-lg leading-relaxed mb-8">
                 A focused update can have a very different scope from a complete bathroom renovation.
@@ -675,10 +680,10 @@ export default function ChandlerBathroomRemodelingPage() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link
-                  href="/bathroom-remodeling-cost-chandler-az/"
+                  href="/bathroom-remodeling-permits-chandler/"
                   className="text-primary font-bold hover:underline inline-flex items-center text-lg"
                 >
-                  <span>View the Chandler Bathroom Remodeling Cost Guide</span>
+                  <span>Read the Chandler Bathroom Remodeling Permit Guide</span>
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Link>
                 <span className="hidden sm:inline text-muted-foreground">|</span>
@@ -686,7 +691,7 @@ export default function ChandlerBathroomRemodelingPage() {
                   href="/contact/"
                   className="bg-primary text-white hover:bg-primary/90 font-bold px-6 py-3 rounded-xl inline-flex items-center text-base"
                 >
-                  Request a Bathroom Remodeling Estimate
+                  Call (480) 806-1275
                 </Link>
               </div>
             </div>
@@ -772,8 +777,11 @@ export default function ChandlerBathroomRemodelingPage() {
                 </div>
               </div>
 
-              <p className="text-muted-foreground text-base text-center">
+              <p className="text-muted-foreground text-base text-center mb-4">
                 If you're unsure whether your home is within our service area, contact us before planning your project.
+              </p>
+              <p className="text-muted-foreground text-base text-center">
+                Start with <Link href="/shower-remodeling/" className="text-primary font-semibold hover:underline">shower remodeling in Chandler</Link>, a <Link href="/tub-to-shower-conversion/" className="text-primary font-semibold hover:underline">tub-to-shower conversion</Link>, or an <Link href="/handicap-accessible-bathroom/" className="text-primary font-semibold hover:underline">accessible bathroom remodel</Link>, then call <a href="tel:+14808061275" className="text-primary font-semibold hover:underline">(480) 806-1275</a>.
               </p>
             </div>
           </div>
@@ -1010,7 +1018,7 @@ export default function ChandlerBathroomRemodelingPage() {
                 </Button>
                 <Button asChild size="lg" variant="outline" className="bg-white text-primary hover:bg-white/90 font-extrabold text-lg px-8 py-6 rounded-xl">
                   <Link href="/contact/">
-                    Get a Free Bathroom Remodeling Estimate
+                    Call (480) 806-1275 About Your Bathroom
                   </Link>
                 </Button>
               </div>
