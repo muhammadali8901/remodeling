@@ -6,6 +6,7 @@ import { GoogleMap } from "@/components/services/google-map"
 import { siteConfig } from "@/lib/site-config"
 import { Phone, Mail, MapPin, Clock, ClipboardList, MessageSquare, ArrowRight } from "lucide-react"
 import { BreadcrumbSchema, FAQSchema, ContactPageSchema } from "@/components/seo/json-ld"
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Contact ARZ for Bathroom Remodeling in Chandler, AZ",
@@ -34,11 +35,6 @@ const contactFaqs = [
     answer: `Yes. You can call ${siteConfig.phone} or email ${siteConfig.email}. The form is useful when you want to describe the project in writing, while a call may be more convenient for an initial discussion.`,
   },
   {
-    question: "How much does a bathroom remodel cost in Chandler?",
-    answer:
-      "The investment depends on the room, layout, demolition, plumbing or electrical changes, materials, accessibility features, and overall scope. A project discussion can help identify which details need to be reviewed before an estimate is prepared.",
-  },
-  {
     question: "What bathroom remodeling projects can I ask ARZ about?",
     answer:
       "You can contact ARZ about shower remodeling, tub-to-shower conversions, bathtub remodeling, tile and flooring, vanities and lighting, small bathrooms, master bathrooms, guest bathrooms, and accessibility-focused updates.",
@@ -47,12 +43,6 @@ const contactFaqs = [
     question: "Does ARZ serve homeowners outside central Chandler?",
     answer:
       "ARZ Home Remodeling is based in Chandler and lists service areas across Chandler and nearby East Valley communities, including Ahwatukee, Sun Lakes, Ocotillo, Gilbert, Queen Creek, and other areas. Contact the team to discuss your location and project scope.",
-  },
-  {
-    question: "Can I ask about financing for a bathroom remodeling project?",
-    answer: (
-      <>Yes. Financing questions can be discussed during the project conversation. Visit the <Link href="/financing/" className="text-primary underline underline-offset-4">bathroom remodeling financing</Link> page for the information currently provided by ARZ.</>
-    ),
   },
   {
     question: "Can I ask about accessible or aging-in-place bathroom features?",
@@ -102,9 +92,8 @@ export default function ContactPage() {
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground text-balance leading-tight">
                 Contact ARZ for Bathroom Remodeling in Chandler
               </h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-                Have a bathroom that no longer fits the way you live? Contact ARZ Home Remodeling to discuss the room, the changes you are considering, and the questions you want answered before deciding on the next step.
-              </p>
+              <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">Have a bathroom that no longer fits the way you live?</p>
+<p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">Contact ARZ Home Remodeling to discuss the room, the changes you are considering, and the questions you want answered before deciding on the next step.</p>
               <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
                 <a href={`tel:${siteConfig.phoneClean}`} className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3 font-semibold text-primary-foreground hover:bg-primary/90 transition-colors">
                   <Phone className="h-4 w-4" /> Call {siteConfig.phone}
@@ -150,7 +139,8 @@ export default function ContactPage() {
               <p className="mt-4 text-muted-foreground leading-relaxed">You do not need a finished design before reaching out. Start with what is not working and what you would like the bathroom to do better.</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="bg-card border border-border rounded-xl p-6"><MessageSquare className="h-6 w-6 text-primary mb-4" /><h3 className="font-serif font-semibold text-xl text-foreground mb-3">Describe the current room</h3><p className="text-muted-foreground leading-relaxed">Mention whether it is a primary, guest, hall, or small bathroom. Note issues such as an outdated layout, limited storage, difficult entry, worn surfaces, or lighting that does not work well for the space.</p></div>
+              <div className="bg-card border border-border rounded-xl p-6"><MessageSquare className="h-6 w-6 text-primary mb-4" /><h3 className="font-serif font-semibold text-xl text-foreground mb-3">Describe the current room</h3><p className="text-muted-foreground leading-relaxed">Mention whether it is a primary, guest, hall, or small bathroom.</p>
+<p className="text-muted-foreground leading-relaxed">Note issues such as an outdated layout, limited storage, difficult entry, worn surfaces, or lighting that does not work well for the space.</p></div>
               <div className="bg-card border border-border rounded-xl p-6"><ClipboardList className="h-6 w-6 text-primary mb-4" /><h3 className="font-serif font-semibold text-xl text-foreground mb-3">Explain the change you want</h3><p className="text-muted-foreground leading-relaxed">Tell ARZ whether you are considering a shower update, tub conversion, new vanity, tile or flooring, lighting, accessibility features, or a more complete remodel.</p></div>
               <div className="bg-card border border-border rounded-xl p-6"><MapPin className="h-6 w-6 text-primary mb-4" /><h3 className="font-serif font-semibold text-xl text-foreground mb-3">Share your Chandler location</h3><p className="text-muted-foreground leading-relaxed">Include your neighborhood or ZIP code and whether the home is in Chandler or a nearby East Valley community. This helps keep the conversation grounded in the actual property location.</p></div>
               <div className="bg-card border border-border rounded-xl p-6"><Clock className="h-6 w-6 text-primary mb-4" /><h3 className="font-serif font-semibold text-xl text-foreground mb-3">Mention planning constraints</h3><p className="text-muted-foreground leading-relaxed">If you have a preferred season, household access concern, HOA question, or permit question, include it. Timing and requirements depend on the project scope and property circumstances.</p></div>
@@ -164,7 +154,8 @@ export default function ContactPage() {
               <div className="lg:col-span-6 flex flex-col justify-center">
                 <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-3 block">Project inquiry</span>
                 <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mt-2 mb-6 text-foreground leading-tight">Share the details you already know</h2>
-                <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">Use the inquiry form to describe your bathroom, the changes you are considering, and the best way to continue the conversation. You can also call {siteConfig.phone} if you would rather talk through the project.</p>
+                <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">Use the inquiry form to describe your bathroom, the changes you are considering, and the best way to continue the conversation.</p>
+<p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">You can also call {siteConfig.phone} if you would rather talk through the project.</p>
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-4 bg-card border border-border p-4 rounded-xl shadow-sm hover:border-primary/50 transition-colors group max-w-md">
                   <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary transition-all duration-300"><Phone className="w-6 h-6 text-primary group-hover:text-primary-foreground transition-colors duration-300" aria-hidden="true" /></div>
                   <div><h3 className="font-bold text-foreground text-sm mb-0.5">Call the Chandler office</h3><span className="text-primary hover:underline text-lg font-bold block leading-none">{siteConfig.phone}</span></div>
@@ -190,7 +181,7 @@ export default function ContactPage() {
               {serviceLinks.map((service) => (
                 <Link key={service.href} href={service.href} className="group bg-card border border-border rounded-xl p-6 hover:border-primary/50 hover:shadow-sm transition-all">
                   <h3 className="font-serif font-semibold text-xl text-foreground group-hover:text-primary transition-colors">{service.label}</h3>
-                  <p className="mt-3 text-muted-foreground leading-relaxed">{service.description}</p>
+                  <ShortParagraphs text={service.description} className="mt-3 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                   <span className="inline-flex items-center gap-1 mt-4 text-primary text-sm font-semibold">Review this service <ArrowRight className="h-4 w-4" /></span>
                 </Link>
               ))}
@@ -234,7 +225,8 @@ export default function ContactPage() {
 
         <section className="py-16 bg-secondary border-t border-border">
           <div className="w-full max-w-[1200px] mx-auto px-8 lg:px-12">
-            <div className="max-w-3xl mx-auto text-center mb-10"><span className="text-sm font-medium tracking-widest text-primary uppercase">Local planning</span><h2 className="mt-4 text-3xl font-serif font-semibold text-foreground">Chandler and East Valley service areas</h2><p className="mt-3 text-muted-foreground leading-relaxed">ARZ lists Chandler, nearby communities, and several Chandler neighborhoods among its service areas. If you do not see your location, contact the team rather than assuming the project is outside the service area.</p></div>
+            <div className="max-w-3xl mx-auto text-center mb-10"><span className="text-sm font-medium tracking-widest text-primary uppercase">Local planning</span><h2 className="mt-4 text-3xl font-serif font-semibold text-foreground">Chandler and East Valley service areas</h2><p className="mt-3 text-muted-foreground leading-relaxed">ARZ lists Chandler, nearby communities, and several Chandler neighborhoods among its service areas.</p>
+<p className="mt-3 text-muted-foreground leading-relaxed">If you do not see your location, contact the team rather than assuming the project is outside the service area.</p></div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="bg-card border border-border rounded-xl p-6"><h3 className="font-serif font-bold text-foreground text-lg mb-3 text-primary">Chandler resources</h3><p className="text-muted-foreground text-sm leading-relaxed">Start with the <Link href="/bathroom-remodeling-chandler-az/" className="text-primary underline underline-offset-4">Chandler bathroom remodeling hub</Link>, then explore the <Link href="/chandler-az-85224/" className="text-primary underline underline-offset-4">85224</Link>, <Link href="/chandler-az-85225/" className="text-primary underline underline-offset-4">85225</Link>, and <Link href="/chandler-az-85226/" className="text-primary underline underline-offset-4">85226</Link> pages where relevant.</p></div>
               <div className="bg-card border border-border rounded-xl p-6"><h3 className="font-serif font-bold text-foreground text-lg mb-3 text-primary">Nearby communities</h3><p className="text-muted-foreground text-sm leading-relaxed">ARZ also lists <Link href="/bathroom-remodeling-gilbert-az/" className="text-primary underline underline-offset-4">Gilbert</Link>, <Link href="/bathroom-remodeling-queen-creek-az/" className="text-primary underline underline-offset-4">Queen Creek</Link>, <Link href="/bathroom-remodeling-sun-lakes/" className="text-primary underline underline-offset-4">Sun Lakes</Link>, and <Link href="/bathroom-remodeling-phoenix-az/" className="text-primary underline underline-offset-4">Phoenix</Link> among its location resources.</p></div>
@@ -260,7 +252,8 @@ export default function ContactPage() {
         <section className="py-20 bg-primary text-primary-foreground">
           <div className="w-full max-w-[1000px] mx-auto px-8 lg:px-12 text-center">
             <h2 className="text-3xl md:text-4xl font-serif font-semibold">Ready to discuss your Chandler bathroom?</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-primary-foreground/85 leading-relaxed">Call, email, or send the project form with the details you already know. If you are still comparing options, start with the <Link href="/" className="underline underline-offset-4">ARZ Home Remodeling homepage</Link> or review the <Link href="/bathroom-remodeling-chandler-az/" className="underline underline-offset-4">Chandler bathroom remodeling hub</Link>.</p>
+            <p className="mt-4 max-w-2xl mx-auto text-primary-foreground/85 leading-relaxed">Call, email, or send the project form with the details you already know.</p>
+<p className="mt-4 max-w-2xl mx-auto text-primary-foreground/85 leading-relaxed">If you are still comparing options, start with the <Link href="/" className="underline underline-offset-4">ARZ Home Remodeling homepage</Link> or review the <Link href="/bathroom-remodeling-chandler-az/" className="underline underline-offset-4">Chandler bathroom remodeling hub</Link>.</p>
             <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4"><a href={`tel:${siteConfig.phoneClean}`} className="inline-flex items-center justify-center gap-2 rounded-md bg-background px-6 py-3 font-semibold text-foreground hover:bg-background/90 transition-colors"><Phone className="h-4 w-4" /> Call {siteConfig.phone}</a><a href="#project-form" className="inline-flex items-center justify-center gap-2 rounded-md border border-primary-foreground/60 px-6 py-3 font-semibold text-primary-foreground hover:bg-primary-foreground/10 transition-colors">Send project details <ArrowRight className="h-4 w-4" /></a></div>
           </div>
         </section>

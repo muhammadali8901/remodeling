@@ -4,7 +4,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema } from "@/components/seo/json-ld";
 import { getRelatedServices } from "@/lib/bathroom-services";
 
 const Testimonials = dynamic(() => import("@/components/home/testimonials"));
@@ -58,11 +58,6 @@ const faqs = [
       "A comprehensive master bathroom remodel typically takes three to five weeks depending on scope. Custom cabinetry, detailed tile work, and layout changes can extend the timeline. We provide a firm schedule in your written proposal."
   },
   {
-    question: "How much does a master bathroom remodel cost in Chandler, AZ?",
-    answer:
-      "Master bathroom remodeling costs vary depending on the size of the space, material selections (like custom cabinetry or quartz slabs), and whether you are shifting plumbing lines or reconfiguring the layout. We provide free on-site consultations and detailed, line-item written estimates before any work begins, ensuring a fixed-price guarantee. Contact us today to schedule your quote."
-  },
-  {
     question: "Do you handle permits for master bathroom remodels in Chandler?",
     answer:
       "Yes. Anytime structural changes, plumbing relocation, or electrical upgrades are involved, we pull all required Chandler city permits and manage the inspection process."
@@ -104,11 +99,6 @@ export default function MasterBathPage() {
         serviceUrl={`${siteConfig.url}/master-bathroom-remodel`}
       />
       <FAQSchema faqs={faqs} />
-      <PriceSchema
-        serviceName="Master Bathroom Remodel Chandler AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/master-bathroom-remodel`}
-      />
       <Header />
       <main>
         <ServiceHero

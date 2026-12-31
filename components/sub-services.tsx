@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Button } from "@/components/ui/button";
 import { bathroomServices } from "@/lib/bathroom-services";
 import { type LucideIcon } from "lucide-react";
@@ -40,9 +41,7 @@ export default function SubServices({
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-4 text-foreground">
             {title}
           </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            {description}
-          </p>
+          <ShortParagraphs text={description} className="text-muted-foreground text-lg max-w-2xl mx-auto mb-3 last:mb-0" />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -69,9 +68,7 @@ export default function SubServices({
                 <h3 className="font-serif text-xl font-semibold mb-3 text-foreground">
                   {serviceName}
                 </h3>
-                <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
-                  {service.description}
-                </p>
+                <ShortParagraphs text={service.description} className="text-muted-foreground text-sm mb-6 leading-relaxed mb-3 last:mb-0" />
               </div>
               <div>
                 <Button asChild variant="outline" size="sm" className="w-full sm:w-auto h-auto py-2.5 px-4 whitespace-normal break-words text-center text-xs font-semibold leading-snug" aria-label={`Explore our ${serviceName} services`}>

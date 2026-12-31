@@ -4,7 +4,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, BreadcrumbSchema, PriceSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema } from "@/components/seo/json-ld";
 import { bathroomServices, getRelatedServices } from "@/lib/bathroom-services";
 import Link from "next/link";
 import { Shield, CheckCircle, Clock } from "lucide-react";
@@ -21,7 +21,7 @@ const ContactSection = dynamic(() => import("@/components/home/contact-section")
 const SubServices = dynamic(() => import("@/components/sub-services"));
 
 export const metadata: Metadata = {title: "ADA Bathroom Remodeling Chandler AZ | Senior Safety - ARZ",description: "Safe, beautiful walk-in showers in Chandler & Mesa. Certified ADA modifications, senior-safe tub conversions, & grab bars. Get a free estimate today!",
-  openGraph: {title: "ADA Bath Remodel | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore ada bath remodel, custom showers, tile, vanities, clear pricing, and free estimates.",
+  openGraph: {title: "ADA Bath Remodel | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore ada bath remodel, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/ada-bathroom-remodeling/`,
     type: "website",
   },
@@ -70,11 +70,6 @@ export default function ADAPage() {
         serviceName="ADA Bathroom Remodeling in Chandler, Arizona"
         serviceDescription="Certified ADA compliant bathroom remodeling in Chandler, Arizona. Roll-in curbless showers, grab bar installations, and senior safety solutions."
         serviceUrl={`${siteConfig.url}/ada-bathroom-remodeling/`}
-      />
-      <PriceSchema
-        serviceName="ADA Bathroom Remodeling"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/ada-bathroom-remodeling/`}
       />
       <FAQSchema faqs={faqs} />
       <Header />
@@ -133,33 +128,30 @@ export default function ADAPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground text-center">
               Barrier Free Shower Curbs and Structural Grab Bar Wall Anchoring
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Our <strong>ADA bathroom remodeling in Chandler AZ</strong> protects your safety near Sun Lakes. 
-              We utilize advanced framing adjustments and professional backing support to construct fully wheelchair roll in compliant environments.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Strict Technical Compliance Standards:</strong> We don&apos;t guess at accessibility: we build exactly to ADA guidelines. We ensure all accessible showers have at least a <strong className="font-semibold text-foreground">36&quot; x 36&quot; clear interior footprint</strong> (or 30&quot; x 60&quot; for roll in configurations), door clearances widened to a <strong className="font-semibold text-foreground">full 36 inches</strong>, and slip resistance flooring rated at a [Dynamic Coefficient of Friction (DCOF)](/blog/porcelain-vs-ceramic-tile-arizona-shower/) &ge; 0.42 to prevent slips when wet.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">VA SAH and HISA Grant Coordination:</strong> If you are a disabled veteran living in the East Valley, we coordinate directly with the Department of Veterans Affairs. We design and document our bathroom builds to satisfy VA Specially Adapted Housing (SAH) and Home Improvements and Structural Alterations (HISA) grant requirements, ensuring veterans get the complete funding they are entitled to for safety improvements.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Caregiver and Mobility Space Planning:</strong> True accessibility goes beyond grab bars. We plan your bathroom layout with a <strong className="font-semibold text-foreground">60 inch turning radius</strong> to allow seamless wheelchair or walker navigation. We also design vanity and shower placements to provide comfortable, safe spacing for both the homeowner and their caregiver or family nurse.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Our <strong>ADA bathroom remodeling in Chandler AZ</strong> protects your safety near Sun Lakes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We utilize advanced framing adjustments and professional backing support to construct fully wheelchair roll in compliant environments.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Strict Technical Compliance Standards</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We don&apos;t guess at accessibility: we build exactly to ADA guidelines.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We ensure all accessible showers have at least a <strong className="font-semibold text-foreground">36&quot; x 36&quot; clear interior footprint</strong> (or 30&quot; x 60&quot; for roll in configurations), door clearances widened to a <strong className="font-semibold text-foreground">full 36 inches</strong>, and slip resistance flooring rated at a [Dynamic Coefficient of Friction (DCOF)](/blog/porcelain-vs-ceramic-tile-arizona-shower/) &ge; 0.42 to prevent slips when wet.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">VA SAH and HISA Grant Coordination</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">If you are a disabled veteran living in the East Valley, we coordinate directly with the Department of Veterans Affairs.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We design and document our bathroom builds to satisfy VA Specially Adapted Housing (SAH) and Home Improvements and Structural Alterations (HISA) grant requirements, ensuring veterans get the complete funding they are entitled to for safety improvements.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Caregiver and Mobility Space Planning</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">True accessibility goes beyond grab bars.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We plan your bathroom layout with a <strong className="font-semibold text-foreground">60 inch turning radius</strong> to allow seamless wheelchair or walker navigation.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We also design vanity and shower placements to provide comfortable, safe spacing for both the homeowner and their caregiver or family nurse.</p>
             <div className="grid md:grid-cols-2 gap-6 mt-8">
               <div className="p-6 bg-secondary/50 rounded-2xl border border-border">
                 <h3 className="font-serif text-xl font-medium mb-3 text-foreground">Zero Curb Roll In Shower Pans</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  True roll in showers have no step dam or barrier. We recut and lower the local wood subfloor joists by two inches, creating 
-                  a recessed pocket that sits perfectly level with your bathroom floor for easy wheelchair entry.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed">True roll in showers have no step dam or barrier.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">We recut and lower the local wood subfloor joists by two inches, creating 
+                  a recessed pocket that sits perfectly level with your bathroom floor for easy wheelchair entry.</p>
               </div>
               <div className="p-6 bg-secondary/50 rounded-2xl border border-border">
                 <h3 className="font-serif text-xl font-medium mb-3 text-foreground">Solid Stud Wall Grab Bar Blocking</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  Mounting safety rails onto simple drywall anchors is extremely dangerous. We install thick solid wood blocking securely 
-                  fastened to the wall studs, guaranteeing each grab bar holds up to five hundred pounds without loose play.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed">Mounting safety rails onto simple drywall anchors is extremely dangerous.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">We install thick solid wood blocking securely 
+                  fastened to the wall studs, guaranteeing each grab bar holds up to five hundred pounds without loose play.</p>
               </div>
             </div>
           </div>

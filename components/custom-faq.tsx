@@ -1,3 +1,4 @@
+import ShortParagraphs from "@/components/short-paragraphs";
 interface CustomFAQProps {
   title?: string;
   subtitle?: string;
@@ -27,9 +28,7 @@ export default function CustomFAQ({
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 text-foreground leading-tight">
               {title}
             </h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              {description}
-            </p>
+            <ShortParagraphs text={description} className="text-muted-foreground text-lg max-w-2xl mx-auto mb-3 last:mb-0" />
           </div>
 
           <div className="space-y-4">
@@ -59,7 +58,7 @@ export default function CustomFAQ({
                   </span>
                 </summary>
                 <div className="px-6 pb-6 text-muted-foreground leading-relaxed">
-                  {faq.answer}
+                  <ShortParagraphs text={faq.answer} />
                 </div>
               </details>
             ))}

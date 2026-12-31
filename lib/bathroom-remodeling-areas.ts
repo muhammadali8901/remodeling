@@ -48,14 +48,9 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Hydrophobic glass coatings that resist calcium scale buildup",
       "Custom double vanity configurations with premium solid stone tops",
       "Curbless walk-in showers with Schluter-Kerdi waterproofing systems",
-      "Fixed written pricing with zero hidden fees or change order games",
+      "Clear written scope with no change order games",
     ],
     areaFaqs: [
-      {
-        question: "What is the average cost of a bathroom remodel in Ocotillo?",
-        answer:
-          "A complete master bathroom remodel in Ocotillo is based on your specific custom choices and layout. The final cost depends on materials, plumbing relocations, and luxury features. We provide a fully itemized written quote before any demolition starts.",
-      },
       {
         question: "Do you protect Ocotillo showers from hard water stains?",
         answer:
@@ -94,7 +89,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
     introSection: {
       title: "Safe and Low-Maintenance Bathroom Remodeling for Sun Lakes Residents",
       description:
-        "Sun Lakes is one of the premier active adult communities in the East Valley. Homeowners here value comfort, safety, and independence. Our bathroom remodeling services are designed to help you enjoy your home for years to come. We specialize in converting old, high-sided bathtubs into safe, beautiful walk-in showers.\n\nSafety is our top priority. We install custom walk-in showers with zero-barrier thresholds, making it easy to step in and out. We also install secure backing inside your walls to support heavy-duty grab bars that hold up to five hundred pounds. We use premium slip-resistant floor tiles that meet or exceed standard safety guidelines, ensuring a stable surface even when wet. Our team also installs comfort-height toilets and accessible vanities that reduce the need for bending.\n\nWe understand that home renovations can be disruptive. That is why our local crews work efficiently to complete your project on time. We serve all neighborhoods in Sun Lakes, including Oakwood, Ironwood, and Cottonwood Country Clubs. We handle all required municipal permits from the local building division. From simple safety updates to full bathroom transformations, we provide fixed written quotes with zero hidden costs.",
+        "Sun Lakes is one of the premier active adult communities in the East Valley. Homeowners here value comfort, safety, and independence. Our bathroom remodeling services are designed to help you enjoy your home for years to come. We specialize in converting old, high-sided bathtubs into safe, beautiful walk-in showers.\n\nSafety is our top priority. We install custom walk-in showers with zero-barrier thresholds, making it easy to step in and out. We also install secure backing inside your walls to support heavy-duty grab bars that hold up to five hundred pounds. We use premium slip-resistant floor tiles that meet or exceed standard safety guidelines, ensuring a stable surface even when wet. Our team also installs comfort-height toilets and accessible vanities that reduce the need for bending.\n\nWe understand that home renovations can be disruptive. That is why our local crews work efficiently to complete your project on time. We serve all neighborhoods in Sun Lakes, including Oakwood, Ironwood, and Cottonwood Country Clubs. We handle all required municipal permits from the local building division. From simple safety updates to full bathroom transformations, we provide clear written scopes.",
     },
     localTrustSignals: [
       "professional Arizona contractor -  certified",
@@ -120,11 +115,6 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
         question: "Are grab bars safe to use if installed on tile?",
         answer:
           "Grab bars are only safe if they are anchored to solid wood framing behind the wall. During demolition, we install heavy-duty wood blocking between the wall studs. This ensures your grab bars are fully secure and will not pull loose.",
-      },
-      {
-        question: "How much does a walk-in shower remodel cost in Sun Lakes?",
-        answer:
-          "A tub-to-shower conversion in Sun Lakes is priced based on your custom material choices. We offer free, detailed estimates so you can plan your project with confidence.",
       },
       {
         question: "Do you offer slip-resistant flooring options?",
@@ -154,7 +144,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
     introSection: {
       title: "Expert Bathroom Remodeling for Downtown Chandler's Unique Homes",
       description:
-        "Downtown Chandler is a vibrant hub featuring a beautiful mix of historic bungalows, Craftsman cottages, and modern urban townhomes. Renovation in this area requires a high level of skill. Older homes often have outdated plumbing, unlevel floors, and historic character that must be respected.\n\nOur team specializes in upgrading historic bathrooms while preserving their vintage charm. During demolition, we carefully inspect the older wood framing and replace any rotted studs. We level sagging floors using structural sister joists before laying down new tile. We also upgrade old galvanized steel pipes to high-density modern PEX plumbing. This ensures your home has excellent water pressure and is fully protected against leaks.\n\nWhether you live near the Crowne Plaza San Marcos Resort or Chandler High School, we bring expert craftsmanship to your project. We work closely with the City of Chandler building division to secure all required permits and pass local inspections. We design smart, space-saving layouts using floating vanities and pocket doors to maximize tight floor plans. From classic subway tile to modern minimalist designs, we deliver high-quality renovations with a fixed-price guarantee.",
+        "Downtown Chandler is a vibrant hub featuring a beautiful mix of historic bungalows, Craftsman cottages, and modern urban townhomes. Renovation in this area requires a high level of skill. Older homes often have outdated plumbing, unlevel floors, and historic character that must be respected.\n\nOur team specializes in upgrading historic bathrooms while preserving their vintage charm. During demolition, we carefully inspect the older wood framing and replace any rotted studs. We level sagging floors using structural sister joists before laying down new tile. We also upgrade old galvanized steel pipes to high-density modern PEX plumbing. This ensures your home has excellent water pressure and is fully protected against leaks.\n\nWhether you live near the Crowne Plaza San Marcos Resort or Chandler High School, we bring expert craftsmanship to your project. We work closely with the City of Chandler building division to secure all required permits and pass local inspections. We design smart, space-saving layouts using floating vanities and pocket doors to maximize tight floor plans. From classic subway tile to modern minimalist designs, we deliver high-quality renovations with a written scope guarantee.",
     },
     localTrustSignals: [
       "professional Arizona contractor -  certified",
@@ -168,7 +158,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Complete replacement of old galvanized plumbing with modern PEX",
       "Space-saving layouts designed specifically for compact floor plans",
       "Period-appropriate tile designs that respect historic character",
-      "Fixed written quotes with zero hidden fees or change order games",
+      "Clear written scope with no change order games",
     ],
     areaFaqs: [
       {
@@ -185,11 +175,6 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
         question: "Do you need a permit to remodel a bathroom in Downtown Chandler?",
         answer:
           "Yes, the City of Chandler requires permits for structural changes, plumbing relocations, and new electrical circuits. We handle the entire permitting process for you, from submitting drawings to coordinating inspections.",
-      },
-      {
-        question: "What is the cost of a historic bathroom renovation?",
-        answer:
-          "A historic bathroom remodel is priced based on structural needs and material choices. Older homes sometimes require extra structural prep, which we outline clearly in your written estimate.",
       },
     ],
     homeStyles: ["Historic Traditional", "Contemporary", "Transitional", "Modern"],
@@ -228,14 +213,8 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Premium epoxy grout that resists hard water scale and mold",
       "Custom double vanities with natural stone or quartz tops",
       "Dual shower head plumbing loops and digital control valves",
-      "Fixed written proposals with zero hidden costs or surprises",
     ],
     areaFaqs: [
-      {
-        question: "What is the average cost of a master bathroom remodel in Fulton Ranch?",
-        answer:
-          "A premium master bathroom remodel in Fulton Ranch is based on your specific custom choices. Luxury features like custom steam showers, freestanding soaking tubs, and floor-to-ceiling tile panels adjust the project scope. We provide a detailed, itemized quote before work begins.",
-      },
       {
         question: "Do you install digital shower control valves?",
         answer:
@@ -274,21 +253,20 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
     introSection: {
       title: "Durable and Family-Friendly Bathroom Remodeling in Cooper Commons",
       description:
-        "Cooper Commons is a wonderful, family-oriented neighborhood in south Chandler. Busy families need bathrooms that are highly functional, easy to clean, and built to withstand heavy daily use. We specialize in designing and building beautiful bathrooms that keep up with your family's active lifestyle.\n\nWe focus on smart features that make morning routines easier. We can install spacious double sink vanities to reduce conflicts during busy school mornings. We upgrade old builder-grade cabinets with durable plywood construction and soft-close drawers that will not slam. We select high-quality porcelain tiles and stain-resistant urethane grout that are easy to scrub. To prevent mold and mildew in busy family bathrooms, we install high-performance quiet exhaust fans rated under one point zero sones.\n\nWhether you live near Basha High School or Tumbleweed Park, our local crews bring professional service to your home. We work quickly to minimize disruption to your family's routine. We keep a clean workspace and clear all debris daily. We offer flexible financing options to help you plan your project, and we stand behind our work with a two year warranty.",
+        "Cooper Commons is a wonderful, family-oriented neighborhood in south Chandler. Busy families need bathrooms that are highly functional, easy to clean, and built to withstand heavy daily use. We specialize in designing and building beautiful bathrooms that keep up with your family's active lifestyle.\n\nWe focus on smart features that make morning routines easier. We can install spacious double sink vanities to reduce conflicts during busy school mornings. We upgrade old builder-grade cabinets with durable plywood construction and soft-close drawers that will not slam. We select high-quality porcelain tiles and stain-resistant urethane grout that are easy to scrub. To prevent mold and mildew in busy family bathrooms, we install high-performance quiet exhaust fans rated under one point zero sones.\n\nWhether you live near Basha High School or Tumbleweed Park, our local crews bring professional service to your home. We work quickly to minimize disruption to your family's routine. We keep a clean workspace and clear all debris daily. We stand behind our work with a two year warranty.",
     },
     localTrustSignals: [
       "professional Arizona contractor -  certified",
       "Specializing in family-friendly and durable bathroom designs",
       "Two year workmanship warranty on every Cooper Commons project",
       "Highly rated by local Cooper Commons families",
-      "Flexible financing options with competitive rates",
     ],
     areaBenefits: [
       "Double sink vanity upgrades to improve morning routines",
       "Easy-clean porcelain tile and stain-resistant grout systems",
       "Quiet, high-performance exhaust fans to prevent mold growth",
       "Durable plywood cabinets with quiet soft-close hardware",
-      "Fixed pricing with zero hidden fees or surprise charges",
+      "Clear written scope with no surprise changes",
     ],
     areaFaqs: [
       {
@@ -306,11 +284,6 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
         answer:
           "Yes. While having another bathroom is easier, we plan our construction phases to minimize downtime. We ensure your toilet is reinstalled and functional at the end of each workday, and we complete the project as quickly as possible.",
       },
-      {
-        question: "How much does a guest bathroom remodel cost in Cooper Commons?",
-        answer:
-          "A standard family or guest bathroom remodel in Cooper Commons is priced based on your layout and material selections. We offer free, detailed estimates so you know exactly what is included.",
-      },
     ],
     homeStyles: ["Contemporary", "Modern", "Transitional", "Farmhouse"],
     serviceHighlights: [
@@ -319,7 +292,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Storage optimization",
       "Durable finishes",
       "Flexible scheduling",
-      "Budget-friendly options",
+      "Practical options",
     ],
   },
   "fox-crossing": {
@@ -334,7 +307,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
     introSection: {
       title: "Value-Rich and Energy-Efficient Bathroom Remodeling for Fox Crossing",
       description:
-        "Fox Crossing is a quiet, well-established community located in west Chandler, very close to major local employers like the Intel Ocotillo campus. Homes in this desirable community feature great layouts but are often ready for a modern style and utility upgrade. We help local homeowners add beauty, water efficiency, and lasting value to their properties.\n\nWe specialize in high-value, efficient bathroom upgrades. We install modern, water-saving EPA WaterSense certified toilets and low-flow shower heads that help reduce your monthly utility bills without sacrificing water pressure. We build clean, modern walk-in showers using premium acrylic wall surrounds or custom tile work. We replace old laminate countertops with gorgeous, durable quartz or granite. All electrical updates include energy-efficient LED lighting and code-compliant GFCI outlets for maximum safety.\n\nOur local crews are fully professional, insured, and bonded. We respect your home, keeping dust contained during construction and disposing of all old materials properly. We handle all required municipal permits from the City of Chandler building division. We stand behind every project with a two year workmanship warranty and a fixed-price guarantee, giving you complete peace of mind.",
+        "Fox Crossing is a quiet, well-established community located in west Chandler, very close to major local employers like the Intel Ocotillo campus. Homes in this desirable community feature great layouts but are often ready for a modern style and utility upgrade. We help local homeowners add beauty, water efficiency, and lasting value to their properties.\n\nWe specialize in high-value, efficient bathroom upgrades. We install modern, water-saving EPA WaterSense certified toilets and low-flow shower heads that help reduce your monthly utility use without sacrificing water pressure. We build clean, modern walk-in showers using premium acrylic wall surrounds or custom tile work. We replace old laminate countertops with gorgeous, durable quartz or granite. All electrical updates include energy-efficient LED lighting and code-compliant GFCI outlets for maximum safety.\n\nOur local crews are fully professional, insured, and bonded. We respect your home, keeping dust contained during construction and disposing of all old materials properly. We handle all required municipal permits from the City of Chandler building division. We stand behind every project with a two year workmanship warranty and a written scope guarantee, giving you complete peace of mind.",
     },
     localTrustSignals: [
       "professional Arizona contractor -  certified",
@@ -344,7 +317,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Fixed written proposals with zero surprise charge-overs",
     ],
     areaBenefits: [
-      "EPA WaterSense certified fixtures to reduce utility bills",
+      "EPA WaterSense certified fixtures to reduce utility use",
       "Durable quartz countertops that resist stains and scratches",
       "Direct-to-stud walk-in shower conversions for quick updates",
       "Energy-efficient LED lighting and modern safety outlets",
@@ -357,11 +330,6 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
           "A tub-to-shower conversion replaces your old, unused bathtub with a spacious walk-in shower. This modern upgrade makes your bathroom feel larger, improves safety, and adds strong appeal for future buyers when you decide to sell.",
       },
       {
-        question: "How much can I save with water-efficient fixtures?",
-        answer:
-          "By installing EPA WaterSense certified low-flow toilets and faucets, you can reduce your bathroom water usage by up to twenty to thirty percent. This helps conserve water in our desert climate while lowering your monthly Chandler utility bill.",
-      },
-      {
         question: "How long does a standard bathroom upgrade take in Fox Crossing?",
         answer:
           "A standard guest bathroom update or tub swap typically takes ten to fourteen days of active work. A larger master bathroom remodel takes three to four weeks. We provide a detailed timeline before any work begins.",
@@ -369,7 +337,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       {
         question: "Do you offer a warranty on your bathroom remodeling?",
         answer:
-          "Yes. We offer a comprehensive two year workmanship warranty on all our remodeling work. If any installation issue arises within two years, our team will return and resolve it at absolutely no cost to you.",
+          "Yes. We offer a comprehensive two year workmanship warranty on all our remodeling work. If any installation issue arises within two years, our team will return and resolve it under the warranty terms.",
       },
     ],
     homeStyles: ["Contemporary", "Modern", "Transitional", "Minimalist"],
@@ -408,7 +376,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Stain-resistant epoxy grout that prevents mineral scaling",
       "Custom layout modifications and structural wall removals",
       "Energy-efficient LED lighting and code-compliant plumbing upgrades",
-      "Fixed written pricing with zero hidden fees or change orders",
+      "Clear written scope with no surprise changes",
     ],
     areaFaqs: [
       {
@@ -468,7 +436,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Stain-resistant epoxy grout that prevents mineral scaling",
       "Custom layout modifications and structural wall removals",
       "Energy-efficient LED lighting and code-compliant plumbing upgrades",
-      "Fixed written pricing with zero hidden fees or change orders",
+      "Clear written scope with no surprise changes",
     ],
     areaFaqs: [
       {
@@ -528,7 +496,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Stain-resistant epoxy grout that prevents mineral scaling",
       "Custom layout modifications and structural wall removals",
       "Energy-efficient LED lighting and code-compliant plumbing upgrades",
-      "Fixed written pricing with zero hidden fees or change orders",
+      "Clear written scope with no surprise changes",
     ],
     areaFaqs: [
       {
@@ -588,7 +556,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Stain-resistant epoxy grout that prevents mineral scaling",
       "Custom layout modifications and structural wall removals",
       "Energy-efficient LED lighting and code-compliant plumbing upgrades",
-      "Fixed written pricing with zero hidden fees or change orders",
+      "Clear written scope with no surprise changes",
     ],
     areaFaqs: [
       {
@@ -648,7 +616,7 @@ export const bathroomRemodelingAreas: Record<string, AreaData> = {
       "Stain-resistant epoxy grout that prevents mineral scaling",
       "Custom layout modifications and structural wall removals",
       "Energy-efficient LED lighting and code-compliant plumbing upgrades",
-      "Fixed written pricing with zero hidden fees or change orders",
+      "Clear written scope with no surprise changes",
     ],
     areaFaqs: [
       {

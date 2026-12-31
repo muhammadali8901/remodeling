@@ -11,6 +11,7 @@ import { getFeaturedGalleryItems } from "@/lib/actions/gallery"
 import type { GalleryItem } from "@/lib/types"
 import { defaultGalleryItems } from "@/lib/seed-blog"
 import { siteConfig } from "@/lib/site-config"
+import ShortParagraphs from "@/components/short-paragraphs";
 
 const categories = [
   { value: "all", label: "All Projects" },
@@ -148,9 +149,8 @@ export default function GalleryPage() {
               <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground text-balance leading-tight">
                 Bathroom Remodeling Project Gallery in Chandler, AZ
               </h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-                Browse visual directions for showers, tubs, tile, flooring, vanities, lighting, and more. Use the gallery to find details you like, then bring those ideas to a bathroom remodeling conversation for your Chandler, Arizona home.
-              </p>
+              <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">Browse visual directions for showers, tubs, tile, flooring, vanities, lighting, and more.</p>
+<p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">Use the gallery to find details you like, then bring those ideas to a bathroom remodeling conversation for your Chandler, Arizona home.</p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                   <Link href="/contact/">Share Your Bathroom Idea <ArrowRight className="ml-2 h-4 w-4" /></Link>
@@ -173,7 +173,7 @@ export default function GalleryPage() {
               ].map((item) => (
                 <div key={item.title} className="rounded-2xl border border-border bg-card p-6">
                   <h2 className="font-serif text-2xl text-foreground">{item.title}</h2>
-                  <p className="mt-3 text-muted-foreground leading-relaxed">{item.text}</p>
+                  <ShortParagraphs text={item.text} className="mt-3 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -204,9 +204,8 @@ export default function GalleryPage() {
             <div className="max-w-4xl mx-auto text-center mb-10">
               <span className="text-sm font-medium tracking-widest text-primary uppercase">Explore the visual examples</span>
               <h2 id="gallery-grid-heading" className="mt-3 text-3xl md:text-4xl font-serif font-semibold text-foreground">Find a direction for your bathroom</h2>
-              <p className="mt-4 text-muted-foreground leading-relaxed">
-                Select a category, then open an image for a larger view. Where both images are available, you can switch between before and after. Each room has its own dimensions, products, and existing conditions, so use the gallery as inspiration rather than a promise that a project will look identical.
-              </p>
+              <p className="mt-4 text-muted-foreground leading-relaxed">Select a category, then open an image for a larger view. Where both images are available, you can switch between before and after.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">Each room has its own dimensions, products, and existing conditions, so use the gallery as inspiration rather than a promise that a project will look identical.</p>
             </div>
             {loading ? (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-busy="true" aria-label="Loading gallery images">
@@ -263,7 +262,7 @@ export default function GalleryPage() {
               ].map((item) => (
                 <Link key={item.href} href={item.href} className="group rounded-2xl border border-border bg-background p-6 transition-colors hover:border-primary/50">
                   <h3 className="font-serif text-2xl text-foreground group-hover:text-primary transition-colors">{item.title}</h3>
-                  <p className="mt-3 text-muted-foreground leading-relaxed">{item.text}</p>
+                  <ShortParagraphs text={item.text} className="mt-3 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                   <span className="mt-4 inline-flex items-center text-sm font-medium text-primary">Explore service <ArrowRight className="ml-2 h-4 w-4" /></span>
                 </Link>
               ))}
@@ -281,7 +280,7 @@ export default function GalleryPage() {
               {faqs.map((faq) => (
                 <details key={faq.question} className="group rounded-2xl border border-border bg-card p-6">
                   <summary className="cursor-pointer list-none pr-8 font-serif text-xl font-semibold text-foreground marker:hidden">{faq.question}</summary>
-                  <p className="mt-4 text-muted-foreground leading-relaxed">{faq.answer}</p>
+                  <ShortParagraphs text={faq.answer} className="mt-4 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                 </details>
               ))}
             </div>
@@ -292,7 +291,8 @@ export default function GalleryPage() {
           <div className="container mx-auto px-4 text-center">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold">Have a bathroom idea you want to discuss?</h2>
-              <p className="mt-4 text-primary-foreground/85 leading-relaxed">Send ARZ Home Remodeling the image, feature, or problem that caught your attention. Include the Chandler area, what you want to change, and whether the project involves a shower, tub, tile, flooring, vanity, lighting, or accessibility.</p>
+              <p className="mt-4 text-primary-foreground/85 leading-relaxed">Send ARZ Home Remodeling the image, feature, or problem that caught your attention.</p>
+<p className="mt-4 text-primary-foreground/85 leading-relaxed">Include the Chandler area, what you want to change, and whether the project involves a shower, tub, tile, flooring, vanity, lighting, or accessibility.</p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" variant="secondary"><Link href="/contact/">Share Your Bathroom Project <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
                 <Button asChild size="lg" variant="outline" className="border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10"><a href={`tel:${siteConfig.phoneClean}`}>Call {siteConfig.phone}</a></Button>
@@ -315,7 +315,7 @@ export default function GalleryPage() {
             </div>
             <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-                <div><h3 className="text-white text-2xl font-serif font-semibold">{selectedItem.title}</h3>{selectedItem.description && <p className="text-white/80 mt-2 max-w-2xl leading-relaxed">{selectedItem.description}</p>}</div>
+                <div><h3 className="text-white text-2xl font-serif font-semibold">{selectedItem.title}</h3>{selectedItem.description && <ShortParagraphs text={selectedItem.description} className="text-white/80 mt-2 max-w-2xl leading-relaxed mb-3 last:mb-0" />}</div>
                 {selectedItem.beforeImage && selectedItem.afterImage && <Button variant="outline" size="default" className="bg-white/10 border-white/30 text-white hover:bg-white/20 rounded-full px-6" onClick={() => setShowBefore(!showBefore)} aria-label={showBefore ? "Show After image" : "Show Before image"}><ArrowLeftRight className="mr-2 h-4 w-4" aria-hidden="true" />{showBefore ? "Show After" : "Show Before"}</Button>}
               </div>
             </div>

@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Ahwatukee, AZ | ARZ Home Remodeling",
@@ -82,11 +83,6 @@ const ahwatukeeFaqs = [
     question: "Do you need a permit for bathroom remodeling in Ahwatukee?",
     answer:
       "Permit requirements depend on the scope of work. Plumbing, electrical, structural, and other substantial modifications may require permits and inspections.",
-  },
-  {
-    question: "How much does a bathroom remodel cost in Ahwatukee, AZ?",
-    answer:
-      "The cost depends on the bathroom size, demolition, plumbing changes, tile, fixtures, vanity, glass, and other selections. An in-home evaluation provides a more accurate project estimate.",
   },
   {
     question: "Can you remodel only my shower?",
@@ -245,28 +241,6 @@ const ahwatukeeCommunities = [
   },
 ];
 
-const costTypes = [
-  {
-    title: "Guest Bathroom Update",
-    desc: "Vanity, fixtures, paint, lighting, and other focused improvements.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Full Guest Bathroom Remodel",
-    desc: "Shower or tub work, tile, flooring, vanity, fixtures, and other finishes.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Tub-to-Shower Conversion",
-    desc: "Tub removal, shower preparation, waterproofing, tile, fixtures, and enclosure options.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Primary Bathroom Remodel",
-    desc: "A complete renovation involving the shower, vanity, flooring, lighting, fixtures, and other selected improvements.",
-    est: "Free Custom Estimate",
-  },
-];
 
 const benefitsList = [
   {
@@ -321,11 +295,6 @@ export default function AhwatukeeBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-ahwatukee-az/`}
       />
       <FAQSchema faqs={ahwatukeeFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Ahwatukee AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-ahwatukee-az/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO SECTION */}
@@ -346,15 +315,18 @@ export default function AhwatukeeBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Renovations Designed for Ahwatukee Homes
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Ahwatukee offers a mix of established neighborhoods, family homes, and properties throughout the Foothills. As these homes age or homeowners&apos; needs change, bathrooms can become outdated, difficult to maintain, or inefficiently arranged.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Common improvements include replacing older tub and shower combinations, increasing shower space, updating worn tile and flooring, adding storage, and replacing outdated vanities and fixtures.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              At <strong className="font-semibold text-foreground">ARZ Home Remodeling</strong>, we tailor each renovation to the existing space rather than relying on a one-size-fits-all design. Whether you&apos;re updating a guest bathroom, converting a rarely used tub, or planning a complete primary bathroom renovation, we coordinate the remodeling work around your goals and the home&apos;s existing conditions.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Ahwatukee offers a mix of established neighborhoods, family homes, and properties throughout the Foothills.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">As these homes age or homeowners&apos; needs change, bathrooms can become outdated, difficult to maintain, or inefficiently arranged.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Common improvements include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Replacing older tub and shower combinations</li>
+<li>Increasing shower space</li>
+<li>Updating worn tile and flooring</li>
+<li>Adding storage</li>
+<li>Replacing outdated vanities and fixtures</li>
+</ul>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">At <strong className="font-semibold text-foreground">ARZ Home Remodeling</strong>, we tailor each renovation to the existing space rather than relying on a one-size-fits-all design.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">Whether you&apos;re updating a guest bathroom, converting a rarely used tub, or planning a complete primary bathroom renovation, we coordinate the remodeling work around your goals and the home&apos;s existing conditions.</p>
 
             <div className="bg-secondary p-8 rounded-2xl border border-border mb-8 shadow-sm">
               <h3 className="font-semibold text-foreground text-lg mb-4">
@@ -448,8 +420,8 @@ export default function AhwatukeeBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -562,7 +534,7 @@ export default function AhwatukeeBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-background rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -620,42 +592,6 @@ export default function AhwatukeeBathroomRemodelingPage() {
         {/* Local Trust Badge */}
         <LocalTrust cityName="Ahwatukee" />
 
-        {/* SECTION 10: COST GUIDE */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                Ahwatukee Bathroom Remodel Cost Guide
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                There is no single price for a bathroom renovation because project costs depend on the size, condition, materials, and scope of work.
-              </p>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-6 mb-8">
-              {costTypes.map((c) => (
-                <div key={c.title} className="bg-background p-6 rounded-2xl border border-border shadow-sm flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{c.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{c.desc}</p>
-                  </div>
-                  <span className="text-primary font-semibold text-sm pt-3 border-t border-border/60">{c.est}</span>
-                </div>
-              ))}
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request an Ahwatukee Bathroom Remodeling Estimate →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 11: PROCESS SECTION */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8">
@@ -671,7 +607,7 @@ export default function AhwatukeeBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}

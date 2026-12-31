@@ -19,6 +19,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Shower Remodeling Chandler AZ | Walk-In Showers & ARZ Home",
@@ -304,9 +305,8 @@ export default function ShowerRemodelingPage() {
                 ))}
               </div>
 
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                The shower should be planned around the existing bathroom rather than forcing a standard configuration into every space. For homeowners replacing an underused bathtub, a <Link href="/tub-to-shower-conversion/" className="text-primary font-bold hover:underline">tub-to-shower conversion</Link> can also create a walk-in shower while working within the existing bathroom footprint.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-6">The shower should be planned around the existing bathroom rather than forcing a standard configuration into every space.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">For homeowners replacing an underused bathtub, a <Link href="/tub-to-shower-conversion/" className="text-primary font-bold hover:underline">tub-to-shower conversion</Link> can also create a walk-in shower while working within the existing bathroom footprint.</p>
             </div>
           </div>
         </section>
@@ -325,9 +325,8 @@ export default function ShowerRemodelingPage() {
                 <p className="text-muted-foreground text-base leading-relaxed mb-4">
                   Tile is one of the most visible parts of a remodeled shower, but proper preparation beneath the tile is equally important.
                 </p>
-                <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                  Shower tile can be used on shower walls, floors, niches, benches, accent walls, and transitional areas. Homeowners choose porcelain or ceramic tile in different sizes, patterns, textures, and finishes tailored to maintenance needs.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed mb-4">Shower tile can be used on shower walls, floors, niches, benches, accent walls, and transitional areas.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">Homeowners choose porcelain or ceramic tile in different sizes, patterns, textures, and finishes tailored to maintenance needs.</p>
                 <Link href="/bathroom-tile-installation/" className="text-primary font-bold hover:underline inline-flex items-center text-base">
                   <span>Explore Bathroom Tile Installation</span>
                   <ArrowRight className="w-4 h-4 ml-1" />
@@ -382,9 +381,8 @@ export default function ShowerRemodelingPage() {
                 <h2 className="font-serif text-3xl font-bold text-foreground mb-4">
                   Tub-to-Shower Conversion in Chandler
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-                  If you rarely use your bathtub, converting it into a shower makes better use of the existing footprint. Tub removal, waterproofing, wall tile, floor slope, storage, and glass create a modern bathing area.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-4">If you rarely use your bathtub, converting it into a shower makes better use of the existing footprint.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">Tub removal, waterproofing, wall tile, floor slope, storage, and glass create a modern bathing area.</p>
                 <Link href="/tub-to-shower-conversion/" className="text-primary font-bold hover:underline inline-flex items-center text-base">
                   <span>Explore Tub-to-Shower Conversion</span>
                   <ArrowRight className="w-4 h-4 ml-1" />
@@ -398,9 +396,8 @@ export default function ShowerRemodelingPage() {
                 <h2 className="font-serif text-3xl font-bold text-foreground mb-4">
                   Primary Bathroom Shower Remodeling
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-                  The shower is often one of the most important elements of a primary bathroom renovation. Larger shower footprints, custom tile, multiple fixtures, recessed niches, seating, and lighting create a functional daily retreat.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-4">The shower is often one of the most important elements of a primary bathroom renovation.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">Larger shower footprints, custom tile, multiple fixtures, recessed niches, seating, and lighting create a functional daily retreat.</p>
                 <Link href="/master-bathroom-remodel/" className="text-primary font-bold hover:underline inline-flex items-center text-base">
                   <span>Explore Primary Bathroom Remodeling</span>
                   <ArrowRight className="w-4 h-4 ml-1" />
@@ -552,9 +549,7 @@ export default function ShowerRemodelingPage() {
                   <h3 className="font-serif text-2xl font-bold text-foreground mb-3 relative z-10">
                     {stepItem.step} — {stepItem.title}
                   </h3>
-                  <p className="text-muted-foreground text-base leading-relaxed relative z-10">
-                    {stepItem.body}
-                  </p>
+                  <ShortParagraphs text={stepItem.body} className="text-muted-foreground text-base leading-relaxed relative z-10 mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -608,9 +603,8 @@ export default function ShowerRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6 text-foreground">
                 Walk-In Shower Installation &amp; Accessible Features in Chandler
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                Replacing a bathtub with a walk-in shower can make daily bathing easier to enter and use. The layout is planned around the existing footprint, drain location, waterproofing, and the slope needed to keep water moving toward the drain.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-6">Replacing a bathtub with a walk-in shower can make daily bathing easier to enter and use.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The layout is planned around the existing footprint, drain location, waterproofing, and the slope needed to keep water moving toward the drain.</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
                 {["Low-threshold or curbless entry", "Grab bars placed for the user", "Built-in bench or shower seat", "Handheld shower on a slide bar", "Slip-resistant shower floor tile", "Glass door or open entry"].map((item) => (
                   <div key={item} className="flex items-center gap-3 bg-secondary/60 border border-border p-4 rounded-xl">
@@ -733,9 +727,7 @@ export default function ShowerRemodelingPage() {
                       <HelpCircle className="w-6 h-6 text-primary shrink-0 mt-0.5" />
                       <span>{faq.question}</span>
                     </h3>
-                    <p className="text-muted-foreground text-base leading-relaxed pl-9">
-                      {faq.answer}
-                    </p>
+                    <ShortParagraphs text={faq.answer} className="text-muted-foreground text-base leading-relaxed pl-9 mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>

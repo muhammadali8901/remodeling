@@ -1,4 +1,5 @@
 import { CheckCircle } from "lucide-react";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 const issues = [
   "Outdated fixtures and finishes",
@@ -39,9 +40,7 @@ export default function IssuesSolved({
             </p>
           )}
           {description && (
-            <p className="text-muted-foreground text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
-              {description}
-            </p>
+            <ShortParagraphs text={description} className="text-muted-foreground text-lg mb-12 max-w-2xl mx-auto leading-relaxed mb-3 last:mb-0" />
           )}
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -59,7 +58,7 @@ export default function IssuesSolved({
                     ) : issue.title ? (
                       <>
                         <h3 className="font-semibold text-foreground mb-1 text-base">{issue.title}</h3>
-                        <p className="text-muted-foreground text-sm">{issue.description}</p>
+                        <ShortParagraphs text={issue.description ?? ""} className="text-muted-foreground text-sm mb-3 last:mb-0" />
                       </>
                     ) : (
                       <>

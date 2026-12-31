@@ -35,6 +35,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Apache Junction AZ | ARZ Home Remodeling",
@@ -472,7 +473,7 @@ export default function ApacheJunctionPage() {
                 >
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
 
                     {svc.features && (
                       <ul className="space-y-2 mb-4">
@@ -486,7 +487,7 @@ export default function ApacheJunctionPage() {
                     )}
 
                     {svc.detail && (
-                      <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                      <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                     )}
                   </div>
                   <Link
@@ -527,7 +528,7 @@ export default function ApacheJunctionPage() {
                 <div key={cat.title} className="bg-background p-6 md:p-8 rounded-2xl border border-border shadow-sm flex flex-col justify-between">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{cat.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{cat.description}</p>
+                    <ShortParagraphs text={cat.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
                   </div>
                   <Link href={cat.href} className="text-primary text-sm font-semibold hover:underline mt-auto">
                     Learn More →
@@ -555,7 +556,7 @@ export default function ApacheJunctionPage() {
               {problemsSolved.map((prob) => (
                 <div key={prob.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{prob.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{prob.description}</p>
+                  <ShortParagraphs text={prob.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -578,9 +579,8 @@ export default function ApacheJunctionPage() {
               <p className="text-muted-foreground text-base leading-relaxed mb-4">
                 Before recommending materials or finishes, we consider the existing layout, condition of the bathroom, plumbing locations, available space, storage requirements, and the goals of the homeowner.
               </p>
-              <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                For shower and wet-area renovations, proper preparation and moisture management are particularly important. Tile, grout, waterproofing, drainage, and shower construction should all work together as part of the finished system.
-              </p>
+              <p className="text-muted-foreground text-base leading-relaxed mb-4">For shower and wet-area renovations, proper preparation and moisture management are particularly important.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">Tile, grout, waterproofing, drainage, and shower construction should all work together as part of the finished system.</p>
               <p className="text-foreground font-semibold text-base">
                 The goal is simple: build a bathroom that looks good while remaining practical for everyday use.
               </p>
@@ -611,9 +611,8 @@ export default function ApacheJunctionPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 mb-4 text-foreground">
                 Bathroom Remodeling in the Superstition Foothills &amp; Nearby Areas
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed">
-                Apache Junction homeowners have different design preferences depending on the property and surrounding community. Some homes benefit from warm, natural finishes that complement the desert environment, while others are better suited to clean contemporary designs.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">Apache Junction homeowners have different design preferences depending on the property and surrounding community.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">Some homes benefit from warm, natural finishes that complement the desert environment, while others are better suited to clean contemporary designs.</p>
             </div>
 
             <div className="bg-secondary/60 rounded-2xl p-6 md:p-8 border border-border mb-8">
@@ -696,9 +695,8 @@ export default function ApacheJunctionPage() {
               <p className="text-muted-foreground text-base leading-relaxed mb-4">
                 Cosmetic improvements may have different requirements from projects involving plumbing changes, electrical work, structural modifications, or other regulated construction.
               </p>
-              <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                Before work begins, the applicable requirements should be confirmed for the specific project. If your renovation requires permitting or inspections, the project should be planned around the applicable local requirements.
-              </p>
+              <p className="text-muted-foreground text-base leading-relaxed mb-4">Before work begins, the applicable requirements should be confirmed for the specific project.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">If your renovation requires permitting or inspections, the project should be planned around the applicable local requirements.</p>
               <p className="text-foreground font-semibold text-base">
                 Have questions about your project? Contact our team to discuss the scope of your bathroom remodel.
               </p>
@@ -727,7 +725,7 @@ export default function ApacheJunctionPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -746,9 +744,15 @@ export default function ApacheJunctionPage() {
                 <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-3 mb-4 text-foreground">
                   See Examples of Completed Remodeling Work
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed">
-                  Seeing examples of completed remodeling work can help you decide which improvements are right for your own bathroom. Our portfolio can include projects involving walk-in showers, tub-to-shower conversions, vanities, tile, and complete renovations.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed">Seeing examples of completed remodeling work can help you decide which improvements are right for your own bathroom.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">Our portfolio can include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Projects involving walk-in showers</li>
+<li>Tub-to-shower conversions</li>
+<li>Vanities</li>
+<li>Tile</li>
+<li>Complete renovations</li>
+</ul>
               </div>
               <div>
                 <Button

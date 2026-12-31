@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Ocotillo, AZ | ARZ Home Remodeling",
@@ -41,7 +42,6 @@ export const metadata: Metadata = {
     "bathroom tile installation Ocotillo",
     "small bathroom remodeling Ocotillo",
     "accessible bathroom remodeling Ocotillo",
-    "bathroom remodel cost Ocotillo",
     "bathroom remodeling Chandler AZ"
   ],
   openGraph: {
@@ -72,11 +72,6 @@ export const metadata: Metadata = {
 };
 
 const ocotilloFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Ocotillo?",
-    answer:
-      "The cost depends on the bathroom size, materials, plumbing changes, shower or tub configuration, cabinetry, tile, fixtures, and overall project scope. We evaluate the existing bathroom before preparing an estimate.",
-  },
   {
     question: "How long does a bathroom remodel take in Ocotillo?",
     answer:
@@ -265,11 +260,6 @@ export default function OcotilloBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-ocotillo/`}
       />
       <FAQSchema faqs={ocotilloFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Ocotillo"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-ocotillo/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO SECTION */}
@@ -290,12 +280,10 @@ export default function OcotilloBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Remodeling for Ocotillo Homes
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Bathrooms in Ocotillo homes can have very different needs depending on the property&apos;s age, layout, and existing finishes. Some homeowners want to replace an unused garden tub, while others need better storage, a more accessible shower, updated tile, or a complete change to the bathroom layout.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At ARZ Home Remodeling, we approach each bathroom as an individual project rather than applying the same design to every home. We look at the existing layout, plumbing locations, available space, storage needs, lighting, materials, and the way your household uses the room before recommending improvements.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Bathrooms in Ocotillo homes can have very different needs depending on the property&apos;s age, layout, and existing finishes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Some homeowners want to replace an unused garden tub, while others need better storage, a more accessible shower, updated tile, or a complete change to the bathroom layout.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At ARZ Home Remodeling, we approach each bathroom as an individual project rather than applying the same design to every home.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We look at the existing layout, plumbing locations, available space, storage needs, lighting, materials, and the way your household uses the room before recommending improvements.</p>
 
             <div className="bg-secondary p-8 rounded-2xl border border-border mb-8 shadow-sm">
               <h3 className="font-semibold text-foreground text-lg mb-4">
@@ -368,15 +356,14 @@ export default function OcotilloBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Remodeling in Ocotillo, Chandler
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Ocotillo is a well-established Chandler community recognized for its golf course, lakes, landscaped streets, and mix of residential properties. Homes in the area can feature spacious primary bathrooms, separate tubs and showers, large vanity areas, and layouts that were designed around earlier preferences.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Ocotillo is a well-established Chandler community recognized for its golf course, lakes, landscaped streets, and mix of residential properties.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homes in the area can feature spacious primary bathrooms, separate tubs and showers, large vanity areas, and layouts that were designed around earlier preferences.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               That gives homeowners several opportunities when updating an existing bathroom.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              An unused bathtub can become additional shower space. A dated vanity can be replaced with a configuration that provides better storage. Dark or heavily patterned finishes can be replaced with lighter tile and simpler surfaces. A poorly arranged bathroom can also be redesigned around the existing footprint when a full layout change isn&apos;t necessary.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">An unused bathtub can become additional shower space. A dated vanity can be replaced with a configuration that provides better storage.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Dark or heavily patterned finishes can be replaced with lighter tile and simpler surfaces.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A poorly arranged bathroom can also be redesigned around the existing footprint when a full layout change isn&apos;t necessary.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Our bathroom remodeling work in Ocotillo can include properties around <strong className="font-semibold text-foreground">Ocotillo Road, Queen Creek Road, Dobson Road, and the surrounding residential areas of Chandler</strong>.
             </p>
@@ -395,9 +382,8 @@ export default function OcotilloBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Every bathroom remodel starts with the existing space.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              For example, a homeowner with a large but rarely used bathtub may benefit more from a tub-to-shower conversion than from replacing the entire bathroom. Another homeowner may need additional vanity storage, better lighting, new flooring, and an updated shower while keeping the current plumbing locations.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">For example, a homeowner with a large but rarely used bathtub may benefit more from a tub-to-shower conversion than from replacing the entire bathroom.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">Another homeowner may need additional vanity storage, better lighting, new flooring, and an updated shower while keeping the current plumbing locations.</p>
 
             <div className="bg-secondary p-8 rounded-2xl border border-border mb-8 shadow-sm">
               <h3 className="font-semibold text-foreground text-lg mb-4">
@@ -455,9 +441,8 @@ export default function OcotilloBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Remodeling Permits in Chandler
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Some bathroom improvements are primarily finish updates, while others involve plumbing, electrical, structural, or layout changes. Permit requirements can therefore depend on the actual scope of the project.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Some bathroom improvements are primarily finish updates, while others involve plumbing, electrical, structural, or layout changes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Permit requirements can therefore depend on the actual scope of the project.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               If your Ocotillo bathroom renovation involves changes that require municipal approval, the project should be reviewed according to applicable <strong className="font-semibold text-foreground">City of Chandler</strong> requirements before construction begins.
             </p>
@@ -529,8 +514,8 @@ export default function OcotilloBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -583,9 +568,8 @@ export default function OcotilloBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
               A beautiful tiled shower needs more than attractive tile. Water management behind the finished surface is an important part of the installation.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
-              For tiled shower projects, we use a dedicated waterproofing approach appropriate to the shower design. Where specified, systems such as <strong className="font-semibold text-foreground">Schluter-KERDI</strong> can provide a continuous waterproofing layer behind the tile.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">For tiled shower projects, we use a dedicated waterproofing approach appropriate to the shower design.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">Where specified, systems such as <strong className="font-semibold text-foreground">Schluter-KERDI</strong> can provide a continuous waterproofing layer behind the tile.</p>
 
             <div className="bg-secondary p-8 rounded-2xl border border-border mb-8 shadow-sm">
               <h3 className="font-semibold text-foreground text-lg mb-4">
@@ -644,9 +628,8 @@ export default function OcotilloBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl font-semibold text-foreground mb-4">
                   Designing Around Chandler&apos;s Hard Water
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-                  Mineral deposits can become noticeable on shower glass, fixtures, tile, and grout over time. That makes material selection and maintenance considerations particularly important for bathroom renovations in the Chandler area.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-4">Mineral deposits can become noticeable on shower glass, fixtures, tile, and grout over time.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">That makes material selection and maintenance considerations particularly important for bathroom renovations in the Chandler area.</p>
                 <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                   Depending on the application, we can recommend materials and finishes that are easier to maintain.
                 </p>
@@ -684,7 +667,7 @@ export default function OcotilloBathroomRemodelingPage() {
             </div>
 
             <p className="text-muted-foreground text-lg leading-relaxed text-center">
-              The right combination depends on your bathroom, cleaning routine, design preferences, and budget.
+              The right combination depends on your bathroom, cleaning routine, design preferences, and priorities.
             </p>
           </div>
         </section>
@@ -707,86 +690,10 @@ export default function OcotilloBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* SECTION 12: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does Bathroom Remodeling Cost in Ocotillo?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a bathroom renovation depends heavily on the size of the room and the scope of work. A focused shower renovation will generally require a different budget than a complete primary bathroom remodel.
-              </p>
-            </div>
-
-            <div className="bg-background p-8 rounded-2xl border border-border mb-8 shadow-sm">
-              <h3 className="font-semibold text-foreground text-lg mb-4">
-                Factors that influence the total project cost include:
-              </h3>
-              <div className="grid sm:grid-cols-2 gap-3 text-muted-foreground text-sm">
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Bathroom size</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Demolition requirements</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Plumbing changes</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Electrical work</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Shower or tub configuration</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Tile selection</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Vanity and countertop selection</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Glass enclosure</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Flooring & fixtures</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Custom features & layout changes</span>
-                </div>
-              </div>
-            </div>
-
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center">
-              Instead of using one generic price for every bathroom, we evaluate the existing space and the work you actually want completed before preparing the project estimate.
-            </p>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request an Ocotillo Bathroom Remodeling Estimate →
-              </Link>
             </div>
           </div>
         </section>
@@ -806,7 +713,7 @@ export default function OcotilloBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}

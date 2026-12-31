@@ -31,9 +31,8 @@ export default function Hero() {
           </h1>
 
           {/* Subhead / Main Copy */}
-          <p className="text-sm md:text-base lg:text-lg text-white/90 mb-6 leading-relaxed font-light max-w-4xl hero-description">
-            Your bathroom should be comfortable, functional, and built to fit your lifestyle. We provide custom bathroom remodeling in Chandler, AZ, including walk-in showers, bathroom tile installation, bathroom vanity installation, tub-to-shower conversions, and complete bathroom renovations. Schedule your free consultation today.
-          </p>
+          <p className="text-sm md:text-base lg:text-lg text-white/90 mb-6 leading-relaxed font-light max-w-4xl hero-description">Outdated tile, an unused tub, or a shower that is hard to step into?</p>
+<p className="text-sm md:text-base lg:text-lg text-white/90 mb-6 leading-relaxed font-light max-w-4xl hero-description">We design and build custom bathrooms for Chandler homes, including walk-in showers, tub-to-shower conversions, tile, and vanities, starting with a free in-home consultation.</p>
 
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto items-center hero-buttons">
@@ -48,12 +47,15 @@ export default function Hero() {
               </a>
             </Button>
             <Link 
-              href="/contact/" 
+              href="#contact" 
               className="text-white hover:text-accent font-semibold text-base underline transition-colors py-2 px-4 hero-btn-secondary"
             >
-              Get a Free Written Quote →
+              Get My Free Consultation →
             </Link>
           </div>
+          <p className="mt-5 text-xs sm:text-sm font-semibold tracking-wide text-white/85">
+            Free In-Home Consultation · Fully Insured · Chandler, AZ Based
+          </p>
         </div>
       </div>
     </section>

@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -24,6 +24,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Mesa, AZ | ARZ Home Remodeling",
@@ -77,11 +78,6 @@ const mesaFaqs = [
       "Permit requirements depend on the scope of the renovation. Plumbing, electrical, structural, and other substantial modifications may require permits and inspections. We can help determine the requirements for your project.",
   },
   {
-    question: "How much does a tub-to-shower conversion cost in Mesa?",
-    answer:
-      "The price depends on the existing tub, shower dimensions, plumbing requirements, tile selection, waterproofing, glass, fixtures, and other project details. A consultation is the best way to establish an accurate project price.",
-  },
-  {
     question: "How long does a bathroom remodel take in Mesa?",
     answer:
       "The timeline depends on the size and complexity of the project. A focused shower renovation will generally require less time than a complete bathroom gut remodel involving multiple trades.",
@@ -89,7 +85,7 @@ const mesaFaqs = [
   {
     question: "Can you remodel only my shower?",
     answer:
-      "Yes. A bathroom renovation does not necessarily require replacing the entire room. We can focus the project on the shower area when that best fits your goals and budget.",
+      "Yes. A bathroom renovation does not necessarily require replacing the entire room. We can focus the project on the shower area when that best fits your goals and priorities.",
   },
   {
     question: "Do you install curbless walk-in showers?",
@@ -235,28 +231,6 @@ const mesaNeighborhoods = [
   },
 ];
 
-const costTypes = [
-  {
-    title: "Guest Bathroom Update",
-    desc: "A focused update may include a vanity, fixtures, paint, lighting, and other cosmetic improvements.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Full Guest Bathroom Remodel",
-    desc: "A larger renovation may include shower or tub work, tile, flooring, vanity, fixtures, and lighting.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Tub-to-Shower Conversion",
-    desc: "Includes tub removal, shower preparation, waterproofing, tile, fixtures, and enclosure options.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Primary Bathroom Remodel",
-    desc: "A complete renovation can combine shower construction, vanity replacement, flooring, lighting, fixtures, and other improvements.",
-    est: "Free Custom Estimate",
-  },
-];
 
 const mesaAreasList = [
   "Dobson Ranch", "Las Sendas", "Eastmark", "Red Mountain Ranch", "Alta Mesa", "Augusta Ranch", "Mulberry", "Falcon Field", "Central Mesa", "East Mesa", "West Mesa"
@@ -284,11 +258,6 @@ export default function MesaBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-mesa-az/`}
       />
       <FAQSchema faqs={mesaFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Mesa AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-mesa-az/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO SECTION */}
@@ -309,15 +278,12 @@ export default function MesaBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Remodeling Designed Around Your Mesa Home
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Mesa has a wide range of homes, from established properties in Dobson Ranch and central Mesa to newer communities such as Eastmark and Cadence. As homes age or families&apos; needs change, bathrooms often become one of the first areas homeowners want to improve.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Outdated tubs, worn flooring, inefficient layouts, aging fixtures, and limited storage can make an otherwise comfortable home feel dated. A well-planned renovation can improve the appearance of the room while making it easier and more comfortable to use every day.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At <strong className="font-semibold text-foreground">ARZ Home Remodeling</strong>, we provide complete bathroom remodeling services tailored to the existing layout and goals of each Mesa home. Whether you are replacing a dated hall bathroom, converting a rarely used tub into a walk-in shower, or creating a larger primary bathroom, we coordinate the project from planning through installation.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Mesa has a wide range of homes, from established properties in Dobson Ranch and central Mesa to newer communities such as Eastmark and Cadence.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">As homes age or families&apos; needs change, bathrooms often become one of the first areas homeowners want to improve.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Outdated tubs, worn flooring, inefficient layouts, aging fixtures, and limited storage can make an otherwise comfortable home feel dated.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A well-planned renovation can improve the appearance of the room while making it easier and more comfortable to use every day.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At <strong className="font-semibold text-foreground">ARZ Home Remodeling</strong>, we provide complete bathroom remodeling services tailored to the existing layout and goals of each Mesa home.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Whether you are replacing a dated hall bathroom, converting a rarely used tub into a walk-in shower, or creating a larger primary bathroom, we coordinate the project from planning through installation.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               Our approach focuses on practical layouts, durable materials, careful waterproofing, and clean finishing details.
             </p>
@@ -341,9 +307,8 @@ export default function MesaBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
                 Local Bathroom Remodeling Throughout Mesa
               </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-3xl mx-auto">
-                Mesa covers a large and diverse area, so remodeling requirements can vary depending on the home&apos;s age, neighborhood, existing plumbing, and planned improvements. We work with homeowners throughout communities such as Dobson Ranch, Las Sendas, Eastmark, Red Mountain Ranch, Alta Mesa, Augusta Ranch, and surrounding Mesa neighborhoods.
-              </p>
+              <p className="text-muted-foreground text-lg mt-4 max-w-3xl mx-auto">Mesa covers a large and diverse area, so remodeling requirements can vary depending on the home&apos;s age, neighborhood, existing plumbing, and planned improvements.</p>
+<p className="text-muted-foreground text-lg mt-4 max-w-3xl mx-auto">We work with homeowners throughout communities such as Dobson Ranch, Las Sendas, Eastmark, Red Mountain Ranch, Alta Mesa, Augusta Ranch, and surrounding Mesa neighborhoods.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6">
@@ -374,8 +339,8 @@ export default function MesaBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -401,9 +366,8 @@ export default function MesaBathroomRemodelingPage() {
                 From Outdated Bathrooms to Functional Modern Spaces
               </h3>
             </div>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              A bathroom renovation can range from a focused shower upgrade to a complete gut remodel. The right scope depends on the home&apos;s existing condition, layout, plumbing, and your goals for the space.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">A bathroom renovation can range from a focused shower upgrade to a complete gut remodel.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The right scope depends on the home&apos;s existing condition, layout, plumbing, and your goals for the space.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               For example, a typical primary bathroom transformation may replace a large unused tub with a spacious walk-in shower, update the shower and bathroom flooring, install a double vanity, and improve lighting and storage.
             </p>
@@ -491,7 +455,7 @@ export default function MesaBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -508,9 +472,8 @@ export default function MesaBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl font-semibold text-foreground mb-4">
                   Designing Bathrooms for Mesa&apos;s Desert Environment
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-                  Arizona homes have their own considerations when selecting bathroom materials and finishes. Mineral deposits, frequent water exposure, strong sunlight, and everyday wear can affect how surfaces look and perform over time.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-4">Arizona homes have their own considerations when selecting bathroom materials and finishes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">Mineral deposits, frequent water exposure, strong sunlight, and everyday wear can affect how surfaces look and perform over time.</p>
                 <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                   We can recommend materials that are easier to maintain and appropriate for the conditions found in Mesa homes.
                 </p>
@@ -552,90 +515,6 @@ export default function MesaBathroomRemodelingPage() {
         {/* Local Trust Badge */}
         <LocalTrust cityName="Mesa" />
 
-        {/* SECTION 11: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-background">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                Mesa Bathroom Remodel Cost
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                Every bathroom renovation is different, so the total project price depends on the scope rather than a single standard rate.
-              </p>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-6 mb-8">
-              {costTypes.map((c) => (
-                <div key={c.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{c.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{c.desc}</p>
-                  </div>
-                  <span className="text-primary font-semibold text-sm pt-3 border-t border-border/60">{c.est}</span>
-                </div>
-              ))}
-            </div>
-
-            <div className="bg-secondary p-8 rounded-2xl border border-border mb-8 shadow-sm">
-              <h3 className="font-semibold text-foreground text-lg mb-4">
-                Factors that can influence the cost include:
-              </h3>
-              <div className="grid sm:grid-cols-2 gap-3 text-muted-foreground text-sm">
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Bathroom size</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Shower or tub configuration</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Amount of demolition</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Plumbing relocation</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Electrical work</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Tile selection</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Vanity and countertop selection</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Glass enclosure</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Accessibility modifications</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Check className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Waterproofing requirements & custom storage</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request a Mesa Bathroom Remodeling Estimate →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 12: PROCESS SECTION */}
         <section className="py-16 lg:py-24 bg-secondary">
           <div className="container mx-auto px-4 lg:px-8">
@@ -651,7 +530,7 @@ export default function MesaBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -716,23 +595,21 @@ export default function MesaBathroomRemodelingPage() {
             <div className="space-y-6">
               <div className="bg-background p-6 rounded-2xl border border-border shadow-sm">
                 <h3 className="font-serif text-xl font-semibold text-foreground mb-2">Waterproofing & Moisture Management</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  Tiled shower installations require proper substrate preparation, waterproofing, drainage, and tile installation. For applicable projects, we use waterproofing systems such as Schluter-KERDI and follow the manufacturer&apos;s installation requirements. The specific waterproofing assembly depends on the shower design and existing construction.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed">Tiled shower installations require proper substrate preparation, waterproofing, drainage, and tile installation.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">For applicable projects, we use waterproofing systems such as Schluter-KERDI and follow the manufacturer&apos;s installation requirements.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">The specific waterproofing assembly depends on the shower design and existing construction.</p>
               </div>
 
               <div className="bg-background p-6 rounded-2xl border border-border shadow-sm">
                 <h3 className="font-serif text-xl font-semibold text-foreground mb-2">Tile & Grout Selection</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  Porcelain and ceramic tile can provide durable surfaces for bathroom floors and walls. Tile size, slip resistance, grout selection, and installation method are considered according to the location where each material will be installed.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed">Porcelain and ceramic tile can provide durable surfaces for bathroom floors and walls.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">Tile size, slip resistance, grout selection, and installation method are considered according to the location where each material will be installed.</p>
               </div>
 
               <div className="bg-background p-6 rounded-2xl border border-border shadow-sm">
                 <h3 className="font-serif text-xl font-semibold text-foreground mb-2">Plumbing & Electrical</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  Bathroom renovations may require plumbing or electrical modifications when fixtures, lighting, outlets, or shower configurations are changed. Where permits or inspections are required, the project is planned around the applicable requirements for the property and scope of work.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed">Bathroom renovations may require plumbing or electrical modifications when fixtures, lighting, outlets, or shower configurations are changed.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">Where permits or inspections are required, the project is planned around the applicable requirements for the property and scope of work.</p>
               </div>
             </div>
           </div>

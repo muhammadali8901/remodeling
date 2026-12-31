@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ShortParagraphs from "@/components/short-paragraphs";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
@@ -74,9 +75,7 @@ export default function ServiceHero({
           <h1 className={titleClassName || "font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-3 leading-tight"}>
             {title}
           </h1>
-          <p className="text-white/90 text-sm sm:text-base md:text-lg mb-5 max-w-[1250px] mx-auto leading-relaxed">
-            {description}
-          </p>
+          <ShortParagraphs text={description} className="text-white/90 text-sm sm:text-base md:text-lg mb-3 last:mb-5 max-w-[1250px] mx-auto leading-relaxed" />
           
           <div className="flex flex-col sm:flex-row gap-3.5 justify-center">
             <Button

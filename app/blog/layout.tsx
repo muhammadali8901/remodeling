@@ -3,8 +3,8 @@ import { siteConfig } from "@/lib/site-config"
 
 export const metadata: Metadata = {title: {
     absolute: "Bathroom Remodel Blog | Chandler AZ Bathroom Remodeling"
-  },description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel blog, custom showers, tile, vanities, clear pricing, and free estimates.",
-  openGraph: {title: "Bathroom Remodel Blog | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel blog, custom showers, tile, vanities, clear pricing, and free estimates.",
+  },description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel blog, custom showers, tile, vanities, clear written scope, and free estimates.",
+  openGraph: {title: "Bathroom Remodel Blog | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel blog, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/blog`,
     type: "website",
     images: [
@@ -17,7 +17,7 @@ export const metadata: Metadata = {title: {
     ],
   },
   twitter: {
-    card: "summary_large_image",title: "Bathroom Remodel Blog | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel blog, custom showers, tile, vanities, clear pricing, and free estimates.",
+    card: "summary_large_image",title: "Bathroom Remodel Blog | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel blog, custom showers, tile, vanities, clear written scope, and free estimates.",
     images: [`${siteConfig.url}/images/blog-hero.jpg`],
   },
   alternates: {

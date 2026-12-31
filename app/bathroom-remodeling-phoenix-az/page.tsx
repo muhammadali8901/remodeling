@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Phoenix, AZ | ARZ Home Remodeling",
@@ -72,11 +73,6 @@ export const metadata: Metadata = {
 };
 
 const phoenixFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Phoenix, AZ?",
-    answer:
-      "The cost depends on bathroom size, existing conditions, demolition, shower or tub configuration, tile, flooring, vanity, fixtures, glass, plumbing, electrical work, and the overall project scope.",
-  },
   {
     question: "How long does a bathroom remodel take in Phoenix?",
     answer:
@@ -316,11 +312,6 @@ export default function PhoenixBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-phoenix-az/`}
       />
       <FAQSchema faqs={phoenixFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Phoenix AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-phoenix-az/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO */}
@@ -344,9 +335,8 @@ export default function PhoenixBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Phoenix homes come in many different styles and layouts, from established neighborhoods with older bathrooms to newer properties with builder-grade finishes.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Over time, bathrooms can develop problems that affect both appearance and everyday use. An outdated tub may take up valuable space, the vanity may provide inadequate storage, or old tile and fixtures may no longer fit the way you want to use the room.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Over time, bathrooms can develop problems that affect both appearance and everyday use.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">An outdated tub may take up valuable space, the vanity may provide inadequate storage, or old tile and fixtures may no longer fit the way you want to use the room.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               A <strong className="font-semibold text-foreground">bathroom remodel in Phoenix, AZ</strong> can address one specific problem or combine several improvements into a complete renovation.
             </p>
@@ -379,9 +369,8 @@ export default function PhoenixBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Phoenix is a large and diverse city, so remodeling requirements can vary significantly between homes and neighborhoods.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              An older bathroom may need a different approach from a newer bathroom that simply needs updated finishes. Some homeowners want to preserve their existing layout, while others want to change the shower, vanity, storage, or overall configuration.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">An older bathroom may need a different approach from a newer bathroom that simply needs updated finishes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Some homeowners want to preserve their existing layout, while others want to change the shower, vanity, storage, or overall configuration.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               We plan each project around the existing space and the improvements that matter most to the homeowner.
             </p>
@@ -454,8 +443,8 @@ export default function PhoenixBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -677,55 +666,6 @@ export default function PhoenixBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION 12: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Phoenix, AZ?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a <strong className="font-semibold text-foreground">bathroom remodel in Phoenix</strong> depends on the size and condition of the existing bathroom and the scope of the renovation.
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                A tub-to-shower conversion has different requirements from a complete primary bathroom renovation.
-              </p>
-            </div>
-
-            <div className="space-y-4 mb-8">
-              <div className="bg-background p-6 rounded-xl border border-border shadow-sm">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Walk-In Shower Remodel</h3>
-                <p className="text-muted-foreground text-sm">Shower preparation, waterproofing, tile, fixtures, storage, and glass.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border shadow-sm">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Tub-to-Shower Conversion</h3>
-                <p className="text-muted-foreground text-sm">Tub removal, shower preparation, tile, fixtures, storage, flooring, and enclosure.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border shadow-sm">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Guest Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">Vanity, shower or tub, tile, flooring, fixtures, and finishing updates.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border shadow-sm">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Primary Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">A broader renovation combining shower, vanity, flooring, tile, lighting, fixtures, and storage improvements.</p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request a Custom Bathroom Remodeling Estimate →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 13: PROCESS */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8">
@@ -741,7 +681,7 @@ export default function PhoenixBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -755,9 +695,8 @@ export default function PhoenixBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground text-center">
               Shower Waterproofing & Bathroom Preparation
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-              Tile is only the visible portion of a shower system. Proper shower preparation can involve substrate preparation, waterproofing, drainage, tile installation, grout, sealants, fixtures, and glass.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Tile is only the visible portion of a shower system.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Proper shower preparation can involve substrate preparation, waterproofing, drainage, tile installation, grout, sealants, fixtures, and glass.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
               Depending on the design, a Phoenix shower remodel may include:
             </p>
@@ -903,12 +842,10 @@ export default function PhoenixBathroomRemodelingPage() {
                 <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                   Phoenix homes can have very different bathroom layouts depending on when they were built and how the property has been updated.
                 </p>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                  Older bathrooms may benefit from replacing dated tubs, tile, vanities, flooring, and fixtures. More recently built homes may need targeted improvements such as a shower upgrade, new vanity, improved storage, or updated finishes.
-                </p>
-                <p className="text-muted-foreground text-lg leading-relaxed">
-                  For homeowners who like their existing layout, a renovation can focus on the surfaces and fixtures that need improvement. When the layout no longer works, the project can be planned around larger changes.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-6">Older bathrooms may benefit from replacing dated tubs, tile, vanities, flooring, and fixtures.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">More recently built homes may need targeted improvements such as a shower upgrade, new vanity, improved storage, or updated finishes.</p>
+                <p className="text-muted-foreground text-lg leading-relaxed">For homeowners who like their existing layout, a renovation can focus on the surfaces and fixtures that need improvement.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">When the layout no longer works, the project can be planned around larger changes.</p>
               </div>
             </div>
           </div>
@@ -958,7 +895,7 @@ export default function PhoenixBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -983,7 +920,7 @@ export default function PhoenixBathroomRemodelingPage() {
               {projectExamples.map((proj) => (
                 <div key={proj.title} className="bg-background p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{proj.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{proj.description}</p>
+                  <ShortParagraphs text={proj.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

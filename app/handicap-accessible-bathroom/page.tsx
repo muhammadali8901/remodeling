@@ -4,7 +4,7 @@ import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   ShieldCheck,
@@ -20,6 +20,7 @@ import {
   Layers,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Accessible Bathroom Remodeling Chandler AZ | ARZ Home",
@@ -187,11 +188,6 @@ export default function AccessibleBathroomPage() {
         serviceUrl={`${siteConfig.url}/handicap-accessible-bathroom/`}
       />
       <FAQSchema faqs={accessibleFaqs} />
-      <PriceSchema
-        serviceName="Accessible Bathroom Remodeling"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/handicap-accessible-bathroom/`}
-      />
       <Header />
       <main className="min-h-screen bg-background">
         {/* HERO SECTION */}
@@ -249,9 +245,9 @@ export default function AccessibleBathroomPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
                 Accessible Shower Remodeling in Chandler, AZ
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                For many homeowners, the shower is the most important part of an accessible bathroom remodel. A traditional bathtub or high shower threshold can make entering and exiting the shower difficult. Remodeling can create an easier transition while also improving the overall appearance and functionality of the bathroom.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-6">For many homeowners, the shower is the most important part of an accessible bathroom remodel.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A traditional bathtub or high shower threshold can make entering and exiting the shower difficult.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Remodeling can create an easier transition while also improving the overall appearance and functionality of the bathroom.</p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 <div className="bg-card border border-border p-6 rounded-2xl shadow-sm">
@@ -396,9 +392,8 @@ export default function AccessibleBathroomPage() {
                 <h2 className="font-serif text-3xl font-bold mb-4 text-foreground">
                   Aging-in-Place Bathroom Remodeling
                 </h2>
-                <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                  An accessible bathroom does not have to be designed only around an immediate mobility limitation. Many Chandler homeowners choose accessibility improvements to remain comfortable as their needs change over time.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed mb-4">An accessible bathroom does not have to be designed only around an immediate mobility limitation.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">Many Chandler homeowners choose accessibility improvements to remain comfortable as their needs change over time.</p>
                 <ul className="space-y-2 text-muted-foreground text-sm font-medium">
                   <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Curbless or low-threshold shower entry</li>
                   <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Shower seating and handheld wands</li>
@@ -443,9 +438,8 @@ export default function AccessibleBathroomPage() {
               <h2 className="font-serif text-3xl font-bold text-foreground mb-4">
                 Curbless Roll-In Shower Conversion — Sun Lakes, Chandler, AZ
               </h2>
-              <p className="text-muted-foreground text-base leading-relaxed mb-6">
-                <strong>Homeowner Goal:</strong> Convert a high-step 1990s garden bathtub into a modern zero-threshold curbless walk-in shower for long-term aging in place without losing home resale value.
-              </p>
+              <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Homeowner Goal</h3>
+<p className="text-muted-foreground text-base leading-relaxed mb-6">Convert a high-step 1990s garden bathtub into a modern zero-threshold curbless walk-in shower for long-term aging in place without losing home resale value.</p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
                 <div className="bg-secondary p-4 rounded-xl">
                   <span className="text-xs font-bold text-primary uppercase block mb-1">Scope & Engineering</span>
@@ -488,9 +482,7 @@ export default function AccessibleBathroomPage() {
                   <h3 className="font-serif text-2xl font-bold text-foreground mb-3 relative z-10">
                     {stepItem.step} — {stepItem.title}
                   </h3>
-                  <p className="text-muted-foreground text-base leading-relaxed relative z-10">
-                    {stepItem.body}
-                  </p>
+                  <ShortParagraphs text={stepItem.body} className="text-muted-foreground text-base leading-relaxed relative z-10 mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -567,9 +559,7 @@ export default function AccessibleBathroomPage() {
                       <HelpCircle className="w-6 h-6 text-primary shrink-0 mt-0.5" />
                       <span>{faq.question}</span>
                     </h3>
-                    <p className="text-muted-foreground text-base leading-relaxed pl-9">
-                      {faq.answer}
-                    </p>
+                    <ShortParagraphs text={faq.answer} className="text-muted-foreground text-base leading-relaxed pl-9 mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>
@@ -584,9 +574,8 @@ export default function AccessibleBathroomPage() {
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-white leading-tight">
                 Plan a More Accessible Bathroom in Chandler
               </h2>
-              <p className="text-white/90 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-                If your current bathroom is difficult to enter, difficult to move around in, or no longer fits your household's needs, remodeling can improve both usability and comfort. Whether you need a curbless shower, safer flooring, shower seating, accessible fixtures, or grab-bar reinforcement, we can help.
-              </p>
+              <p className="text-white/90 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">If your current bathroom is difficult to enter, difficult to move around in, or no longer fits your household's needs, remodeling can improve both usability and comfort.</p>
+<p className="text-white/90 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">Whether you need a curbless shower, safer flooring, shower seating, accessible fixtures, or grab-bar reinforcement, we can help.</p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 font-extrabold text-lg px-8 py-6 rounded-xl shadow-lg">

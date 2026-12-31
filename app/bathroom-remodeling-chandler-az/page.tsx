@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
@@ -402,18 +403,15 @@ export default function ChandlerBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
                 Bathroom Remodeling Designed Around Your Home
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                An outdated bathroom can create everyday frustrations. A cramped layout, limited storage, worn tile, an old bathtub, poor lighting, or an inconvenient shower can make the room difficult to use even when everything is technically functional.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-6">An outdated bathroom can create everyday frustrations.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A cramped layout, limited storage, worn tile, an old bathtub, poor lighting, or an inconvenient shower can make the room difficult to use even when everything is technically functional.</p>
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                 A bathroom remodel in Chandler gives you an opportunity to improve both the appearance and functionality of the space.
               </p>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                You may only need to replace a bathtub with a <Link href="/shower-remodeling/" className="text-primary font-semibold hover:underline">walk-in shower</Link> or install a new <Link href="/cabinet-countertop-installation/" className="text-primary font-semibold hover:underline">vanity</Link>. In other cases, the bathroom may benefit from new <Link href="/bathroom-flooring-installation/" className="text-primary font-semibold hover:underline">flooring</Link>, <Link href="/bathroom-tile-installation/" className="text-primary font-semibold hover:underline">tile</Link>, lighting, fixtures, storage, and a redesigned shower area.
-              </p>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-                We start with the bathroom you have rather than assuming every project needs the same solution. The remodeling plan can be organized around the condition of the existing space, your priorities, and the level of renovation you want.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-6">You may only need to replace a bathtub with a <Link href="/shower-remodeling/" className="text-primary font-semibold hover:underline">walk-in shower</Link> or install a new <Link href="/cabinet-countertop-installation/" className="text-primary font-semibold hover:underline">vanity</Link>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">In other cases, the bathroom may benefit from new <Link href="/bathroom-flooring-installation/" className="text-primary font-semibold hover:underline">flooring</Link>, <Link href="/bathroom-tile-installation/" className="text-primary font-semibold hover:underline">tile</Link>, lighting, fixtures, storage, and a redesigned shower area.</p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-8">We start with the bathroom you have rather than assuming every project needs the same solution.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">The remodeling plan can be organized around the condition of the existing space, your priorities, and the level of renovation you want.</p>
 
               <div className="bg-card border border-border p-8 rounded-2xl shadow-sm text-center">
                 <h3 className="font-serif text-2xl font-bold mb-3 text-foreground">
@@ -462,12 +460,8 @@ export default function ChandlerBathroomRemodelingPage() {
                     <h3 className="font-serif text-2xl font-bold text-foreground mb-4 group-hover:text-primary transition-colors">
                       {svc.title}
                     </h3>
-                    <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                      {svc.description}
-                    </p>
-                    <p className="text-muted-foreground/90 text-sm leading-relaxed mb-6">
-                      {svc.detail}
-                    </p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-base leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground/90 text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -492,9 +486,8 @@ export default function ChandlerBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
                 Bathroom Tile, Flooring & Vanity Installation
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed">
-                A complete bathroom renovation involves more than the shower or bathtub. The surfaces, storage, fixtures, and finishes throughout the room all affect how the finished bathroom looks and functions.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">A complete bathroom renovation involves more than the shower or bathtub.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">The surfaces, storage, fixtures, and finishes throughout the room all affect how the finished bathroom looks and functions.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
@@ -502,7 +495,7 @@ export default function ChandlerBathroomRemodelingPage() {
                 <div key={idx} className="bg-card border border-border p-8 rounded-2xl shadow-sm flex flex-col justify-between">
                   <div>
                     <h3 className="font-serif text-2xl font-bold text-foreground mb-3">{item.title}</h3>
-                    <p className="text-muted-foreground text-base leading-relaxed mb-6">{item.description}</p>
+                    <ShortParagraphs text={item.description} className="text-muted-foreground text-base leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link href={item.href} className="text-primary font-bold hover:underline inline-flex items-center text-base">
                     <span>{item.cta}</span>
@@ -596,12 +589,10 @@ export default function ChandlerBathroomRemodelingPage() {
                 <p className="text-muted-foreground text-base leading-relaxed mb-4">
                   Chandler has a wide variety of homes, so bathroom remodeling projects can differ significantly from one property to another.
                 </p>
-                <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                  An older bathroom may require attention to existing finishes, shower construction, storage, plumbing, or an inefficient layout. A newer bathroom may need a more focused update involving tile, flooring, vanities, shower features, lighting, fixtures, or finishes.
-                </p>
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  Arizona's dry climate and mineral-heavy water conditions can also influence how homeowners think about bathroom surfaces and maintenance. For that reason, there is no single bathroom design that works for every Chandler home.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed mb-4">An older bathroom may require attention to existing finishes, shower construction, storage, plumbing, or an inefficient layout.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">A newer bathroom may need a more focused update involving tile, flooring, vanities, shower features, lighting, fixtures, or finishes.</p>
+                <p className="text-muted-foreground text-base leading-relaxed">Arizona's dry climate and mineral-heavy water conditions can also influence how homeowners think about bathroom surfaces and maintenance.</p>
+<p className="text-muted-foreground text-base leading-relaxed">For that reason, there is no single bathroom design that works for every Chandler home.</p>
               </div>
 
               <div>
@@ -611,9 +602,8 @@ export default function ChandlerBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl font-bold mb-4 text-foreground">
                   Choosing Bathroom Materials for Chandler
                 </h2>
-                <p className="text-muted-foreground text-base leading-relaxed mb-4">
-                  Bathroom materials should be selected based on both appearance and everyday use. Shower glass, fixtures, tile, and grout can require regular cleaning, particularly in areas affected by mineral deposits.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed mb-4">Bathroom materials should be selected based on both appearance and everyday use.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">Shower glass, fixtures, tile, and grout can require regular cleaning, particularly in areas affected by mineral deposits.</p>
                 <div className="bg-card border border-border p-6 rounded-xl">
                   <h4 className="font-bold text-foreground mb-3 text-sm uppercase tracking-wider">Recommended Material Options:</h4>
                   <div className="grid grid-cols-2 gap-2 text-sm text-muted-foreground">
@@ -722,9 +712,7 @@ export default function ChandlerBathroomRemodelingPage() {
                   <h3 className="font-serif text-2xl font-bold text-foreground mb-3 relative z-10">
                     {stepItem.step} — {stepItem.title}
                   </h3>
-                  <p className="text-muted-foreground text-base leading-relaxed relative z-10">
-                    {stepItem.body}
-                  </p>
+                  <ShortParagraphs text={stepItem.body} className="text-muted-foreground text-base leading-relaxed relative z-10 mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -822,15 +810,14 @@ export default function ChandlerBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6 text-foreground">
                 Why Chandler Homeowners Choose a Practical Remodeling Approach
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-                A successful bathroom renovation is not only about choosing attractive materials. The layout needs to work, the shower needs to suit the available space, storage needs to be convenient, the vanity needs to fit the room, and flooring must suit everyday use.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-8">A successful bathroom renovation is not only about choosing attractive materials.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">The layout needs to work, the shower needs to suit the available space, storage needs to be convenient, the vanity needs to fit the room, and flooring must suit everyday use.</p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {whyChooseUsPoints.map((item, idx) => (
                   <div key={idx} className="bg-card border border-border p-6 rounded-xl shadow-sm">
                     <h3 className="font-serif font-bold text-foreground text-lg mb-2 text-primary">{item.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{item.body}</p>
+                    <ShortParagraphs text={item.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>
@@ -856,7 +843,7 @@ export default function ChandlerBathroomRemodelingPage() {
                 {featuredProjects.map((proj, idx) => (
                   <div key={idx} className="bg-secondary/60 border border-border p-6 rounded-xl">
                     <h3 className="font-serif font-bold text-foreground text-lg mb-2">{proj.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{proj.body}</p>
+                    <ShortParagraphs text={proj.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>
@@ -905,9 +892,8 @@ export default function ChandlerBathroomRemodelingPage() {
                   </div>
                 ))}
               </div>
-              <p className="text-muted-foreground text-base leading-relaxed mb-6">
-                The exact construction approach depends on the bathroom design and existing conditions. For homeowners, the important consideration is that a finished shower should be planned as a complete assembly rather than focusing only on the visible tile and glass.
-              </p>
+              <p className="text-muted-foreground text-base leading-relaxed mb-6">The exact construction approach depends on the bathroom design and existing conditions.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-6">For homeowners, the important consideration is that a finished shower should be planned as a complete assembly rather than focusing only on the visible tile and glass.</p>
               <Link
                 href="/shower-remodeling/"
                 className="text-primary font-bold hover:underline inline-flex items-center text-base"
@@ -988,9 +974,7 @@ export default function ChandlerBathroomRemodelingPage() {
                       <HelpCircle className="w-6 h-6 text-primary shrink-0 mt-0.5" />
                       <span>{faq.question}</span>
                     </h3>
-                    <p className="text-muted-foreground text-base leading-relaxed pl-9">
-                      {faq.answer}
-                    </p>
+                    <ShortParagraphs text={faq.answer} className="text-muted-foreground text-base leading-relaxed pl-9 mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>
@@ -1005,9 +989,8 @@ export default function ChandlerBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-white leading-tight">
                 Ready to Remodel Your Chandler Bathroom?
               </h2>
-              <p className="text-white/90 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-                Whether you need a focused shower upgrade, a tub-to-shower conversion, a new vanity and tile, an accessibility improvement, or a complete bathroom renovation, the first step is understanding what your existing bathroom needs. Tell us what you want to change, what is not working, and what you would like the finished bathroom to accomplish.
-              </p>
+              <p className="text-white/90 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">Whether you need a focused shower upgrade, a tub-to-shower conversion, a new vanity and tile, an accessibility improvement, or a complete bathroom renovation, the first step is understanding what your existing bathroom needs.</p>
+<p className="text-white/90 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">Tell us what you want to change, what is not working, and what you would like the finished bathroom to accomplish.</p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 font-extrabold text-lg px-8 py-6 rounded-xl shadow-lg">

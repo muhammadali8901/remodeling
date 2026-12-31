@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { Button } from "@/components/ui/button"
 import { siteConfig } from "@/lib/site-config"
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Flooring Installation Chandler AZ | ARZ Remodeling",
@@ -181,9 +182,8 @@ export default function FlooringInstallationChandlerPage() {
               <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground text-balance leading-tight">
                 Bathroom Flooring Installation in Chandler, AZ
               </h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-                The right bathroom floor has to work with the way the room is used, the water exposure it sees, and the other decisions in your remodel. For homeowners in Chandler, Arizona, ARZ Home Remodeling focuses on bathroom projects, so flooring can be considered alongside the shower, tub, vanity, tile, lighting, and overall room plan.
-              </p>
+              <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">The right bathroom floor has to work with the way the room is used, the water exposure it sees, and the other decisions in your remodel.</p>
+<p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">For homeowners in Chandler, Arizona, ARZ Home Remodeling focuses on bathroom projects, so flooring can be considered alongside the shower, tub, vanity, tile, lighting, and overall room plan.</p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                   <Link href="/contact/">
@@ -208,12 +208,10 @@ export default function FlooringInstallationChandlerPage() {
               <h2 className="mt-3 text-3xl md:text-4xl font-serif font-semibold text-foreground">
                 Why bathroom flooring deserves a remodeling plan
               </h2>
-              <p className="mt-4 text-muted-foreground leading-relaxed">
-                A bathroom floor has to meet the doorway, vanity, tub or shower, and sometimes an adjoining room. The visible finish is only one part of the result. Existing flooring, subfloor condition, floor height, transitions, grout, and the sequence of nearby work can all affect the final plan.
-              </p>
-              <p className="mt-4 text-muted-foreground leading-relaxed">
-                Chandler’s dry climate does not remove the need to plan for repeated bathroom water exposure, cleaning, plumbing leaks, and indoor humidity. A project conversation should consider how the room is used today and what you want it to be easier to do tomorrow.
-              </p>
+              <p className="mt-4 text-muted-foreground leading-relaxed">A bathroom floor has to meet the doorway, vanity, tub or shower, and sometimes an adjoining room. The visible finish is only one part of the result.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">Existing flooring, subfloor condition, floor height, transitions, grout, and the sequence of nearby work can all affect the final plan.</p>
+              <p className="mt-4 text-muted-foreground leading-relaxed">Chandler’s dry climate does not remove the need to plan for repeated bathroom water exposure, cleaning, plumbing leaks, and indoor humidity.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">A project conversation should consider how the room is used today and what you want it to be easier to do tomorrow.</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
               {[
@@ -223,7 +221,7 @@ export default function FlooringInstallationChandlerPage() {
               ].map((item) => (
                 <div key={item.title} className="rounded-2xl border border-border bg-card p-6">
                   <h3 className="font-serif text-2xl text-foreground">{item.title}</h3>
-                  <p className="mt-3 text-muted-foreground leading-relaxed">{item.text}</p>
+                  <ShortParagraphs text={item.text} className="mt-3 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -237,9 +235,8 @@ export default function FlooringInstallationChandlerPage() {
               <h2 className="mt-3 text-3xl md:text-4xl font-serif font-semibold text-foreground">
                 Bathroom flooring materials to consider
               </h2>
-              <p className="mt-4 text-muted-foreground leading-relaxed">
-                Material selection is a design decision and a practical one. These options are a starting point for a project conversation; the exact product, installation method, and care plan should fit the room’s conditions and the manufacturer’s requirements.
-              </p>
+              <p className="mt-4 text-muted-foreground leading-relaxed">Material selection is a design decision and a practical one.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">These options are a starting point for a project conversation; the exact product, installation method, and care plan should fit the room’s conditions and the manufacturer’s requirements.</p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-5xl mx-auto">
               {materials.map((material) => {
@@ -250,7 +247,7 @@ export default function FlooringInstallationChandlerPage() {
                       <Icon className="w-6 h-6 text-primary" aria-hidden="true" />
                     </div>
                     <h3 className="font-serif text-2xl text-foreground">{material.title}</h3>
-                    <p className="mt-3 text-muted-foreground leading-relaxed">{material.text}</p>
+                    <ShortParagraphs text={material.text} className="mt-3 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                   </div>
                 )
               })}
@@ -280,7 +277,7 @@ export default function FlooringInstallationChandlerPage() {
                   <div className="shrink-0 text-primary font-serif text-2xl font-semibold">{step.number}</div>
                   <div>
                     <h3 className="font-serif text-2xl text-foreground">{step.title}</h3>
-                    <p className="mt-2 text-muted-foreground leading-relaxed">{step.text}</p>
+                    <ShortParagraphs text={step.text} className="mt-2 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -296,12 +293,10 @@ export default function FlooringInstallationChandlerPage() {
                 <h2 className="mt-3 text-3xl md:text-4xl font-serif font-semibold text-foreground">
                   Think beyond the visible tile or plank
                 </h2>
-                <p className="mt-4 text-muted-foreground leading-relaxed">
-                  Subfloor preparation, floor height, thresholds, grout color, joint placement, and the meeting points around fixtures can influence how finished the room feels. If the bathroom has known movement, softness, staining, or evidence of an earlier leak, mention it early in the planning conversation.
-                </p>
-                <p className="mt-4 text-muted-foreground leading-relaxed">
-                  Grout also deserves a deliberate choice. Cement-based and epoxy products have different installation and care characteristics. The selected product’s instructions should guide sealing, cleaning, and ongoing maintenance rather than relying on a one-size-fits-all rule.
-                </p>
+                <p className="mt-4 text-muted-foreground leading-relaxed">Subfloor preparation, floor height, thresholds, grout color, joint placement, and the meeting points around fixtures can influence how finished the room feels.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">If the bathroom has known movement, softness, staining, or evidence of an earlier leak, mention it early in the planning conversation.</p>
+                <p className="mt-4 text-muted-foreground leading-relaxed">Grout also deserves a deliberate choice. Cement-based and epoxy products have different installation and care characteristics.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">The selected product’s instructions should guide sealing, cleaning, and ongoing maintenance rather than relying on a one-size-fits-all rule.</p>
               </div>
               <div className="rounded-2xl border border-border bg-background p-6">
                 <h3 className="font-serif text-2xl text-foreground">Bring these details to the conversation</h3>
@@ -341,7 +336,7 @@ export default function FlooringInstallationChandlerPage() {
                   <summary className="cursor-pointer list-none pr-8 font-serif text-xl font-semibold text-foreground marker:hidden">
                     {faq.question}
                   </summary>
-                  <p className="mt-4 text-muted-foreground leading-relaxed">{faq.answer}</p>
+                  <ShortParagraphs text={faq.answer} className="mt-4 text-muted-foreground leading-relaxed mb-3 last:mb-0" />
                 </details>
               ))}
             </div>

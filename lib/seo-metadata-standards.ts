@@ -5,7 +5,7 @@ export const SEO_DESCRIPTION_MAX = 155;
 
 const TITLE_SUFFIX = "Chandler AZ Bathroom Remodeling";
 const FALLBACK_DESCRIPTION =
-  "Bathroom remodeling service in Chandler, AZ by ARZ. Explore custom showers, tile, vanities, clear pricing, professional crews, and free estimates.";
+  "Bathroom remodeling service in Chandler, AZ by ARZ. Explore custom showers, tile, vanities, clear written scope, professional crews, and free estimates.";
 
 function cleanSubject(subject: string): string {
   return subject
@@ -73,7 +73,7 @@ export function createSeoDescription(subject: string, customDesc?: string): stri
     
     // Pad if too short
     if (description.length < SEO_DESCRIPTION_MIN) {
-      const suffix = " professional specialists, free estimates, and clear pricing.";
+      const suffix = " professional specialists, free estimates, and clear written scope.";
       if (description.length + suffix.length <= SEO_DESCRIPTION_MAX) {
         description = `${description}${suffix}`;
       } else {
@@ -95,10 +95,10 @@ export function createSeoDescription(subject: string, customDesc?: string): stri
   }
 
   const fittedSubject = fitSeoSubject(subject).toLowerCase();
-  let description = `Bathroom remodeling service in Chandler, AZ by ARZ. Explore ${fittedSubject}, custom showers, tile, vanities, clear pricing, and free estimates.`;
+  let description = `Bathroom remodeling service in Chandler, AZ by ARZ. Explore ${fittedSubject}, custom showers, tile, vanities, clear written scope, and free estimates.`;
 
   if (description.length > SEO_DESCRIPTION_MAX) {
-    description = `Bathroom remodeling service in Chandler, AZ by ARZ. Explore ${fittedSubject}, custom showers, tile, vanities, clear pricing, and estimates.`;
+    description = `Bathroom remodeling service in Chandler, AZ by ARZ. Explore ${fittedSubject}, custom showers, tile, vanities, clear written scope, and estimates.`;
   }
 
   if (

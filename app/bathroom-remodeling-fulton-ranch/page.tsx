@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Fulton Ranch, Chandler AZ | ARZ",
@@ -41,7 +42,6 @@ export const metadata: Metadata = {
     "bathroom tile installation Fulton Ranch",
     "small bathroom remodeling Fulton Ranch",
     "accessible bathroom remodeling Fulton Ranch",
-    "bathroom remodel cost Fulton Ranch",
     "bathroom remodeling Chandler AZ"
   ],
   openGraph: {
@@ -72,11 +72,6 @@ export const metadata: Metadata = {
 };
 
 const fultonRanchFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Fulton Ranch?",
-    answer:
-      "The cost depends on the bathroom size, existing conditions, materials, fixtures, shower or tub configuration, tile, vanity, glass, plumbing changes, and overall scope.",
-  },
   {
     question: "How long does a Fulton Ranch bathroom remodel take?",
     answer:
@@ -272,11 +267,6 @@ export default function FultonRanchBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-fulton-ranch/`}
       />
       <FAQSchema faqs={fultonRanchFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Fulton Ranch"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-fulton-ranch/`}
-      />
       <Header />
       <main>
         {/* SECTION 3: HERO SECTION */}
@@ -306,9 +296,8 @@ export default function FultonRanchBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Some bathrooms need a more functional shower. Others need additional storage, updated tile, a new vanity, better lighting, or a complete change in layout.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At ARZ Home Remodeling, we plan each <strong className="font-semibold text-foreground">Fulton Ranch bathroom remodel</strong> around the existing space and your priorities. The goal is to create a bathroom that looks updated while also being comfortable and practical for everyday use.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At ARZ Home Remodeling, we plan each <strong className="font-semibold text-foreground">Fulton Ranch bathroom remodel</strong> around the existing space and your priorities.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The goal is to create a bathroom that looks updated while also being comfortable and practical for everyday use.</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-2">
@@ -344,8 +333,8 @@ export default function FultonRanchBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-background rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -523,9 +512,8 @@ export default function FultonRanchBathroomRemodelingPage() {
               <h3 className="font-serif text-2xl font-semibold mb-4 text-foreground">
                 Local Bathroom Remodeling in Fulton Ranch
               </h3>
-              <p className="text-muted-foreground text-lg leading-relaxed">
-                ARZ Home Remodeling provides bathroom renovation services for homeowners throughout Fulton Ranch and surrounding Chandler communities. Projects can range from a focused shower or vanity update to a complete bathroom renovation involving tile, flooring, fixtures, storage, and layout improvements.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">ARZ Home Remodeling provides bathroom renovation services for homeowners throughout Fulton Ranch and surrounding Chandler communities.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">Projects can range from a focused shower or vanity update to a complete bathroom renovation involving tile, flooring, fixtures, storage, and layout improvements.</p>
             </div>
           </div>
         </section>
@@ -696,55 +684,6 @@ export default function FultonRanchBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION 14: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Costing</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Fulton Ranch?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a <strong className="font-semibold text-foreground">bathroom remodel in Fulton Ranch</strong> depends on the size of the bathroom, existing conditions, material selections, fixtures, shower or bathtub configuration, demolition, tile, vanity, glass, plumbing changes, and the overall project scope.
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                A focused bathroom update will have different requirements from a complete renovation.
-              </p>
-            </div>
-
-            <div className="space-y-4 mb-8">
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Shower Update</h3>
-                <p className="text-muted-foreground text-sm">A focused shower renovation may involve new tile, waterproofing, fixtures, storage, and glass.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Tub-to-Shower Conversion</h3>
-                <p className="text-muted-foreground text-sm">The project can involve tub removal, shower preparation, tile, fixtures, storage, flooring, and glass.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Primary Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">A larger renovation may combine a new shower, vanity, countertop, flooring, tile, lighting, fixtures, and storage.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Complete Bathroom Renovation</h3>
-                <p className="text-muted-foreground text-sm">A full renovation can involve several areas of the bathroom and may include changes to layout, surfaces, fixtures, storage, and finishes.</p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                View the Bathroom Remodeling Cost Guide →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 15: PERMIT SECTION */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
@@ -789,7 +728,7 @@ export default function FultonRanchBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -812,7 +751,7 @@ export default function FultonRanchBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -903,7 +842,7 @@ export default function FultonRanchBathroomRemodelingPage() {
               {projectExamples.map((proj) => (
                 <div key={proj.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{proj.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{proj.description}</p>
+                  <ShortParagraphs text={proj.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

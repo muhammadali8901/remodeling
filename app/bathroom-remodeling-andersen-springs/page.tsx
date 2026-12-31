@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Andersen Springs | Chandler AZ",
@@ -91,7 +92,7 @@ const andersenSpringsFaqs = [
   {
     question: "What type of tile is best for an Andersen Springs bathroom?",
     answer:
-      "Porcelain is a popular choice because it offers durability and low water absorption. The right tile depends on where it will be installed, the desired appearance, maintenance requirements, and budget.",
+      "Porcelain is a popular choice because it offers durability and low water absorption. The right tile depends on where it will be installed, the desired appearance, maintenance requirements, and priorities.",
   },
   {
     question: "Do you remodel older Andersen Springs bathrooms?",
@@ -225,11 +226,6 @@ export default function AndersenSpringsBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-andersen-springs/`}
       />
       <FAQSchema faqs={andersenSpringsFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Andersen Springs"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-andersen-springs/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO SECTION */}
@@ -250,15 +246,12 @@ export default function AndersenSpringsBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Renovations for Andersen Springs Homes
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Andersen Springs is an established Chandler community with mature landscaping, neighborhood lakes, and homes that reflect the construction styles of the late 1980s and 1990s. As these properties age, bathrooms may have outdated tubs, older vanities, worn flooring, inefficient lighting, or layouts that no longer fit the way homeowners use the space.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              ARZ Home Remodeling provides <strong className="font-semibold text-foreground">bathroom remodeling in Andersen Springs</strong> with designs tailored to the existing home. Depending on the project, we can update a tub or shower, improve storage, replace tile and flooring, install a new vanity, or redesign the entire bathroom.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              For tiled shower projects, we focus on proper substrate preparation, moisture management, tile installation, and finish details. We also help homeowners select materials that are practical for everyday use, including porcelain tile, quartz surfaces, durable fixtures, and easy-to-maintain shower finishes.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Andersen Springs is an established Chandler community with mature landscaping, neighborhood lakes, and homes that reflect the construction styles of the late 1980s and 1990s.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">As these properties age, bathrooms may have outdated tubs, older vanities, worn flooring, inefficient lighting, or layouts that no longer fit the way homeowners use the space.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">ARZ Home Remodeling provides <strong className="font-semibold text-foreground">bathroom remodeling in Andersen Springs</strong> with designs tailored to the existing home.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Depending on the project, we can update a tub or shower, improve storage, replace tile and flooring, install a new vanity, or redesign the entire bathroom.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">For tiled shower projects, we focus on proper substrate preparation, moisture management, tile installation, and finish details.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">We also help homeowners select materials that are practical for everyday use, including porcelain tile, quartz surfaces, durable fixtures, and easy-to-maintain shower finishes.</p>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
@@ -283,12 +276,10 @@ export default function AndersenSpringsBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Remodeling Bathrooms in Andersen Springs
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Bathroom renovations in Andersen Springs often involve working within an existing floor plan rather than starting with a completely new space. That makes careful planning important, especially when plumbing locations, walls, flooring, and older finishes need to be considered together.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              Homes around <strong className="font-semibold text-foreground">Dobson Road, Alma School Road, and Ray Road</strong> can have different layouts and renovation requirements. Our approach begins with evaluating the existing bathroom and identifying which improvements will provide the most practical result.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Bathroom renovations in Andersen Springs often involve working within an existing floor plan rather than starting with a completely new space.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">That makes careful planning important, especially when plumbing locations, walls, flooring, and older finishes need to be considered together.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">Homes around <strong className="font-semibold text-foreground">Dobson Road, Alma School Road, and Ray Road</strong> can have different layouts and renovation requirements.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">Our approach begins with evaluating the existing bathroom and identifying which improvements will provide the most practical result.</p>
 
             <div className="bg-background p-8 rounded-2xl border border-border mb-8 shadow-sm">
               <h3 className="font-semibold text-foreground text-lg mb-4">
@@ -350,12 +341,10 @@ export default function AndersenSpringsBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Recent Andersen Springs Bathroom Remodeling Example
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              One Andersen Springs renovation involved updating an older master bathroom with a dated layout and finishes. The project included removing the existing bathroom finishes, improving the shower area, installing a custom walk-in shower, and replacing the vanity and countertop.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Large-format porcelain tile was used for the shower walls, while smaller slip-resistant tile provided additional traction on the shower floor. The updated design also included a frameless glass enclosure, double vanity, quartz countertop, and improved lighting.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">One Andersen Springs renovation involved updating an older master bathroom with a dated layout and finishes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The project included removing the existing bathroom finishes, improving the shower area, installing a custom walk-in shower, and replacing the vanity and countertop.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Large-format porcelain tile was used for the shower walls, while smaller slip-resistant tile provided additional traction on the shower floor.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The updated design also included a frameless glass enclosure, double vanity, quartz countertop, and improved lighting.</p>
             <p className="text-muted-foreground text-lg leading-relaxed">
               The result was a more functional bathroom with updated finishes while maintaining a layout appropriate for the existing home.
             </p>
@@ -398,8 +387,8 @@ export default function AndersenSpringsBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -421,9 +410,8 @@ export default function AndersenSpringsBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
                 Custom Bathroom Remodeling for Andersen Springs Homes
               </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                A complete bathroom renovation can involve much more than replacing a shower. We can coordinate multiple improvements to create a cohesive space that works with your home&apos;s existing layout.
-              </p>
+              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">A complete bathroom renovation can involve much more than replacing a shower.</p>
+<p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">We can coordinate multiple improvements to create a cohesive space that works with your home&apos;s existing layout.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6">
@@ -448,9 +436,8 @@ export default function AndersenSpringsBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
               A bathroom remodel needs more than attractive finishes. The materials behind the tile and the way the shower is constructed have a major effect on long-term performance.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
-              For tiled shower installations, we use appropriate waterproofing methods and carefully prepare the shower walls and floor before tile is installed. Where specified for the project, <strong className="font-semibold text-foreground">Schluter-KERDI</strong> waterproofing products can be used as part of the shower assembly.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">For tiled shower installations, we use appropriate waterproofing methods and carefully prepare the shower walls and floor before tile is installed.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">Where specified for the project, <strong className="font-semibold text-foreground">Schluter-KERDI</strong> waterproofing products can be used as part of the shower assembly.</p>
 
             <div className="bg-secondary p-8 rounded-2xl border border-border mb-8 shadow-sm">
               <h3 className="font-semibold text-foreground text-lg mb-4">
@@ -517,7 +504,7 @@ export default function AndersenSpringsBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-background rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -534,9 +521,8 @@ export default function AndersenSpringsBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl font-semibold text-foreground mb-4">
                   Bathroom Materials for Chandler&apos;s Hard Water
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-                  Mineral deposits can become noticeable on shower glass, faucets, tile, and grout when water evaporates on bathroom surfaces. Choosing appropriate materials and maintaining them properly can make the bathroom easier to keep clean.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-4">Mineral deposits can become noticeable on shower glass, faucets, tile, and grout when water evaporates on bathroom surfaces.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">Choosing appropriate materials and maintaining them properly can make the bathroom easier to keep clean.</p>
                 <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                   For Andersen Springs bathroom renovations, we can recommend:
                 </p>
@@ -574,7 +560,7 @@ export default function AndersenSpringsBathroomRemodelingPage() {
             </div>
 
             <p className="text-muted-foreground text-lg leading-relaxed text-center">
-              Material selection depends on the specific bathroom, design, budget, and maintenance preferences.
+              Material selection depends on the specific bathroom, design, priorities, and maintenance preferences.
             </p>
           </div>
         </section>
@@ -597,7 +583,7 @@ export default function AndersenSpringsBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}

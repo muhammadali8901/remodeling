@@ -69,7 +69,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       {
         question: "How long does a full bathroom remodel take in Chandler?",
         answer:
-          "A complete master bath remodel or custom walk-in shower conversion typically takes 4 to 6 weeks. We provide a detailed design-build timeline and a locked-in fixed-price contract for your Chandler home, handling everything from demo to custom cabinetry. Contact our team and our team at (480) 806-1275 to get started.",
+          "A complete master bath remodel or custom walk-in shower conversion typically takes 4 to 6 weeks. We provide a detailed design-build timeline and a locked-in written contract for your Chandler home, handling everything from demo to custom cabinetry. Contact our team and our team at (480) 806-1275 to get started.",
       },
       {
         question: "What's included in your bathroom remodeling services in Chandler?",
@@ -82,14 +82,9 @@ export const serviceContent: Record<string, ServiceContentData> = {
           "Yes! We obtain all necessary permits and coordinate inspections. Whether you are expanding a master bath or remodeling a secondary guest bathroom, we coordinate all structural and plumbing reviews with the Chandler Development Services department.",
       },
       {
-        question: "What is the typical bathroom remodel chandler az cost?",
-        answer:
-          "Bathroom remodeling costs vary based on design layout, footprint expansions, and material selections. Standard guest bathroom refreshes represent a standard scope, while custom master suite transformations with tiled walk-in showers represent a customized scope. We offer free on-site consultations to prepare detailed, line-item written estimates. Call us at (480) 806-1275 to schedule.",
-      },
-      {
         question: "Why should Chandler homeowners choose your design-build services?",
         answer:
-          "We specialize exclusively in durable bathroom renovations under . We do not use sub-contracted crews; our in-house tile specialists secure every wet area with Schluter-KERDI waterproofing systems, set large-format tile with epoxy grout to resist local hard water, and install custom double vanities under fixed-price contracts.",
+          "We specialize exclusively in durable bathroom renovations under . We do not use sub-contracted crews; our in-house tile specialists secure every wet area with Schluter-KERDI waterproofing systems, set large-format tile with epoxy grout to resist local hard water, and install custom double vanities under written contracts.",
       },
     ],
   },
@@ -150,7 +145,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       {
         question: "How long does a shower remodel near me typically take?",
         answer:
-          "A standard shower renovation near me usually takes 2-3 weeks. As a top shower remodeling company in Chandler operating under , we ensure the project stays on schedule while maintaining high quality standards and providing a fixed-price guarantee.",
+          "A standard shower renovation near me usually takes 2-3 weeks. As a top shower remodeling company in Chandler operating under , we ensure the project stays on schedule while maintaining high quality standards and providing a written scope guarantee.",
       },
       {
         question: "What's the best tile shower installation in Chandler?",
@@ -183,9 +178,9 @@ export const serviceContent: Record<string, ServiceContentData> = {
         icon: "Lightbulb",
       },
       {
-        title: "Affordable Transformation",
-        description: "Smaller square footage means lower material costs while delivering significant compact bathroom renovation upgrades.",
-        icon: "DollarSign",
+        title: "Practical Transformation",
+        description: "Smaller square footage can simplify material selections while delivering significant compact bathroom renovation upgrades.",
+        icon: "FileText",
       },
       {
         title: "Improved Traffic Flow",
@@ -218,11 +213,6 @@ export const serviceContent: Record<string, ServiceContentData> = {
       "Replace Shower Curtains with Glass: Seamless glass panels allow light to flow uninterrupted across your walk-in shower.",
     ],
     faqs: [
-      {
-        question: "What is the average small bathroom remodel cost in Chandler?",
-        answer:
-          "The average small bathroom remodel cost in Chandler is customized to your project scope, covering options from a cosmetic upgrade (new floating vanity, quartz vanity top, waterproof flooring) to a complete compact bathroom renovation. We provide a written, fixed-price quote after our in-home consultation. Call Us at (480) 806-1275.",
-      },
       {
         question: "What is the minimum size bathroom you can remodel?",
         answer:
@@ -512,7 +502,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       },
     ],
     tips: [
-      "Choose Eco-Friendly Low-Flow Fixtures: Modern low flow showerheads deliver excellent coverage while reducing utility bills.",
+      "Choose Eco-Friendly Low-Flow Fixtures: Modern low flow showerheads deliver excellent coverage while reducing utility use.",
       "Pressure Balancing Valves Provide Safety: These valves prevent scalding by maintaining preset temperatures, protecting young children and seniors.",
       "Match Fixtures to Your Home's Design: Choose finishes that complement your home's style like brushed nickel or brass which hide water spots.",
       "Install Quality Solid Metal Trim: Proper metal trim rings create clean transitions and leak proof seals between fixtures and walls.",
@@ -735,7 +725,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       {
         question: "Do you offer cabinet refacing or only full replacement?",
         answer:
-          "If your original cabinet structural boxes are solid and free of moisture damage, we can easily perform cabinet refacing. Refacing involves keeping the original frames but replacing the doors, drawer fronts, and hardware, saving you time and home renovation costs.",
+          "If your original cabinet structural boxes are solid and free of moisture damage, we can easily perform cabinet refacing. Refacing involves keeping the original frames but replacing the doors, drawer fronts, and hardware, saving you time and disruption.",
       },
       {
         question: "What solid hardwoods do you install for bathroom cabinetry?",
@@ -896,7 +886,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       {
         question: "Why should I upgrade to LED lights inside my bathroom?",
         answer:
-          "LED lightbulbs produce very little heat, require eighty percent less energy than hot incandescent bulbs, and last over twenty thousand hours, dramatically reducing your utility bills and maintenance costs.",
+          "LED lightbulbs produce very little heat, require eighty percent less energy than hot incandescent bulbs, and last over twenty thousand hours, reducing utility use and maintenance needs.",
       },
     ],
   },
@@ -909,9 +899,9 @@ export const serviceContent: Record<string, ServiceContentData> = {
         icon: "Box",
       },
       {
-        title: "Reduced Utility Costs",
+        title: "Reduced Utility Use",
         description: "Removing hot tub water usage reduces monthly water and heating bills significantly.",
-        icon: "DollarSign",
+        icon: "FileText",
       },
       {
         title: "Easier Accessibility",
@@ -990,7 +980,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       },
       {
         title: "Enhanced Energy Efficiency",
-        description: "Update insulation, windows, and systems during renovation to lower your monthly utility bills.",
+        description: "Update insulation, windows, and systems during renovation to lower your monthly utility use.",
         icon: "Zap",
       },
       {
@@ -1024,11 +1014,6 @@ export const serviceContent: Record<string, ServiceContentData> = {
       "Don't Skip the Permitting: Proper permits protect your investment and ensure your home remains easy to sell in the future.",
     ],
     faqs: [
-      {
-        question: "How much does a whole-home renovation cost in Chandler?",
-        answer:
-          "Whole-home renovations vary based on material selection, structural layout shifts, and the age of the property. We offer free on-site consultations to discuss your design goals and prepare a detailed, line-item proposal for your project.",
-      },
       {
         question: "How long will I be out of my kitchen or home during renovation?",
         answer:
@@ -1098,7 +1083,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       {
         question: "Which is better for Chandler homes: Tile or LVP?",
         answer:
-          "Both are excellent. Tile is cooler and more traditional for the desert, while LVP is softer, warmer, and more cost-effective. We help you choose based on your room use and budget.",
+          "Both are excellent. Tile is cooler and more traditional for the desert, while LVP is softer, warmer, and practical for active homes. We help you choose based on your room use and priorities.",
       },
       {
         question: "How long does a standard flooring installation take?",
@@ -1127,7 +1112,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       },
       {
         title: "Energy Efficiency Upgrades",
-        description: "Reflective materials and proper ventilation that lower attic temperatures and AC costs.",
+        description: "Reflective materials and proper ventilation that lower attic temperatures and cooling load.",
         icon: "Zap",
       },
       {
@@ -1174,7 +1159,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       {
         question: "What is a 'Tile R&R'?",
         answer:
-          "It stands for Remove and Replace. We carefully remove your existing tiles, replace the failed underlayment, and then reinstall the original tiles. This is a cost-effective way to get a 'new' roof.",
+          "It stands for Remove and Replace. We carefully remove your existing tiles, replace the failed underlayment, and then reinstall the original tiles. This is a practical way to get a 'new' roof.",
       },
       {
         question: "How do I know if I have storm damage?",
@@ -1203,7 +1188,7 @@ export const serviceContent: Record<string, ServiceContentData> = {
       },
       {
         title: "Instant Home Modernization",
-        description: "A fresh color palette is the fastest and most affordable way to update your home's look.",
+        description: "A fresh color palette is the fastest and most practical way to update your home's look.",
         icon: "Palette",
       },
       {

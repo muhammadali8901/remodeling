@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Metadata } from "next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
@@ -10,7 +11,7 @@ import { getZipHubFaqs } from "@/lib/chandler-zip-faqs";
 import { getCanonicalNeighborhoodLink } from "@/lib/seo-canonical-map";
 import { siteConfig } from "@/lib/site-config";
 import Link from "next/link";
-import { ChevronRight, MapPin, Clock, Phone, ShieldCheck, DollarSign, Droplets, ArrowRight } from "lucide-react";
+import { ChevronRight, MapPin, Clock, Phone, ShieldCheck, Droplets, FileText, ArrowRight } from "lucide-react";
 import CustomFAQ from "@/components/custom-faq";
 import { createSeoDescription, createSeoTitle } from "@/lib/seo-metadata-standards";
 
@@ -84,12 +85,6 @@ function getDynamicLocationFaqs(displayName: string, isZip: boolean, zipCode: st
       question: `How do you protect bathrooms in ${displayName} from hard water damage?`,
       answer: `Chandler municipal water is highly mineralized, often exceeding eighteen grains of hardness. To prevent white calcium buildup and scale on your new fixtures, we install premium non-porous porcelain tiles and high-performance stain-resistant epoxy grout. We also treat all glass shower enclosures with durable hydrophobic coatings that repel water and resist scaling.`
     },
-    {
-      question: `What is the average cost of a bathroom remodel in ${displayName}?`,
-      answer: isZip 
-        ? `In the ${zipCode} area, guest bathroom updates are highly customizable depending on scope, while luxury master bath transformations are tailored to your specific choices of tile, fixtures, and layout. We provide a fixed, detailed written quote with zero hidden charges.`
-        : `For homes in ${name}, bathroom updates and full master suite renovations vary based on scope, fixtures, and materials selected. We offer free on-site consultations to discuss your specific layout and provide a detailed estimate.`
-    }
   ];
 }
 
@@ -157,14 +152,10 @@ export async function LocationPageContent({
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground mb-6 leading-tight">
                 Bathroom Remodeling in {displayName}
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
-                {isZipPage
-                  ? zipData.description
-                  : neighborhood
-                    ? neighborhood.description
-                    : "Professional bathroom remodeling services with local expertise."}
-                {" "}As your trusted local experts for bathroom remodeling in Chandler, AZ, we deliver exceptional craftsmanship designed specifically for your neighborhood's unique homes.
-              </p>
+              <ShortParagraphs
+                text={`${isZipPage ? zipData.description : neighborhood ? neighborhood.description : "Professional bathroom remodeling services with local expertise."} As your trusted local experts for bathroom remodeling in Chandler, AZ, we deliver exceptional craftsmanship designed specifically for your neighborhood's unique homes.`}
+                className="text-lg md:text-xl text-muted-foreground mb-3 last:mb-8 leading-relaxed"
+              />
 
               <div className="flex flex-col sm:flex-row gap-4">
                 <a href={`tel:${siteConfig.phoneClean}`} className="bg-primary text-white px-8 py-3.5 rounded-lg hover:bg-primary/90 transition font-medium text-center">
@@ -242,10 +233,8 @@ export async function LocationPageContent({
               <h2 className="text-3xl font-serif font-semibold mb-6 text-foreground">
                 Premium Neighborhoods We Serve in {zipData.zip}
               </h2>
-              <p className="text-muted-foreground leading-relaxed mb-8">
-                We provide premium, custom bath renovation services across all communities in the {zipData.zip} area. 
-                Each neighborhood features unique home designs, varying family needs, and distinct architectural guidelines:
-              </p>
+              <p className="text-muted-foreground leading-relaxed mb-8">We provide premium, custom bath renovation services across all communities in the {zipData.zip} area.</p>
+<p className="text-muted-foreground leading-relaxed mb-8">Each neighborhood features unique home designs, varying family needs, and distinct architectural guidelines:</p>
               <div className="grid gap-6">
                 {zipData.neighborhoods.map((n) => (
                   <div key={n.slug} className="bg-background p-6 rounded-xl border border-border hover:border-primary/35 transition">
@@ -253,7 +242,7 @@ export async function LocationPageContent({
                       <MapPin className="w-5 h-5 text-primary" />
                       {n.name}
                     </h3>
-                    <p className="text-muted-foreground text-sm mb-4 leading-relaxed">{n.description}</p>
+                    <ShortParagraphs text={n.description} className="text-muted-foreground text-sm mb-4 leading-relaxed" />
                     <div className="flex flex-wrap gap-2 mb-4">
                       {n.homeStylesCommon.map((style, idx) => (
                         <span key={idx} className="bg-secondary px-3 py-1 rounded text-xs font-medium text-foreground">
@@ -289,9 +278,9 @@ export async function LocationPageContent({
                 <p className="text-muted-foreground text-xs leading-relaxed">Epoxy grout and non-porous tile systems to resist high mineral buildup.</p>
               </div>
               <div className="bg-secondary p-6 rounded-xl border border-border text-center">
-                <DollarSign className="w-8 h-8 text-primary mx-auto mb-4" />
-                <h3 className="font-semibold text-foreground mb-2">Fixed Quote Guarantee</h3>
-                <p className="text-muted-foreground text-xs leading-relaxed">Zero hidden fees or change order surprises. The price you see is the price you pay.</p>
+                <FileText className="w-8 h-8 text-primary mx-auto mb-4" />
+                <h3 className="font-semibold text-foreground mb-2">Written Scope Guarantee</h3>
+                <p className="text-muted-foreground text-xs leading-relaxed">A clear written scope with no change order surprises.</p>
               </div>
             </div>
           </div>
@@ -308,7 +297,7 @@ export async function LocationPageContent({
                 {
                   step: "01",
                   title: "Free Consultation",
-                  desc: "Meet at your home to discuss your bathroom remodel vision and budget.",
+                  desc: "Meet at your home to discuss your bathroom remodel vision and priorities.",
                 },
                 {
                   step: "02",

@@ -7,20 +7,21 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   ShieldCheck,
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
   Phone,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {title: "Bathroom Remodeling in Gold Canyon, AZ | ARZ Home Remodeling",description: "Bathroom remodeling in Gold Canyon, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
   openGraph: {title: "Bathroom Remodeling in Gold Canyon, AZ | ARZ Home Remodeling",description: "Bathroom remodeling in Gold Canyon, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
@@ -70,21 +71,21 @@ const services = [
     href: "/shower-remodeling/",
     description:
       "We convert standard tub surrounds into open, curbless walk-in showers with frameless glass enclosures, custom porcelain tile surrounds, built-in niches, and premium rainfall fixtures. Schluter-KERDI waterproofed substrate guarantees zero leaks.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
   {
     title: "Tub-to-Shower Conversions",
     href: "/tub-to-shower-conversion/",
     description:
       "We remove dated alcove tubs and replace them with spacious tiled walk-in showers. This is our most requested service to optimize guest baths and master layouts.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
   {
     title: "Complete Master Suite Remodels",
     href: "/master-bathroom-remodel/",
     description:
       "Luxury master transformations featuring freestanding copper or acrylic soaking tubs, custom quartzite double vanities, tiled backsplashes, custom ambient lighting, and zero-threshold layouts.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
 ];
 
@@ -105,9 +106,9 @@ const trustPoints = [
     body: "Remodeling bathrooms in premium mountain communities and master-planned neighborhoods.",
   },
   {
-    icon: DollarSign,
-    title: "Fixed-Price Guarantee",
-    body: "You receive a fully itemized proposal with guaranteed final pricing. No hidden costs, no change-order games.",
+    icon: FileText,
+    title: "Written Scope Guarantee",
+    body: "You receive a fully itemized proposal with a clear written scope. No change-order games.",
   },
   {
     icon: Droplets,
@@ -145,7 +146,7 @@ const pricingTiers = [
 ];
 
 const process = [
-  { step: "01", title: "Free Phone Consultation", body: "We discuss your specific safety and aesthetic goals, layout ideas, and budget." },
+  { step: "01", title: "Free Phone Consultation", body: "We discuss your specific safety and aesthetic goals, layout ideas, and priorities." },
   { step: "02", title: "In-Home Assessment", body: "We evaluate your current plumbing, take precise measurements, and review catalogs." },
   { step: "03", title: "Detailed Fixed Proposal", body: "You get a transparent, fully itemized quote outlining all labor, materials, and permits." },
   { step: "04", title: "Zoning & Permitting", body: "We pull all necessary permits through Pinal County and City of Florence offices." },
@@ -169,11 +170,6 @@ export default function GoldCanyonPage() {
       />
       <LocalBusinessSchema />
       <FAQSchema faqs={goldCanyonFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Gold Canyon AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-gold-canyon-az/`}
-      />
       <Header />
       <main>
         {/* HERO */}
@@ -191,18 +187,18 @@ export default function GoldCanyonPage() {
         {/* OPENING CONTENT */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Gold Canyon properties offer spectacular scenery that demands a matching interior aesthetic. Whether you own a luxurious custom home in the gated <strong className="font-semibold text-foreground">Superstition Mountain Golf & Country Club</strong> or a comfortable golf course estate in <strong className="font-semibold text-foreground">Mountainbrook Village</strong>, a professional bathroom transformation is one of the highest-converting home improvements you can invest in. If you are seeking an expert <strong className="font-semibold text-foreground">bathroom remodel gold canyon</strong>, a reliable <strong className="font-semibold text-foreground">bathroom remodeling gold canyon</strong>, or a premium <strong className="font-semibold text-foreground">bath remodeler in gold canyon</strong>, ARZ Home Remodeling is at your service.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At ARZ Home Remodeling, we specialize in high-end <strong className="font-semibold text-foreground">bathroom remodeling in Gold Canyon, AZ</strong>, delivering custom tiled curbless showers, quartz vanity setups, and luxury master bath renovations in zip code <strong className="font-semibold text-foreground">85118</strong>. We are a licensed & insured contractor, utilizing Pinal County building code standards, advanced Schluter moisture waterproofing backing systems, and non-porous resin epoxy grouts.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Custom Septic & Specialized Drainage Inspections:</strong> Homes in the scenic Gold Canyon foothills often feature private septic tanks or custom gravity drainage lines. Altering your plumbing footprint - such as moving a toilet drain or replacing an alcove tub with a zero-threshold custom sloped shower bed - requires precise venting knowledge to ensure perfect code compliance. We audit the drainage stack before tiling to prevent backup or slow drain issues, ensuring years of worry-free operation.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Pinal County Permitting & Building Safety:</strong> Any structural alterations or major mechanical modifications require a permit through the <strong className="font-semibold text-foreground">Pinal County Planning & Development Department</strong> (processed out of Florence, AZ). ARZ Home Remodeling coordinates the entire structural framing blueprint creation, permit submission, and county inspections pipeline, ensuring complete building code compliance.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Gold Canyon properties offer spectacular scenery that demands a matching interior aesthetic.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Whether you own a luxurious custom home in the gated <strong className="font-semibold text-foreground">Superstition Mountain Golf & Country Club</strong> or a comfortable golf course estate in <strong className="font-semibold text-foreground">Mountainbrook Village</strong>, a professional bathroom transformation is one of the highest-converting home improvements you can invest in.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">If you are seeking an expert <strong className="font-semibold text-foreground">bathroom remodel gold canyon</strong>, a reliable <strong className="font-semibold text-foreground">bathroom remodeling gold canyon</strong>, or a premium <strong className="font-semibold text-foreground">bath remodeler in gold canyon</strong>, ARZ Home Remodeling is at your service.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At ARZ Home Remodeling, we specialize in high-end <strong className="font-semibold text-foreground">bathroom remodeling in Gold Canyon, AZ</strong>, delivering custom tiled curbless showers, quartz vanity setups, and luxury master bath renovations in zip code <strong className="font-semibold text-foreground">85118</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We are a licensed & insured contractor, utilizing Pinal County building code standards, advanced Schluter moisture waterproofing backing systems, and non-porous resin epoxy grouts.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Custom Septic & Specialized Drainage Inspections</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homes in the scenic Gold Canyon foothills often feature private septic tanks or custom gravity drainage lines.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Altering your plumbing footprint - such as moving a toilet drain or replacing an alcove tub with a zero-threshold custom sloped shower bed - requires precise venting knowledge to ensure perfect code compliance.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We audit the drainage stack before tiling to prevent backup or slow drain issues, ensuring years of worry-free operation.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Pinal County Permitting & Building Safety</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Any structural alterations or major mechanical modifications require a permit through the <strong className="font-semibold text-foreground">Pinal County Planning & Development Department</strong> (processed out of Florence, AZ).</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">ARZ Home Remodeling coordinates the entire structural framing blueprint creation, permit submission, and county inspections pipeline, ensuring complete building code compliance.</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-2">
@@ -226,15 +222,15 @@ export default function GoldCanyonPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Gold Canyon Scenery & Premium Home Renovations
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Gold Canyon is an unincorporated community in Pinal County, featuring the iconic <strong className="font-semibold text-foreground">Superstition Mountain</strong>, the prestigious <strong className="font-semibold text-foreground">Superstition Mountain Golf & Country Club</strong>, and the gorgeous <strong className="font-semibold text-foreground">Gold Canyon Golf Resort</strong>. The unique topography and luxury desert lifestyles demand experienced contractors. Homes in <strong className="font-semibold text-foreground">Peralta Trails</strong> and <strong className="font-semibold text-foreground">Gold Canyon East</strong> benefit significantly from our professional hard water scaling defense systems.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Gold Canyon is an unincorporated community in Pinal County, featuring the iconic <strong className="font-semibold text-foreground">Superstition Mountain</strong>, the prestigious <strong className="font-semibold text-foreground">Superstition Mountain Golf & Country Club</strong>, and the gorgeous <strong className="font-semibold text-foreground">Gold Canyon Golf Resort</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The unique topography and luxury desert lifestyles demand experienced contractors.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homes in <strong className="font-semibold text-foreground">Peralta Trails</strong> and <strong className="font-semibold text-foreground">Gold Canyon East</strong> benefit significantly from our professional hard water scaling defense systems.</p>
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Recent Gold Canyon Project Highlight:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              We recently completed a luxury master suite transformation in a modern transitional home near <strong className="font-semibold text-foreground">Dinosaur Mountain</strong>. We replaced a bulky green garden tub with a gorgeous freestanding acrylic soaking tub with a floor-mounted champagne bronze tub filler. We expanded the shower footprint to build a massive zero-barrier custom walk-in shower featuring custom wood-grain-patterned porcelain wall tiles and a custom linear drain, fully integrated with high-performance epoxy grout.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">We recently completed a luxury master suite transformation in a modern transitional home near <strong className="font-semibold text-foreground">Dinosaur Mountain</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We replaced a bulky green garden tub with a gorgeous freestanding acrylic soaking tub with a floor-mounted champagne bronze tub filler.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We expanded the shower footprint to build a massive zero-barrier custom walk-in shower featuring custom wood-grain-patterned porcelain wall tiles and a custom linear drain, fully integrated with high-performance epoxy grout.</p>
           </div>
         </section>
 
@@ -251,10 +247,10 @@ export default function GoldCanyonPage() {
               {services.map((svc) => (
                 <div key={svc.title} className="bg-background rounded-2xl p-8 border border-border flex flex-col">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.price}</span>
+                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.label}</span>
                   </div>
                   <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6">{svc.description}</p>
+                  <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6 mb-3 last:mb-0" />
                   <Link
                     href={svc.href}
                     className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:underline mt-auto"
@@ -282,31 +278,8 @@ export default function GoldCanyonPage() {
                   <pt.icon className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* COST GUIDE */}
-        <section className="py-16 lg:py-24 bg-background border-t border-border">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Transparent Pricing</span>
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-4 text-foreground">
-                Gold Canyon Bathroom Remodel Cost Guide
-              </h2>
-            </div>
-            <div className="grid sm:grid-cols-2 gap-4 mb-8">
-              {pricingTiers.map((tier) => (
-                <div key={tier.label} className="bg-secondary rounded-2xl p-6 border border-border flex justify-between items-center gap-4">
-                  <div>
-                    <p className="font-semibold text-foreground">{tier.label}</p>
-                    <p className="text-muted-foreground text-sm">{tier.detail}</p>
-                  </div>
-                  <span className="text-primary font-bold text-lg whitespace-nowrap">{tier.range}</span>
                 </div>
               ))}
             </div>
@@ -327,7 +300,7 @@ export default function GoldCanyonPage() {
                 <div key={step.step} className="bg-background rounded-2xl p-6 border border-border">
                   <span className="text-4xl font-bold text-primary/20">{step.step}</span>
                   <h3 className="font-semibold text-foreground mt-2 mb-2">{step.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                  <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

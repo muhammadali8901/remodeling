@@ -1,3 +1,4 @@
+import ShortParagraphs from "@/components/short-paragraphs";
 import {
   Phone,
   Home,
@@ -16,7 +17,7 @@ const steps = [
   {
     icon: Phone,
     title: "Initial Consultation",
-    description: "We discuss your vision, needs, and budget to create a customized plan."
+    description: "We discuss your vision, needs, and priorities to create a customized plan."
   },
   {
     icon: Home,
@@ -93,9 +94,7 @@ export default function ServiceProcess({
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 text-foreground">
               {title}
             </h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              {description}
-            </p>
+            <ShortParagraphs text={description} className="text-muted-foreground text-lg max-w-2xl mx-auto mb-3 last:mb-0" />
           </div>
 
           <div className={`grid ${gridCols} gap-8`}>
@@ -113,9 +112,7 @@ export default function ServiceProcess({
                   <h3 className="font-serif text-xl font-semibold mb-3 text-foreground">
                     {step.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    {step.description}
-                  </p>
+                  <ShortParagraphs text={step.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               );
             })}

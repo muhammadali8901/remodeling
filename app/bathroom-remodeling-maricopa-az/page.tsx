@@ -7,20 +7,21 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   ShieldCheck,
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
   Phone,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {title: "Bathroom Remodeling in Maricopa, AZ | ARZ Home Remodeling",description: "Bathroom remodeling in Maricopa, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
   openGraph: {title: "Bathroom Remodeling in Maricopa, AZ | ARZ Home Remodeling",description: "Bathroom remodeling in Maricopa, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
@@ -70,21 +71,21 @@ const services = [
     href: "/ada-bathroom-remodeling/",
     description:
       "Designed specifically for senior safety and modern aesthetic appeal. We lower the subfloor to build a flat, seamless entry tile shower, equipped with heavy-duty grab bars, custom seating, and high-flow linear drains.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
   {
     title: "Tub-to-Shower Conversions",
     href: "/tub-to-shower-conversion/",
     description:
       "We remove old, unused acrylic bathtubs or high-sided garden tubs and replace them with spacious tiled walk-in showers. This is our most requested service for homeowners looking to maximize space.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
   {
     title: "Complete Master Bath Renovations",
     href: "/master-bathroom-remodel/",
     description:
       "Luxury master transformations featuring freestanding soaking tubs, custom double vanities with quartz tops, porcelain tile surrounds, custom lighting, and modern frameless glass enclosures.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
 ];
 
@@ -105,9 +106,9 @@ const trustPoints = [
     body: "Remodeling bathrooms in active adult communities like Province and master-planned neighborhoods.",
   },
   {
-    icon: DollarSign,
-    title: "Fixed-Price Guarantee",
-    body: "You receive a fully itemized proposal with guaranteed final pricing. No hidden costs, no change-order games.",
+    icon: FileText,
+    title: "Written Scope Guarantee",
+    body: "You receive a fully itemized proposal with a clear written scope. No change-order games.",
   },
   {
     icon: Droplets,
@@ -145,7 +146,7 @@ const pricingTiers = [
 ];
 
 const process = [
-  { step: "01", title: "Free Phone Consultation", body: "We discuss your specific safety and aesthetic goals, layout ideas, and budget." },
+  { step: "01", title: "Free Phone Consultation", body: "We discuss your specific safety and aesthetic goals, layout ideas, and priorities." },
   { step: "02", title: "In-Home Assessment", body: "We evaluate your current plumbing, take precise measurements, and review catalogs." },
   { step: "03", title: "Detailed Fixed Proposal", body: "You get a transparent, fully itemized quote outlining all labor, materials, and permits." },
   { step: "04", title: "Zoning & Permitting", body: "We pull all necessary permits through Pinal County and City of Maricopa offices." },
@@ -169,11 +170,6 @@ export default function MaricopaPage() {
       />
       <LocalBusinessSchema />
       <FAQSchema faqs={maricopaFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Maricopa AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-maricopa-az/`}
-      />
       <Header />
       <main>
         {/* HERO */}
@@ -191,18 +187,20 @@ export default function MaricopaPage() {
         {/* OPENING CONTENT */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Maricopa homeowners deserve custom bathrooms built to stand the test of time. Whether you live in a beautiful active adult community like <strong className="font-semibold text-foreground">Province</strong> or a spacious family estate in <strong className="font-semibold text-foreground">Rancho El Dorado</strong>, upgrading your bathroom is one of the most reliable ways to improve daily comfort, enhance accessibility, and boost home resale value. If you've been looking for an expert <strong className="font-semibold text-foreground">bathroom remodel maricopa</strong>, a trusted <strong className="font-semibold text-foreground">bathroom remodeling maricopa</strong>, or a professional <strong className="font-semibold text-foreground">bath remodeler in maricopa</strong>, our team is ready to serve.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At ARZ Home Remodeling, we are proud to offer premium <strong className="font-semibold text-foreground">bathroom remodeling in Maricopa, AZ</strong>. We specialize in senior-friendly <strong className="font-semibold text-foreground">zero-threshold walk-in showers</strong>, custom tub conversions, and high-end master bathroom transformations across <strong className="font-semibold text-foreground">85138 and 85139</strong>. We are a licensed & insured residential remodeling firm, ensuring your home receives professional-grade craftsmanship, absolute integrity, and fixed-price contracts.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Specialized Active-Adult Community Integrations (Province):</strong> Active adult homes require unique safety designs. We specialize in retrofitting guest and master baths with ADA-compliant curbless showers. By lowering the concrete slab or structural subfloor, we install zero-threshold entries that eliminate the trip hazard. We integrate concealed support blocking behind the walls to anchor heavy-duty safety grab bars, built-in tiled shower benches, and high-pressure hand showers.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Maricopa Building Codes & City Permits:</strong> Relocating drainage lines, shifting load-bearing partitions, or expanding electrical wiring requires a permit from the <strong className="font-semibold text-foreground">City of Maricopa Planning & Development Department</strong> (located at 39700 W Civic Center Plaza). ARZ Home Remodeling manages the complete structural drafting, code compliance review, permit acquisition, and municipal inspection pipeline, guaranteeing that your renovation is fully code-compliant.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Maricopa homeowners deserve custom bathrooms built to stand the test of time.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Whether you live in a beautiful active adult community like <strong className="font-semibold text-foreground">Province</strong> or a spacious family estate in <strong className="font-semibold text-foreground">Rancho El Dorado</strong>, upgrading your bathroom is one of the most reliable ways to improve daily comfort, enhance accessibility, and boost home resale value.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">If you've been looking for an expert <strong className="font-semibold text-foreground">bathroom remodel maricopa</strong>, a trusted <strong className="font-semibold text-foreground">bathroom remodeling maricopa</strong>, or a professional <strong className="font-semibold text-foreground">bath remodeler in maricopa</strong>, our team is ready to serve.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At ARZ Home Remodeling, we are proud to offer premium <strong className="font-semibold text-foreground">bathroom remodeling in Maricopa, AZ</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We specialize in senior-friendly <strong className="font-semibold text-foreground">zero-threshold walk-in showers</strong>, custom tub conversions, and high-end master bathroom transformations across <strong className="font-semibold text-foreground">85138 and 85139</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We are a licensed & insured residential remodeling firm, ensuring your home receives professional-grade craftsmanship, absolute integrity, and written contracts.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Specialized Active-Adult Community Integrations (Province)</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Active adult homes require unique safety designs.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We specialize in retrofitting guest and master baths with ADA-compliant curbless showers.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">By lowering the concrete slab or structural subfloor, we install zero-threshold entries that eliminate the trip hazard.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We integrate concealed support blocking behind the walls to anchor heavy-duty safety grab bars, built-in tiled shower benches, and high-pressure hand showers.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Maricopa Building Codes & City Permits</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Relocating drainage lines, shifting load-bearing partitions, or expanding electrical wiring requires a permit from the <strong className="font-semibold text-foreground">City of Maricopa Planning & Development Department</strong> (located at 39700 W Civic Center Plaza).</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">ARZ Home Remodeling manages the complete structural drafting, code compliance review, permit acquisition, and municipal inspection pipeline, guaranteeing that your renovation is fully code-compliant.</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-2">
@@ -226,15 +224,15 @@ export default function MaricopaPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Maricopa Community Landmarks & Recent Projects
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Maricopa is a thriving city in Pinal County, featuring wonderful family spots like the <strong className="font-semibold text-foreground">Copper Sky Recreation Complex</strong>, the beautiful <strong className="font-semibold text-foreground">Pacana Park</strong>, and the modern <strong className="font-semibold text-foreground">Maricopa Public Library</strong>. When we perform bathroom transformations here, we adapt our designs to the regional environment. Homes near <strong className="font-semibold text-foreground">Lakes at Rancho El Dorado</strong> and new construction areas benefit significantly from our advanced water scaling mitigation techniques.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Maricopa is a thriving city in Pinal County, featuring wonderful family spots like the <strong className="font-semibold text-foreground">Copper Sky Recreation Complex</strong>, the beautiful <strong className="font-semibold text-foreground">Pacana Park</strong>, and the modern <strong className="font-semibold text-foreground">Maricopa Public Library</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">When we perform bathroom transformations here, we adapt our designs to the regional environment.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homes near <strong className="font-semibold text-foreground">Lakes at Rancho El Dorado</strong> and new construction areas benefit significantly from our advanced water scaling mitigation techniques.</p>
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Recent Maricopa Project Highlight:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              We recently completed a comprehensive guest bathroom safety conversion in a premium property within the <strong className="font-semibold text-foreground">Province</strong> adult community. We removed a high-walled fiberglass tub and installed an elegant, zero-barrier curbless tile walk-in shower. The design integrated beautiful non-slip ivory porcelain tiles, commercial-grade stain-resistant epoxy grout, and double-brushed nickel safety grab bars, creating a secure, spa-like environment.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">We recently completed a comprehensive guest bathroom safety conversion in a premium property within the <strong className="font-semibold text-foreground">Province</strong> adult community.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We removed a high-walled fiberglass tub and installed an elegant, zero-barrier curbless tile walk-in shower.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The design integrated beautiful non-slip ivory porcelain tiles, commercial-grade stain-resistant epoxy grout, and double-brushed nickel safety grab bars, creating a secure, spa-like environment.</p>
           </div>
         </section>
 
@@ -251,10 +249,10 @@ export default function MaricopaPage() {
               {services.map((svc) => (
                 <div key={svc.title} className="bg-background rounded-2xl p-8 border border-border flex flex-col">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.price}</span>
+                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.label}</span>
                   </div>
                   <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6">{svc.description}</p>
+                  <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6 mb-3 last:mb-0" />
                   <Link
                     href={svc.href}
                     className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:underline mt-auto"
@@ -282,31 +280,8 @@ export default function MaricopaPage() {
                   <pt.icon className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* COST GUIDE */}
-        <section className="py-16 lg:py-24 bg-background border-t border-border">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Transparent Pricing</span>
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-4 text-foreground">
-                Maricopa Bathroom Remodel Cost Guide
-              </h2>
-            </div>
-            <div className="grid sm:grid-cols-2 gap-4 mb-8">
-              {pricingTiers.map((tier) => (
-                <div key={tier.label} className="bg-secondary rounded-2xl p-6 border border-border flex justify-between items-center gap-4">
-                  <div>
-                    <p className="font-semibold text-foreground">{tier.label}</p>
-                    <p className="text-muted-foreground text-sm">{tier.detail}</p>
-                  </div>
-                  <span className="text-primary font-bold text-lg whitespace-nowrap">{tier.range}</span>
                 </div>
               ))}
             </div>
@@ -327,7 +302,7 @@ export default function MaricopaPage() {
                 <div key={step.step} className="bg-background rounded-2xl p-6 border border-border">
                   <span className="text-4xl font-bold text-primary/20">{step.step}</span>
                   <h3 className="font-semibold text-foreground mt-2 mb-2">{step.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                  <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

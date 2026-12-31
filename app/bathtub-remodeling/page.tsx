@@ -4,7 +4,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, BreadcrumbSchema, PriceSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema } from "@/components/seo/json-ld";
 import { serviceContent } from "@/lib/service-content-data";
 import { getRelatedServices } from "@/lib/bathroom-services";
 
@@ -24,14 +24,14 @@ export const metadata: Metadata = {
   description: "Upgrade your bathroom with custom bathtub remodeling in Chandler, AZ. Soaking tubs, freestanding tub installations, & custom surrounds. Call today!",
   openGraph: {
     title: "Bathtub Remodel Services | Chandler AZ Bathroom Renovation",
-    description: "Bathroom renovation service in Chandler, AZ by ARZ. Explore bathtub remodel services, custom showers, tile, vanities, clear pricing, and free estimates.",
+    description: "Bathroom renovation service in Chandler, AZ by ARZ. Explore bathtub remodel services, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/bathtub-remodeling/`,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Bathtub Remodel Services | Chandler AZ Bathroom Renovation",
-    description: "Bathroom renovation service in Chandler, AZ by ARZ. Explore bathtub remodel services, custom showers, tile, vanities, clear pricing, and free estimates.",
+    description: "Bathroom renovation service in Chandler, AZ by ARZ. Explore bathtub remodel services, custom showers, tile, vanities, clear written scope, and free estimates.",
   },
   alternates: {
     canonical: `${siteConfig.url}/bathtub-remodeling/`,
@@ -51,18 +51,13 @@ export default function BathtubRemodelingPage() {
         serviceDescription="Expert tub replacements in Chandler, Arizona. Modern installations, luxury upgrades, and professional renovations."
         serviceUrl={`${siteConfig.url}/bathtub-remodeling/`}
       />
-      <PriceSchema
-        serviceName="Bathtub Remodeling"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathtub-remodeling/`}
-      />
       <FAQSchema faqs={faqs} />
       <Header />
       <main>
         <ServiceHero
           title="Bathtub Remodeling in Chandler, AZ"
           subtitle="Tub Replacement & Soaking Tub Upgrades"
-          description="Replace outdated tubs, install luxurious soaking bathtubs, or enhance your bathing space with durable, professionally installed solutions designed for lasting comfort, improved functionality, and everyday convenience, all backed by expert craftsmanship, transparent pricing, and our 2-year workmanship warranty."
+          description="Replace outdated tubs, install luxurious soaking bathtubs, or enhance your bathing space with durable, professionally installed solutions designed for lasting comfort, improved functionality, and everyday convenience, all backed by expert craftsmanship, clear written scope, and our 2-year workmanship warranty."
           image="/images/hero/luxury-shower-remodel-chandler.avif"
           breadcrumbs={[
             { name: "Home", url: `${siteConfig.url}/` },
@@ -79,7 +74,7 @@ export default function BathtubRemodelingPage() {
               number: "01",
               icon: "PhoneCall",
               title: "Design Consultation",
-              description: "We assess your bathroom layout, discuss your remodeling goals, and recommend the most suitable bathtub style based on your space, budget, and lifestyle.",
+              description: "We assess your bathroom layout, discuss your remodeling goals, and recommend the most suitable bathtub style based on your space, priorities, and lifestyle.",
             },
             {
               number: "02",

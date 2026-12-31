@@ -1,5 +1,6 @@
 import { ChevronDown } from "lucide-react";
 import { homeFaqs } from "@/lib/home-faqs";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export default function FAQ() {
   return (
@@ -12,7 +13,7 @@ export default function FAQ() {
               Bathroom Remodeling FAQs for Chandler, AZ
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              Direct answers about cost, time, permits, tile, and tub-to-shower work in Chandler and the East Valley.
+              Direct answers about timelines, permits, tile, and tub-to-shower work in Chandler and the East Valley.
             </p>
           </div>
 
@@ -26,10 +27,9 @@ export default function FAQ() {
                   <span className="font-serif text-lg font-medium text-foreground pr-4">{faq.question}</span>
                   <ChevronDown className="w-5 h-5 text-muted-foreground transition-transform duration-200 flex-shrink-0 mt-1 group-open:rotate-180" />
                 </summary>
-                <div
-                  className="px-6 pb-6 text-muted-foreground leading-relaxed [&_a]:text-primary [&_a]:hover:underline"
-                  dangerouslySetInnerHTML={{ __html: faq.answer }}
-                />
+                <div className="px-6 pb-6 text-muted-foreground leading-relaxed">
+                  <ShortParagraphs text={faq.answer} />
+                </div>
               </details>
             ))}
           </div>

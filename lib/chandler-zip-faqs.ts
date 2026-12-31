@@ -8,10 +8,6 @@ export function getZipHubFaqs(zipData: ZipCodeData) {
       answer: `Yes. We remodel bathrooms throughout ZIP ${zipData.zip} in Chandler, including ${hoodNames}. Each neighborhood has different home styles and HOA rules; we tailor materials and scheduling to your property.`,
     },
     {
-      question: `How much does a bathroom remodel cost in ${zipData.zip}?`,
-      answer: `In ZIP ${zipData.zip}, guest bath updates and tub-to-shower conversions vary based on the selected tile, layout complexity, and plumbing moves. Master suite transformations in premium developments are custom tailored to your specifications. We offer free consultations to provide detailed, line-item written estimates.`,
-    },
-    {
       question: `How long does a remodel take in the ${zipData.zip} area?`,
       answer: `Most guest baths take about 2–3 weeks of construction. Tub-to-shower projects are often 3–5 days after demolition. Larger master baths in ${zipData.zip} can take 4–6 weeks when layout changes are involved.`,
     },

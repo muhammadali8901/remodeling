@@ -1,3 +1,4 @@
+import ShortParagraphs from "@/components/short-paragraphs";
 const faqs = [
   {
     question: "How long does a typical bathroom remodel take?",
@@ -15,10 +16,6 @@ const faqs = [
     question: "Can you work with my existing plumbing?",
     answer: "In most cases, yes. Our team will assess your current plumbing and recommend the best approach for your remodel."
   },
-  {
-    question: "Do you offer financing options?",
-    answer: "Yes, we offer flexible financing options to help make your bathroom remodel more affordable. Contact us for details."
-  }
 ];
 
 interface ServiceFAQProps {
@@ -42,9 +39,7 @@ export default function ServiceFAQ({
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-4 text-foreground">
               {title}
             </h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              {description}
-            </p>
+            <ShortParagraphs text={description} className="text-muted-foreground text-lg max-w-2xl mx-auto mb-3 last:mb-0" />
           </div>
 
           <div className="space-y-4">
@@ -74,7 +69,7 @@ export default function ServiceFAQ({
                   </span>
                 </summary>
                 <div className="px-6 pb-6 text-muted-foreground leading-relaxed">
-                  {faq.answer}
+                  <ShortParagraphs text={faq.answer} />
                 </div>
               </details>
             ))}

@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Gilbert, AZ | ARZ Home Remodeling",
@@ -72,11 +73,6 @@ export const metadata: Metadata = {
 };
 
 const gilbertFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Gilbert, AZ?",
-    answer:
-      "The cost depends on the bathroom size, existing conditions, materials, shower or tub configuration, tile, flooring, vanity, fixtures, glass, demolition, plumbing, electrical work, and overall project scope.",
-  },
   {
     question: "How long does a bathroom remodel take?",
     answer:
@@ -334,11 +330,6 @@ export default function GilbertBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-gilbert-az/`}
       />
       <FAQSchema faqs={gilbertFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Gilbert AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-gilbert-az/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO */}
@@ -362,9 +353,8 @@ export default function GilbertBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               An outdated bathroom can affect much more than appearance.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              An oversized bathtub may take up space you rarely use. An older shower may have limited storage. A small vanity can leave you without enough counter space, while dated flooring and tile can make the entire room feel old.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">An oversized bathtub may take up space you rarely use. An older shower may have limited storage.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A small vanity can leave you without enough counter space, while dated flooring and tile can make the entire room feel old.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               A <strong className="font-semibold text-foreground">bathroom remodel in Gilbert, AZ</strong> gives you the opportunity to address those problems while creating a bathroom that better fits your daily routine.
             </p>
@@ -467,8 +457,8 @@ export default function GilbertBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -491,9 +481,8 @@ export default function GilbertBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Tile is one of the most visible parts of a bathroom remodel and can completely change the character of the space.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              We can use tile throughout shower walls, floors, niches, backsplashes, and accent areas. Homeowners can choose from different tile sizes, patterns, textures, and finishes depending on the look and maintenance level they want.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">We can use tile throughout shower walls, floors, niches, backsplashes, and accent areas.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homeowners can choose from different tile sizes, patterns, textures, and finishes depending on the look and maintenance level they want.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               A coordinated tile plan can also help connect the shower, floor, vanity, and other bathroom elements.
             </p>
@@ -649,55 +638,6 @@ export default function GilbertBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION 11: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-background">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Gilbert, AZ?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a <strong className="font-semibold text-foreground">bathroom remodel in Gilbert</strong> depends on several factors, including bathroom size, existing condition, material choices, shower layout, vanity, plumbing, and electrical scope.
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                A focused shower renovation will have different requirements from a complete primary bathroom remodel.
-              </p>
-            </div>
-
-            <div className="space-y-4 mb-8">
-              <div className="bg-secondary p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Walk-In Shower Remodel</h3>
-                <p className="text-muted-foreground text-sm">Shower preparation, waterproofing, tile, fixtures, storage, and glass.</p>
-              </div>
-
-              <div className="bg-secondary p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Tub-to-Shower Conversion</h3>
-                <p className="text-muted-foreground text-sm">Tub removal, shower preparation, tile, fixtures, storage, flooring, and enclosure.</p>
-              </div>
-
-              <div className="bg-secondary p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Guest Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">Vanity, shower or tub, flooring, tile, fixtures, and finishing updates.</p>
-              </div>
-
-              <div className="bg-secondary p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Primary Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">A larger renovation combining shower, vanity, flooring, tile, fixtures, lighting, and storage improvements.</p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Get a Custom Bathroom Remodeling Estimate →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 12: PROCESS */}
         <section className="py-16 lg:py-24 bg-secondary">
           <div className="container mx-auto px-4 lg:px-8">
@@ -713,7 +653,7 @@ export default function GilbertBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -727,9 +667,8 @@ export default function GilbertBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground text-center">
               Shower Waterproofing & Bathroom Preparation
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-              A finished tiled shower depends on more than the visible tile. Before tile installation, the shower area needs appropriate substrate preparation, waterproofing, drainage, and installation of the selected shower system.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">A finished tiled shower depends on more than the visible tile.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Before tile installation, the shower area needs appropriate substrate preparation, waterproofing, drainage, and installation of the selected shower system.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
               Depending on the project, bathroom remodeling can involve:
             </p>
@@ -915,7 +854,7 @@ export default function GilbertBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -940,7 +879,7 @@ export default function GilbertBathroomRemodelingPage() {
               {projectExamples.map((proj) => (
                 <div key={proj.title} className="bg-background p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{proj.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{proj.description}</p>
+                  <ShortParagraphs text={proj.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

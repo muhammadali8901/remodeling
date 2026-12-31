@@ -7,20 +7,21 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   ShieldCheck,
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
   Phone,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Pecos Ranch, AZ | ARZ Home Remodeling",
@@ -66,7 +67,7 @@ const faqData = [
   {
     question: "What is your warranty policy for custom home renovations?",
     answer:
-      "We stand behind all of our construction work with a comprehensive workmanship warranty. If any structural, plumbing, or installation issue arises due to our craftsmanship within two years of completing your project, our team will return and repair it at absolutely no cost to you."
+      "We stand behind all of our construction work with a comprehensive workmanship warranty. If any structural, plumbing, or installation issue arises due to our craftsmanship within two years of completing your project, our team will return and repair it under the warranty terms."
   },
 ];
 
@@ -76,21 +77,21 @@ const services = [
     href: "/bathroom-remodeling-chandler-az/",
     description:
       "Transform your bathroom into a luxury retreat. We specialize in curbless walk-in showers, custom tile design, double vanities with quartz tops, freestanding soaking tubs, and modern LED lighting layouts.",
-    price: "Free Estimate",
+    label: "Free Estimate",
   },
   {
     title: "Kitchen Remodeling",
     href: "/kitchen-remodeling-chandler-az/",
     description:
       "Create a functional and beautiful culinary space. We offer custom solid wood cabinets, massive kitchen islands, professional tile backsplashes, built-in pantries, and open-concept structural wall removals.",
-    price: "Free Estimate",
+    label: "Free Estimate",
   },
   {
     title: "Home Renovation",
     href: "/home-renovation-chandler-az/",
     description:
       "Complete home updates designed for modern living. We install premium luxury vinyl plank (LVP) flooring, renovate custom fireplace surrounds, expand walk-in closets, and handle complete interior updates.",
-    price: "Free Estimate",
+    label: "Free Estimate",
   },
 ];
 
@@ -111,9 +112,9 @@ const trustPoints = [
     body: "We are deeply familiar with Pecos Ranch home styles, HOA design guidelines, and local permit regulations.",
   },
   {
-    icon: DollarSign,
-    title: "Fixed-Price Guarantee",
-    body: "The price on your signed contract is exactly what you pay. No unexpected fees, markup surprises, or change order games.",
+    icon: FileText,
+    title: "Written Scope Guarantee",
+    body: "Your signed contract clearly defines the work included. We review the scope with you before work begins.",
   },
   {
     icon: Droplets,
@@ -142,11 +143,6 @@ export default function PecosRanchPage() {
       />
       <LocalBusinessSchema />
       <FAQSchema faqs={faqData} />
-      <PriceSchema
-        serviceName="Pecos Ranch Remodeling Services"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-pecos-ranch/`}
-      />
       <Header />
       <main>
         {/* HERO */}
@@ -168,12 +164,14 @@ export default function PecosRanchPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Your Local Remodeling Partner in Pecos Ranch
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Pecos Ranch is an established, highly desirable master-planned community in central-west Chandler. Famous for its scenic community lakes, greenbelts, tennis courts, and neighborhood park, this community features some of the most sought-after properties in the East Valley. Located near the intersection of Dobson Road and Pecos Road, it offers immediate access to the Price Corridor, the Loop 202 Freeway, and the Intel Ocotillo Campus. However, because a significant portion of these residences were built during the late 1980s and 1990s, their interiors are frequently showing their age. Closed-off kitchens, cramped master bathrooms, obsolete lighting fixtures, and standard builder-grade finishes make these otherwise premium homes feel dark and dated.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At <Link href="/" className="text-primary hover:underline font-medium">ARZ Home Remodeling</Link>, we specialize in transforming older master-planned properties into modern, highly functional masterpieces. Whether you want to convert an old master bath garden tub into a beautiful walk-in tiled shower, open up a load-bearing wall to create a massive gourmet kitchen, or replace worn carpeting with durable luxury vinyl plank flooring throughout your entire home, we bring years of professional Arizona experience to your door. We combine local design sensibilities with premium materials like <Link href="/blog/schluter-kerdi-vs-redgard-arizona/" className="text-primary hover:underline font-medium">Schluter-KERDI waterproofing</Link> and stain-resistant epoxy grouts to construct spaces that are as durable as they are stunning.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Pecos Ranch is an established, highly desirable master-planned community in central-west Chandler.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Famous for its scenic community lakes, greenbelts, tennis courts, and neighborhood park, this community features some of the most sought-after properties in the East Valley.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Located near the intersection of Dobson Road and Pecos Road, it offers immediate access to the Price Corridor, the Loop 202 Freeway, and the Intel Ocotillo Campus.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">However, because a significant portion of these residences were built during the late 1980s and 1990s, their interiors are frequently showing their age.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Closed-off kitchens, cramped master bathrooms, obsolete lighting fixtures, and standard builder-grade finishes make these otherwise premium homes feel dark and dated.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At <Link href="/" className="text-primary hover:underline font-medium">ARZ Home Remodeling</Link>, we specialize in transforming older master-planned properties into modern, highly functional masterpieces.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Whether you want to convert an old master bath garden tub into a beautiful walk-in tiled shower, open up a load-bearing wall to create a massive gourmet kitchen, or replace worn carpeting with durable luxury vinyl plank flooring throughout your entire home, we bring years of professional Arizona experience to your door.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We combine local design sensibilities with premium materials like <Link href="/blog/schluter-kerdi-vs-redgard-arizona/" className="text-primary hover:underline font-medium">Schluter-KERDI waterproofing</Link> and stain-resistant epoxy grouts to construct spaces that are as durable as they are stunning.</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-2">
@@ -197,23 +195,25 @@ export default function PecosRanchPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Remodeling Custom Homes in the Pecos Ranch Area
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Home renovation projects in Pecos Ranch require a remodeling team who understands the local geography, home styles, and structural layouts. Properties near Dobson Road, Pecos Road, and the Price Road Corridor feature classic Mediterranean-style architecture, stucco finishes, and concrete tile roofs. Upgrading these properties requires a careful, professional approach, particularly when addressing aging plumbing lines, slab foundations, and structural framing.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Home renovation projects in Pecos Ranch require a remodeling team who understands the local geography, home styles, and structural layouts.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Properties near Dobson Road, Pecos Road, and the Price Road Corridor feature classic Mediterranean-style architecture, stucco finishes, and concrete tile roofs.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Upgrading these properties requires a careful, professional approach, particularly when addressing aging plumbing lines, slab foundations, and structural framing.</p>
             
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Recent Pecos Ranch Home Renovation Project:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              A recent project we completed in the Pecos Ranch community involved updating a dated single-family home. The master bathroom was dark and featured a carpeted vanity area and a separate, cramped shower box. We gutted the space down to the studs, removed the carpet, re-plumbed the master bathroom using durable PEX water lines, and installed a custom walk-in shower with a frameless glass enclosure. We utilized large-format 12x24 non-porous porcelain tile on the walls and slip-resistant mosaic tiles for the shower floor. We also installed custom shaker-style double vanities with a premium quartz countertop and updated the lighting with recessed LED cans.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">A recent project we completed in the Pecos Ranch community involved updating a dated single-family home.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The master bathroom was dark and featured a carpeted vanity area and a separate, cramped shower box.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We gutted the space down to the studs, removed the carpet, re-plumbed the master bathroom using durable PEX water lines, and installed a custom walk-in shower with a frameless glass enclosure.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We utilized large-format 12x24 non-porous porcelain tile on the walls and slip-resistant mosaic tiles for the shower floor.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We also installed custom shaker-style double vanities with a premium quartz countertop and updated the lighting with recessed LED cans.</p>
 
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Navigating Building Permits & Inspections:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
-              Because Pecos Ranch is located entirely within the municipal boundaries of the City of Chandler, structural framing changes, plumbing lines relocations, and new electrical work require a building permit from the <strong>City of Chandler Development Services Department</strong> (located at 175 S Arizona Ave). ARZ Home Remodeling manages the entire permitting and inspection process for you. We draft the necessary architectural layouts, submit the permit application, coordinate the inspections at key phases of construction, and ensure that your new kitchen, bath, or home remodel is fully compliant with all local building codes and safety guidelines.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed">Because Pecos Ranch is located entirely within the municipal boundaries of the City of Chandler, structural framing changes, plumbing lines relocations, and new electrical work require a building permit from the <strong>City of Chandler Development Services Department</strong> (located at 175 S Arizona Ave).</p>
+<p className="text-muted-foreground text-lg leading-relaxed">ARZ Home Remodeling manages the entire permitting and inspection process for you.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">We draft the necessary architectural layouts, submit the permit application, coordinate the inspections at key phases of construction, and ensure that your new kitchen, bath, or home remodel is fully compliant with all local building codes and safety guidelines.</p>
           </div>
         </section>
 
@@ -230,10 +230,10 @@ export default function PecosRanchPage() {
               {services.map((svc) => (
                 <div key={svc.title} className="bg-background rounded-2xl p-8 border border-border flex flex-col">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.price}</span>
+                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.label}</span>
                   </div>
                   <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6">{svc.description}</p>
+                  <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6 mb-3 last:mb-0" />
                   <Link
                     href={svc.href}
                     className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:underline mt-auto"
@@ -259,22 +259,22 @@ export default function PecosRanchPage() {
             <h3 className="font-serif text-2xl font-semibold mb-4 text-foreground">
               Custom Bathroom Remodeling & Tub-to-Shower Conversions
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Our bathroom remodeling team specializes in turning outdated, cramped spaces into beautiful, functional home spas. The most requested update in Pecos Ranch is a tub-to-shower conversion, where we remove the large, unused garden tub deck and build a massive, walk-in tiled shower. This conversion instantly opens up the bathroom layout, making the space feel twice as large while improving safety with low or zero-threshold curbless entry options. We construct walk-in showers with built-in tile benches, linear drains, niches, and frameless heavy glass panels.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              To protect your subfloors and wall cavities from moisture damage, we use the Schluter-KERDI waterproofing system exclusively. This vapor-tight waterproofing membrane is applied directly to the walls and shower pan, ensuring that your custom tile shower is completely leak-proof and mold-free for life. We complete the remodel with custom double vanities, quartz countertops, comfort-height toilets, and premium plumbing fixtures.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Our bathroom remodeling team specializes in turning outdated, cramped spaces into beautiful, functional home spas.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The most requested update in Pecos Ranch is a tub-to-shower conversion, where we remove the large, unused garden tub deck and build a massive, walk-in tiled shower.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">This conversion instantly opens up the bathroom layout, making the space feel twice as large while improving safety with low or zero-threshold curbless entry options.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We construct walk-in showers with built-in tile benches, linear drains, niches, and frameless heavy glass panels.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">To protect your subfloors and wall cavities from moisture damage, we use the Schluter-KERDI waterproofing system exclusively.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">This vapor-tight waterproofing membrane is applied directly to the walls and shower pan, ensuring that your custom tile shower is completely leak-proof and mold-free for life.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We complete the remodel with custom double vanities, quartz countertops, comfort-height toilets, and premium plumbing fixtures.</p>
 
             <h3 className="font-serif text-2xl font-semibold mb-4 text-foreground">
               Gourmet Kitchen Remodeling & Open-Concept layouts
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              If your current kitchen feels dark, cramped, and isolated, our kitchen remodeling services can transform it into a bright, open culinary space. We specialize in removing interior dividing walls to open up the kitchen directly to the living and dining areas. We identify load-bearing walls, install engineered support headers (such as LVL beams), and safely re-route the plumbing and electrical lines.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Our kitchen remodels are designed to fit your unique lifestyle, featuring custom solid wood cabinetry, massive center islands with dual-waterfall quartz countertops, and designer tile backsplashes. We also install under-cabinet LED task lighting, professional-grade gas ranges, slide-out pantry shelving, and high-efficiency ventilation hoods, creating a space that is as functional as it is beautiful.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">If your current kitchen feels dark, cramped, and isolated, our kitchen remodeling services can transform it into a bright, open culinary space.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We specialize in removing interior dividing walls to open up the kitchen directly to the living and dining areas.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We identify load-bearing walls, install engineered support headers (such as LVL beams), and safely re-route the plumbing and electrical lines.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Our kitchen remodels are designed to fit your unique lifestyle, featuring custom solid wood cabinetry, massive center islands with dual-waterfall quartz countertops, and designer tile backsplashes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We also install under-cabinet LED task lighting, professional-grade gas ranges, slide-out pantry shelving, and high-efficiency ventilation hoods, creating a space that is as functional as it is beautiful.</p>
           </div>
         </section>
 
@@ -293,7 +293,7 @@ export default function PecosRanchPage() {
                   <pt.icon className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -310,9 +310,9 @@ export default function PecosRanchPage() {
                 <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6">
                   Combating Hard Water in Pecos Ranch
                 </h2>
-                <p className="text-primary-foreground/85 text-lg leading-relaxed mb-4">
-                  Like most of Chandler, the municipal water supply in Pecos Ranch has an exceptionally high mineral content, ranging from 15 to 20 grains of hardness per gallon. When water evaporates on fixtures, tile, and glass, it leaves behind thick white calcium and magnesium scale. This buildup can ruin standard faucets, clog showerheads, and leave ugly mineral stains on traditional grout.
-                </p>
+                <p className="text-primary-foreground/85 text-lg leading-relaxed mb-4">Like most of Chandler, the municipal water supply in Pecos Ranch has an exceptionally high mineral content, ranging from 15 to 20 grains of hardness per gallon.</p>
+<p className="text-primary-foreground/85 text-lg leading-relaxed mb-4">When water evaporates on fixtures, tile, and glass, it leaves behind thick white calcium and magnesium scale.</p>
+<p className="text-primary-foreground/85 text-lg leading-relaxed mb-4">This buildup can ruin standard faucets, clog showerheads, and leave ugly mineral stains on traditional grout.</p>
                 <p className="text-primary-foreground/85 text-lg leading-relaxed mb-4">
                   To protect your home remodeling investment, we integrate advanced hard water engineering into our building standards:
                 </p>
@@ -344,7 +344,7 @@ export default function PecosRanchPage() {
         
         <ServiceCTA
           title="Ready to Transform Your Pecos Ranch Property?"
-          description="Contact us today to schedule your complimentary, detailed in-home evaluation. We will review layouts, material options, permitting requirements, and provide a fixed-price estimate."
+          description="Contact us today to schedule your complimentary, detailed in-home evaluation. We will review layouts, material options, permitting requirements, and provide a written estimate."
         />
       </main>
       <Footer />

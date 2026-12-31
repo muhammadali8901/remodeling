@@ -9,7 +9,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import {
   ShieldCheck,
   Star,
@@ -34,6 +34,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Tempe AZ | Local Planning Guide",
@@ -81,11 +82,6 @@ export const metadata: Metadata = {
 };
 
 const tempeFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Tempe, AZ?",
-    answer:
-      "The cost depends on the bathroom's existing condition, project scope, material selections, plumbing requirements, and installation work. A custom evaluation is more useful than a generic square-foot estimate.",
-  },
   {
     question: "How long does a bathroom remodel take in Tempe?",
     answer:
@@ -336,28 +332,6 @@ const designIdeas = [
   },
 ];
 
-const costTypes = [
-  {
-    title: "Walk-In Shower Remodel",
-    desc: "May include shower preparation, waterproofing, tile, fixtures, storage, seating, and glass.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Tub-to-Shower Conversion",
-    desc: "May include bathtub removal, preparation, plumbing adjustments when necessary, waterproofing, tile, fixtures, storage, and a glass enclosure.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Guest Bathroom Remodel",
-    desc: "May combine a vanity, shower or tub, tile, flooring, fixtures, lighting, and finishing updates.",
-    est: "Free Custom Estimate",
-  },
-  {
-    title: "Primary Bathroom Remodel",
-    desc: "May combine shower improvements, vanity and countertop installation, flooring, tile, lighting, fixtures, storage, and other upgrades.",
-    est: "Free Custom Estimate",
-  },
-];
 
 const processSteps = [
   {
@@ -595,11 +569,6 @@ export default function TempeBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-tempe-az/`}
       />
       <FAQSchema faqs={tempeFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Tempe AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-tempe-az/`}
-      />
       <Header />
       <main>
         {/* HERO SECTION */}
@@ -623,16 +592,14 @@ export default function TempeBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-4">
               A bathroom can look outdated without needing a completely different layout.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-              An unused bathtub may take up valuable space. An older shower may have limited storage. A vanity may no longer provide enough counter or cabinet space. Worn flooring, dated tile, poor lighting, or aging fixtures can also make an otherwise comfortable bathroom harder to use.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              A well-planned <strong className="font-semibold text-foreground">bathroom remodel in Tempe, AZ</strong> can address these problems while improving the appearance and functionality of the room. Homeowners replacing an unused bathtub can learn more about our{" "}
+            <p className="text-muted-foreground text-lg leading-relaxed mb-4">An unused bathtub may take up valuable space. An older shower may have limited storage. A vanity may no longer provide enough counter or cabinet space.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">Worn flooring, dated tile, poor lighting, or aging fixtures can also make an otherwise comfortable bathroom harder to use.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">A well-planned <strong className="font-semibold text-foreground">bathroom remodel in Tempe, AZ</strong> can address these problems while improving the appearance and functionality of the room.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homeowners replacing an unused bathtub can learn more about our{" "}
               <Link href="/tub-to-shower-conversion/" className="text-primary font-semibold hover:underline">
                 tub-to-shower conversion
               </Link>{" "}
-              process.
-            </p>
+              process.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               ARZ Home Remodeling works with homeowners on both individual upgrades and larger renovations. Depending on the existing bathroom and your goals, your project may include:
             </p>
@@ -678,9 +645,8 @@ export default function TempeBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-4">
               Because every bathroom is different, remodeling decisions should start with the existing room rather than a one-size-fits-all design.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-              An older bathroom may benefit from replacing worn finishes and improving storage. A smaller bathroom may need a more efficient vanity and shower layout. A primary bathroom may have enough space for a larger shower, double vanity, additional storage, and upgraded finishes.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-4">An older bathroom may benefit from replacing worn finishes and improving storage. A smaller bathroom may need a more efficient vanity and shower layout.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">A primary bathroom may have enough space for a larger shower, double vanity, additional storage, and upgraded finishes.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               Our approach is straightforward: understand what is not working, identify the improvements that matter most, and create a remodeling plan around the space available.
             </p>
@@ -734,7 +700,7 @@ export default function TempeBathroomRemodelingPage() {
                 >
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
 
                     {svc.features && (
                       <ul className="space-y-2 mb-4">
@@ -748,7 +714,7 @@ export default function TempeBathroomRemodelingPage() {
                     )}
 
                     {svc.detail && (
-                      <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                      <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                     )}
                   </div>
                   <Link
@@ -785,7 +751,7 @@ export default function TempeBathroomRemodelingPage() {
                   }`}
                 >
                   <h3 className="font-semibold text-foreground text-lg mb-2">{feat.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{feat.description}</p>
+                  <ShortParagraphs text={feat.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -825,9 +791,8 @@ export default function TempeBathroomRemodelingPage() {
               </div>
             </div>
 
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Large-format tile can create a cleaner visual appearance, while smaller decorative tile can add texture or contrast. The right selection depends on the design, intended use, maintenance preferences, and other materials being used throughout the bathroom.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Large-format tile can create a cleaner visual appearance, while smaller decorative tile can add texture or contrast.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The right selection depends on the design, intended use, maintenance preferences, and other materials being used throughout the bathroom.</p>
 
             <div>
               <Link
@@ -894,9 +859,8 @@ export default function TempeBathroomRemodelingPage() {
               </div>
             </div>
 
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Larger primary bathrooms may accommodate double vanities, while smaller bathrooms can benefit from compact configurations that preserve usable floor space. Countertop materials can also be selected to coordinate with the vanity, shower tile, flooring, fixtures, and overall bathroom design.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Larger primary bathrooms may accommodate double vanities, while smaller bathrooms can benefit from compact configurations that preserve usable floor space.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Countertop materials can also be selected to coordinate with the vanity, shower tile, flooring, fixtures, and overall bathroom design.</p>
 
             <div>
               <Link
@@ -928,7 +892,7 @@ export default function TempeBathroomRemodelingPage() {
                   }`}
                 >
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
+                  <ShortParagraphs text={item.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -952,52 +916,9 @@ export default function TempeBathroomRemodelingPage() {
               {designIdeas.map((idea) => (
                 <div key={idea.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-semibold text-foreground text-base mb-2">{idea.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{idea.description}</p>
+                  <ShortParagraphs text={idea.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* SECTION 10: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Tempe, AZ?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a bathroom renovation depends on the existing room, project scope, material selections, plumbing requirements, and amount of construction involved.
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                A focused shower upgrade will have different requirements from a complete primary bathroom renovation.
-              </p>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-6 mb-8">
-              {costTypes.map((c) => (
-                <div key={c.title} className="bg-background p-6 rounded-2xl border border-border shadow-sm flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{c.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{c.desc}</p>
-                  </div>
-                  <span className="text-primary font-semibold text-sm pt-3 border-t border-border/60">{c.est}</span>
-                </div>
-              ))}
-            </div>
-
-            <p className="text-muted-foreground text-sm leading-relaxed text-center mb-8">
-              Because existing bathroom conditions vary, an in-home evaluation provides a more useful basis for planning than a generic square-foot estimate.
-            </p>
-
-            <div className="text-center">
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request a Custom Bathroom Remodeling Estimate →
-              </a>
             </div>
           </div>
         </section>
@@ -1017,7 +938,7 @@ export default function TempeBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -1031,9 +952,8 @@ export default function TempeBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground text-center">
               Shower Preparation &amp; Waterproofing
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-              The visible tile is only one part of a properly constructed shower. Before tile installation, the shower area may require appropriate substrate preparation, waterproofing, drainage preparation, and installation of the selected shower system.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">The visible tile is only one part of a properly constructed shower.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Before tile installation, the shower area may require appropriate substrate preparation, waterproofing, drainage preparation, and installation of the selected shower system.</p>
 
             <div className="bg-background p-8 rounded-2xl border border-border mb-6 shadow-sm">
               <h3 className="font-semibold text-foreground text-base mb-4">
@@ -1078,7 +998,7 @@ export default function TempeBathroomRemodelingPage() {
               {materialsConsiderations.map((mat) => (
                 <div key={mat.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-semibold text-foreground text-base mb-2">{mat.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{mat.description}</p>
+                  <ShortParagraphs text={mat.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -1158,9 +1078,8 @@ export default function TempeBathroomRemodelingPage() {
             <p className="text-muted-foreground text-base leading-relaxed mb-4">
               The City of Tempe states that residential renovations require plan approval before permits can be issued, and its Building Safety Division provides residential plan review and permitting services.
             </p>
-            <p className="text-muted-foreground text-base leading-relaxed mb-4">
-              Projects involving plumbing, electrical work, structural modifications, or other regulated construction may require additional review. For a specific bathroom renovation, applicable requirements should be confirmed based on the property and proposed scope of work.
-            </p>
+            <p className="text-muted-foreground text-base leading-relaxed mb-4">Projects involving plumbing, electrical work, structural modifications, or other regulated construction may require additional review.</p>
+<p className="text-muted-foreground text-base leading-relaxed mb-4">For a specific bathroom renovation, applicable requirements should be confirmed based on the property and proposed scope of work.</p>
             <p className="text-muted-foreground text-base leading-relaxed">
               The City of Tempe provides residential permit applications and related services through its online Citizen Access Portal.
             </p>
@@ -1185,7 +1104,7 @@ export default function TempeBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between shadow-sm">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -1204,9 +1123,14 @@ export default function TempeBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-3 mb-4 text-foreground">
                   Selected East Valley Bathroom Remodeling Projects
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed">
-                  Every bathroom has different dimensions, layouts, materials, and construction requirements. Our remodeling work can include walk-in shower transformations, tub-to-shower conversions, primary bathroom updates, and guest bathroom refreshes.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed">Every bathroom has different dimensions, layouts, materials, and construction requirements.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">Our remodeling work can include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Walk-in shower transformations</li>
+<li>Tub-to-shower conversions</li>
+<li>Primary bathroom updates</li>
+<li>Guest bathroom refreshes</li>
+</ul>
               </div>
               <div>
                 <Button

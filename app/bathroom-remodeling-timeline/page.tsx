@@ -132,12 +132,10 @@ export default function TimelinePage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Planning Your Remodeling Schedule
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              A bathroom remodel is an exciting home improvement project, but it can disrupt your daily routine. Understanding the construction schedule, including when water will be shut off, when inspections will happen, and when tile will dry, helps reduce stress and keeps you informed.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At ARZ Home Remodeling, we manage timelines using professional scheduling software. We align sub-trades, municipal inspectors, and materials before we pick up a sledgehammer. This guide breaks down our step-by-step construction schedule.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">A bathroom remodel is an exciting home improvement project, but it can disrupt your daily routine.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Understanding the construction schedule, including when water will be shut off, when inspections will happen, and when tile will dry, helps reduce stress and keeps you informed.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At ARZ Home Remodeling, we manage timelines using professional scheduling software. We align sub-trades, municipal inspectors, and materials before we pick up a sledgehammer.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">This guide breaks down our step-by-step construction schedule.</p>
             <div className="flex items-start gap-3 bg-secondary border border-border rounded-xl p-5 mt-6">
               <Clock className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
               <p className="text-sm text-muted-foreground">
@@ -201,15 +199,6 @@ export default function TimelinePage() {
             </h2>
             <div className="grid sm:grid-cols-3 gap-4">
               <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="bg-background border border-border rounded-xl p-5 hover:border-primary transition-colors group flex items-center justify-between no-underline"
-              >
-                <span className="font-semibold text-foreground group-hover:text-primary text-sm">
-                  Full Cost Guide
-                </span>
-                <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-primary" />
-              </Link>
-              <Link
                 href="/bathroom-remodeling-permits-chandler/"
                 className="bg-background border border-border rounded-xl p-5 hover:border-primary transition-colors group flex items-center justify-between no-underline"
               >
@@ -235,7 +224,7 @@ export default function TimelinePage() {
         <Testimonials />
         <ServiceCTA
           title="Start Your Project on Schedule"
-          description="Speak to our design team. Contact us today to set up your free consultation and receive a clear project plan detailing costs and dates."
+          description="Speak to our design team. Contact us today to set up your free consultation and receive a clear project plan detailing scope and dates."
         />
       </main>
       <Footer />

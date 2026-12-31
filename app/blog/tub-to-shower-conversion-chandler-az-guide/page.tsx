@@ -11,11 +11,11 @@ import "@/app/prose.css";
 
 export const metadata: Metadata = {title: {
     absolute: "Bathroom Remodel Guide | Chandler AZ Bathroom Remodeling"
-  },description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel guide, custom showers, tile, vanities, clear pricing, and free estimates.",
+  },description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel guide, custom showers, tile, vanities, clear written scope, and free estimates.",
   alternates: {
     canonical: `${siteConfig.url}/blog/tub-to-shower-conversion-chandler-az-guide/`,
   },
-  openGraph: {title: "Bathroom Remodel Guide | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel guide, custom showers, tile, vanities, clear pricing, and free estimates.",
+  openGraph: {title: "Bathroom Remodel Guide | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel guide, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/blog/tub-to-shower-conversion-chandler-az-guide/`,
     type: "article",
     publishedTime: "2026-06-07T08:00:00Z",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {title: {
 
 const headings = [
   { id: "why-convert", text: "Why Convert Your Bathtub to a Walk-In Shower?", level: 2 },
-  { id: "costs", text: "Real Cost Ranges for Tub-to-Shower Conversions in Chandler, AZ", level: 2 },
+  { id: "project-scopes", text: "Real Project Scopes for Tub-to-Shower Conversions in Chandler, AZ", level: 2 },
   { id: "technical", text: "Technical and Code Requirements for Chandler Conversions", level: 2 },
   { id: "hard-water", text: "Designing for Chandler's Hard Water Challenges", level: 2 },
   { id: "vetting", text: "Remodeling Team Vetting Checklist", level: 2 },
@@ -50,7 +50,7 @@ export default function StandaloneBlogPost() {
     <>
       <BlogArticleJsonLd
         title="Tub-to-Shower Conversion in Chandler, AZ: Everything You Need to Know Before You Start"
-        description="Thinking about converting your bathtub to a walk-in shower? Read our complete Chandler guide covering design choices, waterproofing, permits, costs, and remodeling team vetting."
+        description="Thinking about converting your bathtub to a walk-in shower? Read our complete Chandler guide covering design choices, waterproofing, permits, project scopes, and remodeling team vetting."
         url={`${siteConfig.url}/blog/tub-to-shower-conversion-chandler-az-guide/`}
         image="/images/services/chandler-bathroom-remodel.jpg"
         datePublished="2026-06-07T08:00:00Z"
@@ -203,19 +203,18 @@ export default function StandaloneBlogPost() {
                     prose-img:rounded-2xl prose-img:shadow-xl prose-img:border prose-img:border-border/50
                     prose-hr:border-border/50"
                   >
-                    <p>
-                      If you have an old, rarely used garden tub or an outdated alcove bathtub cluttering your bathroom, you are not alone. Across Chandler, Arizona, homeowners are increasingly choosing to convert their old tubs into modern, spacious walk-in showers. This project is one of the most effective ways to optimize bathroom space, improve accessibility, and modernize your home&apos;s design.
-                    </p>
-                    <p>
-                      However, a successful tub-to-shower conversion requires careful planning, budgeting, and technical execution. From navigating City of Chandler building permits to selecting waterproofing systems that withstand the shifting desert soils, there is a lot to consider before demolition starts. In this comprehensive guide, we cover everything you need to know to plan a successful tub-to-shower conversion in your Chandler home.
-                    </p>
+                    <p>If you have an old, rarely used garden tub or an outdated alcove bathtub cluttering your bathroom, you are not alone.</p>
+<p>Across Chandler, Arizona, homeowners are increasingly choosing to convert their old tubs into modern, spacious walk-in showers.</p>
+<p>This project is one of the most effective ways to optimize bathroom space, improve accessibility, and modernize your home&apos;s design.</p>
+                    <p>However, a successful tub-to-shower conversion requires careful planning and technical execution.</p>
+<p>From navigating City of Chandler building permits to selecting waterproofing systems that withstand the shifting desert soils, there is a lot to consider before demolition starts.</p>
+<p>In this comprehensive guide, we cover everything you need to know to plan a successful tub-to-shower conversion in your Chandler home.</p>
 
                     <hr />
 
                     <h2 id="why-convert">Why Convert Your Bathtub to a Walk-In Shower?</h2>
-                    <p>
-                      For many households, the traditional bathtub-shower combination is no longer practical. Tubs can be difficult to step into, hard to clean, and take up valuable square footage. Here are the primary reasons Chandler homeowners are making the switch:
-                    </p>
+                    <p>For many households, the traditional bathtub-shower combination is no longer practical. Tubs can be difficult to step into, hard to clean, and take up valuable square footage.</p>
+<p>Here are the primary reasons Chandler homeowners are making the switch:</p>
                     <ol>
                       <li>
                         <strong>Enhanced Spatial Efficiency:</strong> A standard alcove bathtub occupies a footprint of 30 inches by 60 inches. By replacing this tub with a walk-in shower, you instantly gain a spacious, open showering area. If you remove a larger corner garden tub, you can create a luxury double shower or gain enough room to install a double vanity.
@@ -233,10 +232,9 @@ export default function StandaloneBlogPost() {
 
                     <hr />
 
-                    <h2 id="costs">Real Project Scopes for Tub-to-Shower Conversions in Chandler, AZ</h2>
-                    <p>
-                      A tub-to-shower conversion is a highly customized project, and the total investment depends on the scope of plumbing changes, structural modifications, and material selections. In the East Valley, a professional conversion typically varies based on whether you choose a basic insert, custom tile, or curbless luxury wet room.
-                    </p>
+                    <h2 id="project-scopes">Real Project Scopes for Tub-to-Shower Conversions in Chandler, AZ</h2>
+                    <p>A tub-to-shower conversion is a highly customized project, and the project scope depends on the scope of plumbing changes, structural modifications, and material selections.</p>
+<p>In the East Valley, a professional conversion typically varies based on whether you choose a basic insert, custom tile, or curbless luxury wet room.</p>
                     <p>
                       Here is a realistic breakdown of project scopes and their associated details:
                     </p>
@@ -246,14 +244,14 @@ export default function StandaloneBlogPost() {
                         <thead>
                           <tr className="bg-secondary">
                             <th className="p-3 border border-border/50 font-bold">Conversion Level</th>
-                            <th className="p-3 border border-border/50 font-bold">Pricing Scope</th>
+                            <th className="p-3 border border-border/50 font-bold">Project Scope</th>
                             <th className="p-3 border border-border/50 font-bold">Typical Project Specifications</th>
                             <th className="p-3 border border-border/50 font-bold">Estimated Timeline</th>
                           </tr>
                         </thead>
                         <tbody>
                           <tr>
-                            <td className="p-3 border border-border/50 font-bold">Budget-Friendly Refresh</td>
+                            <td className="p-3 border border-border/50 font-bold">Focused Refresh</td>
                             <td className="p-3 border border-border/50">Standard Scope / Contact for Estimate</td>
                             <td className="p-3 border border-border/50">Acrylic or fiberglass shower pan, solid surface wall panels, and semi-frameless sliding glass door. Plumbing remains in place.</td>
                             <td className="p-3 border border-border/50">3 to 5 Days</td>
@@ -274,9 +272,6 @@ export default function StandaloneBlogPost() {
                       </table>
                     </div>
 
-                    <p>
-                      If you are budgeting for a broader renovation, you can also view our <Link href="/bathroom-remodeling-cost-chandler-az/">bathroom remodel cost Chandler</Link> guide for additional layout and design factors.
-                    </p>
 
                     <blockquote>
                       <p>
@@ -292,26 +287,26 @@ export default function StandaloneBlogPost() {
                     </p>
 
                     <h3>1. Expanding the Drain Line (The 2-Inch Rule)</h3>
-                    <p>
-                      Under the International Residential Code (IRC) enforced by the City of Chandler, a bathtub is allowed to drain through a 1.5-inch pipe. However, a shower requires a minimum <strong>2-inch drain pipe</strong> to prevent water from backing up and overflowing. During demolition, a professional specialist must saw-cut the concrete slab (or access the subfloor) to expand the drain line and trap to 2 inches. Attempting to drain a shower through a 1.5-inch tub drain is a code violation and a recipe for standing water.
-                    </p>
+                    <p>Under the International Residential Code (IRC) enforced by the City of Chandler, a bathtub is allowed to drain through a 1.5-inch pipe.</p>
+<p>However, a shower requires a minimum <strong>2-inch drain pipe</strong> to prevent water from backing up and overflowing.</p>
+<p>During demolition, a professional specialist must saw-cut the concrete slab (or access the subfloor) to expand the drain line and trap to 2 inches.</p>
+<p>Attempting to drain a shower through a 1.5-inch tub drain is a code violation and a recipe for standing water.</p>
 
                     <h3>2. Relocating and Upgrading Valves</h3>
-                    <p>
-                      Bathtub valves are set lower (around 12 to 15 inches from the tub floor) than shower valves (typically 45 to 48 inches). A conversion requires extending the copper or PEX supply lines upward. This is also the perfect time to replace your old mixing valve with a pressure-balancing shower valve to prevent sudden temperature drops when someone flushes a toilet elsewhere in the house.
-                    </p>
+                    <p>Bathtub valves are set lower (around 12 to 15 inches from the tub floor) than shower valves (typically 45 to 48 inches).</p>
+<p>A conversion requires extending the copper or PEX supply lines upward.</p>
+<p>This is also the perfect time to replace your old mixing valve with a pressure-balancing shower valve to prevent sudden temperature drops when someone flushes a toilet elsewhere in the house.</p>
 
                     <h3>3. Shower Pan Slope and Waterproofing</h3>
-                    <p>
-                      To prevent leaks, a shower floor must slope toward the drain at a rate of 1/4 inch per foot. The substrate must be completely waterproofed. Traditional cement board and plastic sheeting are prone to mold and leaks. At ARZ Home Remodeling, we use the advanced <Link href="/blog/schluter-kerdi-vs-redgard-arizona/">Schluter-KERDI waterproofing system</Link> on all custom shower builds. The bonded sheet membrane creates a vapor-tight seal, protecting your home&apos;s framing from dry rot and water damage.
-                    </p>
+                    <p>To prevent leaks, a shower floor must slope toward the drain at a rate of 1/4 inch per foot. The substrate must be completely waterproofed.</p>
+<p>Traditional cement board and plastic sheeting are prone to mold and leaks. At ARZ Home Remodeling, we use the advanced <Link href="/blog/schluter-kerdi-vs-redgard-arizona/">Schluter-KERDI waterproofing system</Link> on all custom shower builds.</p>
+<p>The bonded sheet membrane creates a vapor-tight seal, protecting your home&apos;s framing from dry rot and water damage.</p>
 
                     <hr />
 
                     <h2 id="hard-water">Designing for Chandler&apos;s Hard Water Challenges</h2>
-                    <p>
-                      Chandler&apos;s municipal water is exceptionally hard, averaging <strong>18+ grains of minerals per gallon</strong>. When hard water evaporates on shower walls, it leaves behind tough calcium scale. Protect your investment by designing with these materials in mind:
-                    </p>
+                    <p>Chandler&apos;s municipal water is exceptionally hard, averaging <strong>18+ grains of minerals per gallon</strong>. When hard water evaporates on shower walls, it leaves behind tough calcium scale.</p>
+<p>Protect your investment by designing with these materials in mind:</p>
                     <ul>
                       <li>
                         <strong>Epoxy Grout:</strong> Upgrade from cement-based grout to resin-based epoxy grout. It is non-porous and waterproof, preventing hard water minerals from staining your grout lines. Learn more about our tiling methods in our <Link href="/bathroom-tile-installation/">bathroom tile installation</Link> guide.
@@ -327,9 +322,8 @@ export default function StandaloneBlogPost() {
                     <hr />
 
                     <h2 id="vetting">Remodeling Team Vetting Checklist</h2>
-                    <p>
-                      Hiring the right team is the single most important decision you will make for your project. A poorly installed shower pan can leak behind your walls, causing thousands of dollars in structural damage before you notice it. Use this checklist to vet your remodeling specialists:
-                    </p>
+                    <p>Hiring the right team is the single most important decision you will make for your project.</p>
+<p>A poorly installed shower pan can leak behind your walls, causing thousands of dollars in structural damage before you notice it. Use this checklist to vet your remodeling specialists:</p>
                     <ul className="space-y-4 list-none pl-0">
                       <li className="flex items-start gap-3">
                         <span className="inline-flex items-center justify-center w-5 h-5 border-2 border-primary rounded text-primary font-bold text-xs shrink-0 mt-1">✓</span>
@@ -358,7 +352,7 @@ export default function StandaloneBlogPost() {
                       <li className="flex items-start gap-3">
                         <span className="inline-flex items-center justify-center w-5 h-5 border-2 border-primary rounded text-primary font-bold text-xs shrink-0 mt-1">✓</span>
                         <div>
-                          <strong>Detailed, Fixed-Price Contract:</strong> Do not accept vague estimates. Insist on an itemized contract listing exact materials, labor, and a clear payment schedule tied to construction milestones.
+                          <strong>Detailed, Written Contract:</strong> Do not accept vague estimates. Insist on an itemized contract listing exact materials, labor, and a clear payment schedule tied to construction milestones.
                         </div>
                       </li>
                       <li className="flex items-start gap-3">
@@ -374,36 +368,33 @@ export default function StandaloneBlogPost() {
                     <h2 id="faqs">5 Frequently Asked Questions (People Also Ask)</h2>
                     
                     <h3 className="font-bold text-foreground">1. Will removing my bathtub hurt my home&apos;s resale value?</h3>
-                    <p>
-                      As long as your home retains at least one bathtub (typically in a guest or hall bathroom), converting an underutilized tub into a custom walk-in shower will not hurt your resale value. In fact, replacing an old garden tub in the master suite with a large, luxury walk-in shower is highly sought after by modern homebuyers and typically yields a strong return on investment.
-                    </p>
+                    <p>As long as your home retains at least one bathtub (typically in a guest or hall bathroom), converting an underutilized tub into a custom walk-in shower will not hurt your resale value.</p>
+<p>In fact, replacing an old garden tub in the master suite with a large, luxury walk-in shower is highly sought after by modern homebuyers and typically yields a strong return on investment.</p>
 
                     <h3 className="font-bold text-foreground">2. How long does a tub-to-shower conversion take?</h3>
-                    <p>
-                      A standard alcove tub-to-shower conversion takes between <strong>5 to 10 working days</strong>. This includes demolition, plumbing rough-in, city inspections, waterproofing, tile setting, grouting, and installing glass panels. A luxury curbless master conversion with layout changes can take 2 to 3 weeks. You can review a typical day-by-day breakdown in our <Link href="/bathroom-remodeling-timeline/">bathroom remodeling timeline</Link> guide.
-                    </p>
+                    <p>A standard alcove tub-to-shower conversion takes between <strong>5 to 10 working days</strong>.</p>
+<p>This includes demolition, plumbing rough-in, city inspections, waterproofing, tile setting, grouting, and installing glass panels.</p>
+<p>A luxury curbless master conversion with layout changes can take 2 to 3 weeks. You can review a typical day-by-day breakdown in our <Link href="/bathroom-remodeling-timeline/">bathroom remodeling timeline</Link> guide.</p>
 
                     <h3 className="font-bold text-foreground">3. Can I convert a tub to a shower without tearing out the walls?</h3>
-                    <p>
-                      No, a professional tub-to-shower conversion requires removing the wall materials surrounding the tub down to the bare wood studs. This is necessary to access and adjust the plumbing valves, expand the drain line, inspect the framing for water damage or dry rot, and install a continuous, leak-proof waterproofing barrier.
-                    </p>
+                    <p>No, a professional tub-to-shower conversion requires removing the wall materials surrounding the tub down to the bare wood studs.</p>
+<p>This is necessary to access and adjust the plumbing valves, expand the drain line, inspect the framing for water damage or dry rot, and install a continuous, leak-proof waterproofing barrier.</p>
 
                     <h3 className="font-bold text-foreground">4. What is the difference between a curbed and a curbless walk-in shower?</h3>
-                    <p>
-                      A curbed shower has a raised threshold (usually 3 to 5 inches high) that holds water inside the shower pan. A curbless shower has a flush, flat entry with no threshold, requiring the subfloor to be recessed and sloped toward a high-capacity drain. Curbless entries provide seamless aesthetics and excellent accessibility for aging-in-place but require more labor and structural modification.
-                    </p>
+                    <p>A curbed shower has a raised threshold (usually 3 to 5 inches high) that holds water inside the shower pan.</p>
+<p>A curbless shower has a flush, flat entry with no threshold, requiring the subfloor to be recessed and sloped toward a high-capacity drain.</p>
+<p>Curbless entries provide seamless aesthetics and excellent accessibility for aging-in-place but require more labor and structural modification.</p>
 
                     <h3 className="font-bold text-foreground">5. Do I need to get HOA approval for a bathroom remodel in Chandler?</h3>
-                    <p>
-                      If you are only remodeling the interior of your home, you do not need architectural approval from your Homeowners Association (HOA). However, many master-planned communities in Chandler (like Fulton Ranch, Ocotillo, and Warner Ranch) have strict regulations regarding construction dumpsters, working hours, and crew parking. Your remodeling team must coordinate with these rules to avoid fines.
-                    </p>
+                    <p>If you are only remodeling the interior of your home, you do not need architectural approval from your Homeowners Association (HOA).</p>
+<p>However, many master-planned communities in Chandler (like Fulton Ranch, Ocotillo, and Warner Ranch) have strict regulations regarding construction dumpsters, working hours, and crew parking.</p>
+<p>Your remodeling team must coordinate with these rules to avoid fines.</p>
 
                     <hr />
 
                     <h2 id="estimate">Schedule Your Free In-Home Estimate</h2>
-                    <p>
-                      Are you ready to replace your outdated tub with a beautiful, modern walk-in shower? At ARZ Home Remodeling, we specialize in high-end bathroom conversions, custom tiling, and layout transformations across Chandler, Ocotillo, Fulton Ranch, and Sun Lakes.
-                    </p>
+                    <p>Are you ready to replace your outdated tub with a beautiful, modern walk-in shower?</p>
+<p>At ARZ Home Remodeling, we specialize in high-end bathroom conversions, custom tiling, and layout transformations across Chandler, Ocotillo, Fulton Ranch, and Sun Lakes.</p>
                     <p>
                       Contact our team and our team of expert local remodelers today at <strong>(480) 806-1275</strong> to discuss your ideas and schedule your free, itemized project estimate.
                     </p>

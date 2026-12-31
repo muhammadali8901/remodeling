@@ -3,9 +3,9 @@ import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {title: {
     absolute: "Kitchen Remodel Services | Chandler AZ Bathroom Remodeling"
-  },description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore kitchen remodel services, custom showers, tile, vanities, clear pricing, and free estimates.",
+  },description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore kitchen remodel services, custom showers, tile, vanities, clear written scope, and free estimates.",
   robots: { index: true, follow: true },
-  openGraph: {title: "Kitchen Remodel Services | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore kitchen remodel services, custom showers, tile, vanities, clear pricing, and free estimates.",
+  openGraph: {title: "Kitchen Remodel Services | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore kitchen remodel services, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/kitchen-remodeling`,
   },
 };

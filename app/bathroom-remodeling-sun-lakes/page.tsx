@@ -9,7 +9,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import {
   ShieldCheck,
   Star,
@@ -35,6 +35,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Sun Lakes AZ | ARZ Home Remodeling",
@@ -48,7 +49,6 @@ export const metadata: Metadata = {
     "accessible bathroom remodeling Sun Lakes",
     "bathroom tile installation Sun Lakes",
     "bathroom vanity Sun Lakes",
-    "bathroom remodel cost Sun Lakes",
   ],
   openGraph: {
     title: "Bathroom Remodeling Sun Lakes AZ | ARZ Home Remodeling",
@@ -102,11 +102,6 @@ const sunLakesFaqs = [
     question: "What type of tile can I use in my bathroom?",
     answer:
       "The appropriate tile depends on the application, design, maintenance preferences, and installation requirements. Options can include porcelain, ceramic, and other suitable tile materials.",
-  },
-  {
-    question: "How much does bathroom remodeling cost in Sun Lakes?",
-    answer:
-      "The cost depends on the size and condition of the bathroom and the work included. A tub-to-shower conversion, vanity replacement, and complete bathroom renovation can all have very different project requirements. An in-home evaluation provides a more useful estimate than a generic price range.",
   },
   {
     question: "How long does a bathroom remodel take?",
@@ -372,22 +367,6 @@ const waterproofingItems = [
   "Glass enclosure installation",
 ];
 
-const costFactors = [
-  "Bathroom size",
-  "Existing tub or shower",
-  "Demolition requirements",
-  "Plumbing modifications",
-  "Electrical work",
-  "Shower configuration",
-  "Tile selection",
-  "Vanity and countertop",
-  "Flooring",
-  "Shower glass",
-  "Fixtures",
-  "Accessibility features",
-  "Custom storage",
-  "Layout modifications",
-];
 
 const processSteps = [
   {
@@ -540,11 +519,6 @@ export default function SunLakesBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-sun-lakes/`}
       />
       <FAQSchema faqs={sunLakesFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Sun Lakes AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-sun-lakes/`}
-      />
       <Header />
       <main>
         {/* HERO SECTION */}
@@ -568,9 +542,8 @@ export default function SunLakesBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-4">
               A bathroom should be comfortable, functional, and easy to maintain.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-              Over time, bathrooms can develop problems that make everyday routines less convenient. An older bathtub may have a high step-in height. A shower may have limited storage or outdated fixtures. Vanity cabinets can lose functionality, while tile, flooring, lighting, and countertops may show years of wear.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-4">Over time, bathrooms can develop problems that make everyday routines less convenient. An older bathtub may have a high step-in height.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">A shower may have limited storage or outdated fixtures. Vanity cabinets can lose functionality, while tile, flooring, lighting, and countertops may show years of wear.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               A bathroom renovation gives you the opportunity to address those problems without making unnecessary changes.
             </p>
@@ -619,9 +592,8 @@ export default function SunLakesBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-4">
               Because homes have different layouts, ages, and renovation histories, there is no single remodeling solution that works for every bathroom.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-              Some homeowners may only need to replace an outdated vanity or shower. Others may want to remove an unused bathtub and create a more accessible walk-in shower. A larger renovation may combine the shower, vanity, flooring, lighting, tile, fixtures, and storage into one coordinated project.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-4">Some homeowners may only need to replace an outdated vanity or shower. Others may want to remove an unused bathtub and create a more accessible walk-in shower.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">A larger renovation may combine the shower, vanity, flooring, lighting, tile, fixtures, and storage into one coordinated project.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               We begin with the existing bathroom and identify the improvements that will make the biggest difference.
             </p>
@@ -669,7 +641,7 @@ export default function SunLakesBathroomRemodelingPage() {
                 >
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
 
                     {svc.features && (
                       <ul className="space-y-2 mb-4">
@@ -683,7 +655,7 @@ export default function SunLakesBathroomRemodelingPage() {
                     )}
 
                     {svc.detail && (
-                      <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                      <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                     )}
                   </div>
                   <Link
@@ -717,7 +689,7 @@ export default function SunLakesBathroomRemodelingPage() {
                   }`}
                 >
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
+                  <ShortParagraphs text={item.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -744,7 +716,7 @@ export default function SunLakesBathroomRemodelingPage() {
                 >
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{comm.name}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{comm.description}</p>
+                    <ShortParagraphs text={comm.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -774,7 +746,7 @@ export default function SunLakesBathroomRemodelingPage() {
                   }`}
                 >
                   <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{mat.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{mat.description}</p>
+                  <ShortParagraphs text={mat.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -847,48 +819,6 @@ export default function SunLakesBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION 9: COST GUIDE */}
-        <section className="py-16 lg:py-24 bg-background">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                Bathroom Remodeling Cost in Sun Lakes, AZ
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                There is no single price for every bathroom renovation in Sun Lakes. The total project cost depends on the existing bathroom and the scope of work.
-              </p>
-            </div>
-
-            <div className="bg-secondary/60 rounded-2xl p-6 md:p-8 border border-border mb-8">
-              <h3 className="font-semibold text-foreground text-base mb-4">
-                Factors that can affect the cost include:
-              </h3>
-              <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
-                {costFactors.map((factor) => (
-                  <div key={factor} className="flex items-center gap-2">
-                    <Check className="w-4 h-4 text-primary shrink-0" />
-                    <span className="text-sm text-foreground">{factor}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <p className="text-muted-foreground text-sm leading-relaxed text-center mb-8 max-w-2xl mx-auto">
-              For example, a straightforward vanity replacement has very different requirements from a complete primary bathroom renovation. Rather than relying on a generic square-foot estimate, we evaluate the existing space and your goals before preparing a project scope and estimate.
-            </p>
-
-            <div className="text-center">
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request a Free Sun Lakes Bathroom Remodeling Estimate →
-              </a>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 10: PROCESS */}
         <section className="py-16 lg:py-24 bg-secondary">
           <div className="container mx-auto px-4 lg:px-8">
@@ -904,7 +834,7 @@ export default function SunLakesBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -927,7 +857,7 @@ export default function SunLakesBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between shadow-sm">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -946,9 +876,14 @@ export default function SunLakesBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-3 mb-4 text-foreground">
                   Before &amp; After Transformations
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed">
-                  Every bathroom has different dimensions, layouts, materials, and remodeling requirements. Our project experience includes primary bathroom renovations, walk-in showers, tub-to-shower conversions, and guest bathroom updates.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed">Every bathroom has different dimensions, layouts, materials, and remodeling requirements.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">Our project experience includes:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Primary bathroom renovations</li>
+<li>Walk-in showers</li>
+<li>Tub-to-shower conversions</li>
+<li>Guest bathroom updates</li>
+</ul>
               </div>
               <div>
                 <Button

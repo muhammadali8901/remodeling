@@ -5,7 +5,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, BreadcrumbSchema, PriceSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema } from "@/components/seo/json-ld";
 import { serviceContent } from "@/lib/service-content-data";
 import { getRelatedServices } from "@/lib/bathroom-services";
 
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description: "Maximize storage and style in your small guest or hall bathroom in Chandler, AZ. Smart floating vanities, pocket doors, and curbless layouts. Call now!",
   openGraph: {
     title: "Small Bath Remodel | Chandler AZ Bathroom Remodeling",
-    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore small bath remodel, custom showers, tile, vanities, clear pricing, and free estimates.",
+    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore small bath remodel, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/small-bathroom-remodeling/`,
     type: "website",
     images: [
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Small Bath Remodel | Chandler AZ Bathroom Remodeling",
-    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore small bath remodel, custom showers, tile, vanities, clear pricing, and free estimates.",
+    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore small bath remodel, custom showers, tile, vanities, clear written scope, and free estimates.",
     images: [`${siteConfig.url}/images/og-small-bath.png`],
   },
   alternates: {
@@ -58,16 +58,11 @@ export default function SmallBathroomRemodelingPage() {
     <>
       <BreadcrumbSchema items={[ { name: "Home", url: "https://www.arzhomeremodeling.com/" }, { name: "Services", url: "https://www.arzhomeremodeling.com/services/" }, { name: "Small Bathroom Remodeling", url: "https://www.arzhomeremodeling.com/small-bathroom-remodeling/" } ]} />
       <ServiceSchema serviceName="Small Bathroom Remodeling in Chandler, Arizona" serviceDescription="Professional small bathroom remodeling in Chandler, Arizona. Space-saving designs, storage solutions, and modern fixtures." serviceUrl={`${siteConfig.url}/small-bathroom-remodeling`} />
-      <PriceSchema
-        serviceName="Small Bathroom Remodeling in Chandler, Arizona"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/small-bathroom-remodeling`}
-      />
       <FAQSchema faqs={faqs} />
       <Header />
       <main>
         <ServiceHero
-          title="Affordable Small Bathroom Remodel Cost Chandler AZ"
+          title="Small Bathroom Remodeling in Chandler, AZ"
           subtitle="Compact Bathroom Renovation Specialists in Chandler AZ"
           description="Get a custom small bathroom remodel in Chandler, AZ. Our compact bathroom renovation specialists deliver space-saving layouts, floating vanities, and custom bath renovation services."
           image="/images/hero/luxury-shower-remodel-chandler.avif"

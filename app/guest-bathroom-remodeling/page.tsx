@@ -4,7 +4,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, BreadcrumbSchema, PriceSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema } from "@/components/seo/json-ld";
 import { getRelatedServices } from "@/lib/bathroom-services";
 
 const Testimonials = dynamic(() => import("@/components/home/testimonials"));
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   description: "Transform your guest bathroom in Chandler, AZ. We specialize in space-saving vanities, curbless walk-in showers, and high-impact updates. Call today!",
   openGraph: {
     title: "Guest Bath Remodel | Chandler AZ Bathroom Remodeling",
-    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore guest bath remodel, custom showers, tile, vanities, clear pricing, and free estimates.",
+    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore guest bath remodel, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/guest-bathroom-remodeling/`,
     type: "website",
     images: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Guest Bath Remodel | Chandler AZ Bathroom Remodeling",
-    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore guest bath remodel, custom showers, tile, vanities, clear pricing, and free estimates.",
+    description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore guest bath remodel, custom showers, tile, vanities, clear written scope, and free estimates.",
     images: [`${siteConfig.url}/images/og-small-bath.png`],
   },
   alternates: {
@@ -50,10 +50,6 @@ const faqs = [
   {
     question: "How long does a guest bathroom remodel take in Chandler?",
     answer: "A standard guest bathroom or powder room remodel typically takes ten to fourteen days of active construction. Because secondary baths have smaller square footage, we can execute demolition, drywall prep, tile laying, and plumbing fixture installation very quickly."
-  },
-  {
-    question: "What is the average cost to remodel a secondary bathroom?",
-    answer: "A high impact guest bathroom cosmetic update including new vanity cabinets, quartz countertops, modern fixtures, porcelain floor tiles, and paint is customized to your specific space. Full gut renovations with tile showers are priced based on the selected layout and materials. We provide a detailed, fixed-price quote before any demolition starts."
   },
   {
     question: "Can you add a walk in shower to a half bath powder room?",
@@ -69,7 +65,7 @@ const issues = [
 
 const benefitsList = [
   { title: "Welcoming Guest Experience", description: "Provide friends and family with a modern, clean, and comfortable bathroom during their stay near Sun Lakes." },
-  { title: "Maximum ROI for Resale", description: "Updated guest bathrooms are one of the most cost effective ways to increase a Chandler home's value." },
+  { title: "Maximum ROI for Resale", description: "Updated guest bathrooms are one of the most practical ways to increase a Chandler home's value." },
   { title: "Daily Convenience", description: "A secondary bathroom that feels as good as your master bath makes morning routines easier for everyone." }
 ];
 
@@ -90,11 +86,6 @@ export default function GuestBathPage() {
         serviceDescription="Professional guest bathroom and powder room remodeling in Chandler, Arizona. Custom vanities, space-saving layouts, and modern finishes."
         serviceUrl={`${siteConfig.url}/guest-bathroom-remodeling/`}
       />
-      <PriceSchema
-        serviceName="Guest Bathroom Remodeling"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/guest-bathroom-remodeling/`}
-      />
       <FAQSchema faqs={faqs} />
       <Header />
       <main>
@@ -111,7 +102,7 @@ export default function GuestBathPage() {
           subtitle="Our Process"
           description="Every guest bathroom remodel is carefully planned to improve functionality, maximize available space, and create a welcoming environment for family and visitors. From design consultation and material selection to installation and final inspection, our streamlined process delivers quality results with minimal disruption to your home."
           steps={[
-            { number: "01", icon: "PhoneCall", title: "Planning & Design", description: "We evaluate your bathroom layout, discuss your goals, and recommend practical remodeling solutions that suit your space, style, and budget." },
+            { number: "01", icon: "PhoneCall", title: "Planning & Design", description: "We evaluate your bathroom layout, discuss your goals, and recommend practical remodeling solutions that suit your space, style, and priorities." },
             { number: "02", icon: "Layout", title: "Material Selection", description: "Choose durable flooring, quality vanities, premium fixtures, lighting, and finish options that complement the rest of your home." },
             { number: "03", icon: "Wrench", title: "Preparation & Installation", description: "Our team removes outdated materials, prepares plumbing and electrical systems as needed, and completes every installation with careful attention to detail." },
             { number: "04", icon: "Sparkles", title: "Final Inspection", description: "We complete finishing work, verify functionality, and inspect every detail to ensure your remodeled guest bathroom is ready for everyday use." }
@@ -209,7 +200,7 @@ export default function GuestBathPage() {
 
         <ServiceCTA 
           title="Ready to Fix Your Problem? Contact Us Today" 
-          description="Get a fast, fixed-price quote for your guest bath or powder room update in Chandler." 
+          description="Get a fast, written quote for your guest bath or powder room update in Chandler." 
         />
       </main>
       <Footer />

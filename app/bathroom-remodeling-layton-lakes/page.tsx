@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Layton Lakes, Chandler AZ | ARZ",
@@ -41,7 +42,6 @@ export const metadata: Metadata = {
     "bathroom tile installation Layton Lakes",
     "small bathroom remodeling Layton Lakes",
     "accessible bathroom remodeling Layton Lakes",
-    "bathroom remodel cost Layton Lakes",
     "bathroom remodeling Chandler AZ",
     "bathroom remodeling Gilbert AZ"
   ],
@@ -73,11 +73,6 @@ export const metadata: Metadata = {
 };
 
 const laytonLakesFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Layton Lakes?",
-    answer:
-      "The cost depends on the bathroom size, existing conditions, materials, shower or tub configuration, tile, flooring, vanity, fixtures, glass, demolition, plumbing changes, and overall project scope.",
-  },
   {
     question: "How long does a bathroom remodel take?",
     answer:
@@ -300,11 +295,6 @@ export default function LaytonLakesBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-layton-lakes/`}
       />
       <FAQSchema faqs={laytonLakesFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Layton Lakes"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-layton-lakes/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO */}
@@ -363,15 +353,18 @@ export default function LaytonLakesBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Renovations in Layton Lakes
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Layton Lakes includes homes with different layouts, bathroom sizes, finishes, and remodeling requirements.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Layton Lakes includes:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Homes with different layouts</li>
+<li>Bathroom sizes</li>
+<li>Finishes</li>
+<li>Remodeling requirements</li>
+</ul>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               That means there isn&apos;t one bathroom design that works for every property.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              A primary bathroom may need a more functional shower and additional storage, while a guest bathroom may benefit from a compact vanity and updated tile. A homeowner who rarely uses a bathtub may prefer converting it into a walk-in shower.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">A primary bathroom may need a more functional shower and additional storage, while a guest bathroom may benefit from a compact vanity and updated tile.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A homeowner who rarely uses a bathtub may prefer converting it into a walk-in shower.</p>
             <p className="text-muted-foreground text-lg leading-relaxed">
               Our approach is to identify what isn&apos;t working in the existing bathroom and build the remodeling plan around those priorities.
             </p>
@@ -393,8 +386,8 @@ export default function LaytonLakesBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -449,9 +442,8 @@ export default function LaytonLakesBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               A new vanity can provide additional cabinet storage, countertop space, updated hardware, and a better fit for the room.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              For primary bathrooms, homeowners may prefer larger vanities with additional storage and countertop space. Smaller bathrooms may benefit from compact designs that leave more room around the shower and other fixtures.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">For primary bathrooms, homeowners may prefer larger vanities with additional storage and countertop space.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Smaller bathrooms may benefit from compact designs that leave more room around the shower and other fixtures.</p>
             <div>
               <Link href="/cabinet-countertop-installation/" className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg">
                 Explore Bathroom Vanity Installation →
@@ -528,55 +520,6 @@ export default function LaytonLakesBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION 10: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Layton Lakes?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a <strong className="font-semibold text-foreground">bathroom remodel in Layton Lakes</strong> depends on the bathroom size, existing conditions, materials, shower or tub configuration, tile, flooring, vanity, fixtures, glass, demolition, plumbing changes, and overall project scope.
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                A focused shower renovation will have different requirements from a complete primary bathroom remodel.
-              </p>
-            </div>
-
-            <div className="space-y-4 mb-8">
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Walk-In Shower Remodel</h3>
-                <p className="text-muted-foreground text-sm">May include shower preparation, waterproofing, tile, fixtures, storage, and glass.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Tub-to-Shower Conversion</h3>
-                <p className="text-muted-foreground text-sm">May include tub removal, shower preparation, tile, fixtures, flooring, storage, and an enclosure.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Primary Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">Can combine shower, vanity, countertop, tile, flooring, fixtures, lighting, and storage improvements.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Complete Bathroom Renovation</h3>
-                <p className="text-muted-foreground text-sm">May address multiple areas of the bathroom at once, including surfaces, fixtures, storage, and layout.</p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                View Our Bathroom Remodeling Cost Guide →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 11: PROCESS */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8">
@@ -592,7 +535,7 @@ export default function LaytonLakesBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -606,9 +549,8 @@ export default function LaytonLakesBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground text-center">
               Shower Waterproofing & Proper Preparation
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-              The tile you see on the finished shower is only part of the shower system. Before the visible tile is installed, the shower area needs appropriate substrate preparation, moisture protection, drainage, and installation of the selected shower system.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">The tile you see on the finished shower is only part of the shower system.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Before the visible tile is installed, the shower area needs appropriate substrate preparation, moisture protection, drainage, and installation of the selected shower system.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
               Depending on the project, the work can involve:
             </p>
@@ -733,7 +675,7 @@ export default function LaytonLakesBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-background rounded-2xl border border-border flex flex-col justify-between shadow-sm">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -749,16 +691,24 @@ export default function LaytonLakesBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
                 Bathroom Remodeling Projects in Layton Lakes
               </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                Every bathroom has different dimensions, layouts, finishes, and remodeling requirements. Our project work can include shower transformations, tub-to-shower conversions, vanity updates, tile installation, flooring, storage improvements, and complete bathroom renovations.
-              </p>
+              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">Every bathroom has different dimensions, layouts, finishes, and remodeling requirements.</p>
+<p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">Our project work can include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Shower transformations</li>
+<li>Tub-to-shower conversions</li>
+<li>Vanity updates</li>
+<li>Tile installation</li>
+<li>Flooring</li>
+<li>Storage improvements</li>
+<li>Complete bathroom renovations</li>
+</ul>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 mb-8">
               {projectExamples.map((proj) => (
                 <div key={proj.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{proj.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{proj.description}</p>
+                  <ShortParagraphs text={proj.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

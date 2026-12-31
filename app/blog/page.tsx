@@ -7,15 +7,16 @@ import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { getPublishedPosts } from "@/lib/actions/blog"
 import { siteConfig } from "@/lib/site-config"
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Ideas & Guides for Chandler AZ",
   description:
-    "Explore Chandler bathroom remodeling ideas, cost guides, shower and tub advice, tile tips, accessibility planning, permits, and next steps.",
+    "Explore Chandler bathroom remodeling ideas, shower and tub advice, tile tips, accessibility planning, permits, and next steps.",
   openGraph: {
     title: "Bathroom Remodeling Ideas & Guides for Chandler AZ",
     description:
-      "Explore Chandler bathroom remodeling ideas, cost guides, shower and tub advice, tile tips, accessibility planning, permits, and next steps.",
+      "Explore Chandler bathroom remodeling ideas, shower and tub advice, tile tips, accessibility planning, permits, and next steps.",
     url: `${siteConfig.url}/blog/`,
     type: "website",
     images: [
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Bathroom Remodeling Ideas & Guides for Chandler AZ",
     description:
-      "Explore Chandler bathroom remodeling ideas, cost guides, shower and tub advice, tile tips, accessibility planning, permits, and next steps.",
+      "Explore Chandler bathroom remodeling ideas, shower and tub advice, tile tips, accessibility planning, permits, and next steps.",
     images: [`${siteConfig.url}/images/og-blog-index.png`],
   },
   alternates: {
@@ -77,15 +78,6 @@ const topicPathways: TopicPathway[] = [
     icon: "03",
   },
   {
-    eyebrow: "Budget and planning",
-    title: "Understand cost drivers",
-    description:
-      "Learn which scope decisions can influence a bathroom remodel and where to find Chandler cost, financing, and project-planning resources.",
-    href: "/bathroom-remodeling-cost-chandler-az/",
-    linkLabel: "See Chandler cost guidance",
-    icon: "04",
-  },
-  {
     eyebrow: "Safety and comfort",
     title: "Plan for accessibility",
     description:
@@ -117,11 +109,6 @@ const nextStepLinks = [
     description: "Review the Chandler permit resource and verify current requirements for your proposed work.",
   },
   {
-    href: "/bathroom-remodeling-financing/",
-    title: "You are planning the budget",
-    description: "Use the financing resource to explore payment-planning questions without assuming a particular approval or offer.",
-  },
-  {
     href: "/contact/",
     title: "You know what you want to discuss",
     description: "Contact ARZ with your room, scope, material, or accessibility questions.",
@@ -137,17 +124,12 @@ const faqItems = [
   {
     question: "Does the ARZ blog include local Chandler bathroom remodeling guidance?",
     answer:
-      "Yes. The hub includes Chandler-focused articles about remodeling decisions, costs, permits, hard-water maintenance, materials, accessibility, neighborhoods, and related Arizona considerations. Nearby-city articles are kept as regional references when their topic is useful to a Chandler homeowner.",
+      "Yes. The hub includes Chandler-focused articles about remodeling decisions, permits, hard-water maintenance, materials, accessibility, neighborhoods, and related Arizona considerations. Nearby-city articles are kept as regional references when their topic is useful to a Chandler homeowner.",
   },
   {
     question: "When should I read an article versus visiting a service page?",
     answer:
       "Use an article when you are comparing options or learning about a decision. Visit a service page when you already know the type of work you want to discuss, such as shower remodeling, a tub-to-shower conversion, tile, flooring, a vanity, or an accessible bathroom.",
-  },
-  {
-    question: "Where can I find bathroom remodel cost and permit information for Chandler?",
-    answer:
-      "The blog links to the Chandler cost and financing resources as well as the bathroom-remodeling permits page. Cost depends on the proposed scope and selections, while permit needs depend on the work involved, so verify the details for your project rather than relying on a universal number or rule.",
   },
   {
     question: "What should I prepare before contacting ARZ Home Remodeling?",
@@ -171,7 +153,7 @@ function BlogHubSchema({ posts }: { posts: Awaited<ReturnType<typeof getPublishe
         "@type": "CollectionPage",
         "@id": `${siteConfig.url}/blog/#webpage`,
         url: `${siteConfig.url}/blog/`,
-        name: "Bathroom Remodeling Ideas, Costs & Planning Guides",
+        name: "Bathroom Remodeling Ideas & Planning Guides",
         description: metadata.description,
         isPartOf: { "@id": `${siteConfig.url}/#website` },
         about: {
@@ -229,11 +211,10 @@ export default async function BlogPage() {
                 Chandler homeowner resources
               </span>
               <h1 className="mb-8 text-balance font-serif text-4xl font-bold leading-tight text-foreground sm:text-5xl lg:text-6xl">
-                Bathroom Remodeling Ideas, Costs &amp; Planning Guides
+                Bathroom Remodeling Ideas &amp; Planning Guides
               </h1>
-              <p className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">
-                Use these guides to make better bathroom-remodeling decisions in Chandler, Arizona. Explore project scope, showers and tubs, materials, accessibility, costs, permits, and the questions worth asking before your next remodeling conversation.
-              </p>
+              <p className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">Use these guides to make better bathroom-remodeling decisions in Chandler, Arizona.</p>
+<p className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">Explore project scope, showers and tubs, materials, accessibility, permits, and the questions worth asking before your next remodeling conversation.</p>
               <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <Link
                   href="/bathroom-remodeling-chandler-az/"
@@ -271,7 +252,7 @@ export default async function BlogPage() {
                     <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">{pathway.eyebrow}</span>
                   </div>
                   <h3 className="mb-3 font-serif text-2xl font-bold text-foreground">{pathway.title}</h3>
-                  <p className="mb-7 flex-1 leading-relaxed text-muted-foreground">{pathway.description}</p>
+                  <ShortParagraphs text={pathway.description} className="mb-7 flex-1 leading-relaxed text-muted-foreground mb-3 last:mb-0" />
                   <Link href={pathway.href} className="inline-flex items-center gap-2 text-sm font-bold text-primary transition-all group-hover:gap-3">
                     {pathway.linkLabel} <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
@@ -398,7 +379,7 @@ export default async function BlogPage() {
                 {faqItems.map((item) => (
                   <details key={item.question} className="group rounded-2xl border border-border/60 bg-card px-6 py-5 open:shadow-sm">
                     <summary className="cursor-pointer list-none pr-8 font-serif text-xl font-bold text-foreground marker:hidden">{item.question}</summary>
-                    <p className="pt-4 leading-relaxed text-muted-foreground">{item.answer}</p>
+                    <ShortParagraphs text={item.answer} className="pt-4 leading-relaxed text-muted-foreground mb-3 last:mb-0" />
                   </details>
                 ))}
               </div>
@@ -411,7 +392,8 @@ export default async function BlogPage() {
             <div className="mx-auto max-w-4xl text-center">
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] opacity-80">Have a project question?</p>
               <h2 id="blog-cta-heading" className="mb-6 font-serif text-3xl font-bold md:text-5xl">Bring your bathroom remodeling questions to the next conversation.</h2>
-              <p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed opacity-90">Tell ARZ what you are considering in your Chandler bathroom: a focused shower update, tub conversion, material change, accessibility improvement, or complete renovation. When you are ready for a consultation, you can start with the question that matters most.</p>
+              <p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed opacity-90">Tell ARZ what you are considering in your Chandler bathroom: a focused shower update, tub conversion, material change, accessibility improvement, or complete renovation.</p>
+<p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed opacity-90">When you are ready for a consultation, you can start with the question that matters most.</p>
               <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <a href={`tel:${siteConfig.phone}`} className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-accent px-7 font-bold text-accent-foreground transition-transform hover:-translate-y-0.5 sm:w-auto">
                   <Phone className="h-4 w-4" aria-hidden="true" /> Call {siteConfig.phone}

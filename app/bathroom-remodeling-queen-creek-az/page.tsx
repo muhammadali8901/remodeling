@@ -9,7 +9,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import {
   ShieldCheck,
   Star,
@@ -33,6 +33,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in Queen Creek, AZ | ARZ Home Remodeling",
@@ -83,11 +84,6 @@ const queenCreekFaqs = [
     question: "How long does a bathroom remodel take in Queen Creek, AZ?",
     answer:
       "The timeline depends on the size and scope of the project, existing bathroom conditions, material availability, and whether plumbing or other construction changes are required.",
-  },
-  {
-    question: "How much does bathroom remodeling cost in Queen Creek?",
-    answer:
-      "The cost depends on the bathroom size, existing layout, materials, fixtures, demolition, plumbing, waterproofing, and overall scope. An evaluation of the existing bathroom provides a more useful estimate than a generic price range.",
   },
   {
     question: "Can you remodel a bathroom without changing the layout?",
@@ -293,42 +289,6 @@ const materialsList = [
   },
 ];
 
-const costFactors = [
-  {
-    name: "Bathroom Size",
-    detail: "Larger spaces generally require more materials and installation work.",
-  },
-  {
-    name: "Existing Conditions",
-    detail:
-      "The condition of the existing tile, flooring, shower, tub, walls, subfloor, and other components can affect preparation and demolition requirements.",
-  },
-  {
-    name: "Plumbing Changes",
-    detail:
-      "Keeping the existing plumbing layout can have a different scope from relocating drains, supply lines, or fixtures.",
-  },
-  {
-    name: "Shower Configuration",
-    detail:
-      "A straightforward shower replacement and a custom tiled shower with glass, niches, seating, and specialized features can have significantly different scopes.",
-  },
-  {
-    name: "Material Selection",
-    detail:
-      "Tile, countertops, cabinetry, fixtures, hardware, flooring, and glass selections all influence the overall project.",
-  },
-  {
-    name: "Accessibility Improvements",
-    detail:
-      "Curbless showers, seating, grab bars, improved clearances, and other accessibility features can require additional planning and construction.",
-  },
-  {
-    name: "Overall Finish Level",
-    detail:
-      "A simple bathroom update and a highly customized primary bathroom renovation will naturally have different project requirements.",
-  },
-];
 
 const processSteps = [
   {
@@ -374,7 +334,7 @@ const whyChooseUsPoints = [
   },
   {
     title: "Written Project Proposal",
-    body: "The project scope and expected costs are documented before construction begins.",
+    body: "The project scope and expected scope is documented before construction begins.",
   },
   {
     title: "Practical Material Selection",
@@ -492,11 +452,6 @@ export default function QueenCreekBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-queen-creek-az/`}
       />
       <FAQSchema faqs={queenCreekFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in Queen Creek, AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-queen-creek-az/`}
-      />
       <Header />
       <main>
         {/* HERO SECTION */}
@@ -585,8 +540,8 @@ export default function QueenCreekBathroomRemodelingPage() {
                 >
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -623,7 +578,7 @@ export default function QueenCreekBathroomRemodelingPage() {
                 >
                   <div>
                     <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{item.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{item.body}</p>
+                    <ShortParagraphs text={item.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -699,9 +654,13 @@ export default function QueenCreekBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-4 text-foreground">
                 Designing Bathrooms for Queen Creek Homes
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed">
-                Queen Creek includes newer residential developments, established neighborhoods, and larger custom homes. Because bathrooms vary from one property to another, the remodeling approach should be based on the existing room rather than a one-size-fits-all design.
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">Queen Creek includes:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Newer residential developments</li>
+<li>Established neighborhoods</li>
+<li>Larger custom homes</li>
+</ul>
+<p className="text-muted-foreground text-lg leading-relaxed">Because bathrooms vary from one property to another, the remodeling approach should be based on the existing room rather than a one-size-fits-all design.</p>
               <p className="text-muted-foreground text-base leading-relaxed mt-3">
                 Arizona bathrooms also need to handle regular water exposure, cleaning, everyday household use, and the conditions associated with the local environment.
               </p>
@@ -746,7 +705,7 @@ export default function QueenCreekBathroomRemodelingPage() {
                   }`}
                 >
                   <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{mat.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{mat.description}</p>
+                  <ShortParagraphs text={mat.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -755,46 +714,6 @@ export default function QueenCreekBathroomRemodelingPage() {
 
         {/* Local Trust Badge */}
         <LocalTrust cityName="Queen Creek" />
-
-        {/* SECTION 7: HOW MUCH DOES BATHROOM REMODELING COST IN QUEEN CREEK? */}
-        <section className="py-16 lg:py-24 bg-background">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Pricing &amp; Investment</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does Bathroom Remodeling Cost in Queen Creek?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a <strong className="font-semibold text-foreground">bathroom remodel in Queen Creek, AZ</strong> depends on the existing bathroom and the scope of work.
-              </p>
-              <p className="text-muted-foreground text-base mt-2 max-w-2xl mx-auto">
-                A focused shower or vanity upgrade will have different requirements from a complete primary bathroom renovation. Several factors can affect the final project cost.
-              </p>
-            </div>
-
-            <div className="space-y-4 mb-8">
-              {costFactors.map((factor) => (
-                <div key={factor.name} className="bg-secondary p-5 rounded-2xl border border-border shadow-xs">
-                  <h3 className="font-semibold text-foreground text-base mb-1">{factor.name}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{factor.detail}</p>
-                </div>
-              ))}
-            </div>
-
-            <p className="text-muted-foreground text-sm leading-relaxed text-center mb-8">
-              For that reason, a generic square-foot price isn&apos;t a reliable way to estimate an individual bathroom. An evaluation of the existing space provides a more useful basis for determining the remodeling scope and expected cost.
-            </p>
-
-            <div className="text-center">
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                Request a Queen Creek Bathroom Remodeling Estimate →
-              </a>
-            </div>
-          </div>
-        </section>
 
         {/* SECTION 8: OUR QUEEN CREEK BATHROOM REMODELING PROCESS */}
         <section className="py-16 lg:py-24 bg-secondary">
@@ -814,7 +733,7 @@ export default function QueenCreekBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -840,7 +759,7 @@ export default function QueenCreekBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-secondary rounded-2xl border border-border flex flex-col justify-between shadow-sm">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -859,9 +778,15 @@ export default function QueenCreekBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-3 mb-4 text-foreground">
                   See Our Bathroom Remodeling Work
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed">
-                  View examples of bathroom renovations and upgrades completed throughout Chandler and the surrounding East Valley. Our work can include shower renovations, vanity upgrades, tile installations, flooring improvements, and complete bathroom transformations.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed">View examples of bathroom renovations and upgrades completed throughout Chandler and the surrounding East Valley.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">Our work can include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Shower renovations</li>
+<li>Vanity upgrades</li>
+<li>Tile installations</li>
+<li>Flooring improvements</li>
+<li>Complete bathroom transformations</li>
+</ul>
               </div>
               <div>
                 <Button
@@ -916,9 +841,8 @@ export default function QueenCreekBathroomRemodelingPage() {
               ))}
             </div>
 
-            <p className="text-muted-foreground text-sm mb-8 leading-relaxed max-w-2xl mx-auto">
-              Service availability can depend on the property location and project requirements. If you&apos;re unsure whether your home is within our service area, contact us with your address and we&apos;ll confirm availability.
-            </p>
+            <p className="text-muted-foreground text-sm mb-8 leading-relaxed max-w-2xl mx-auto">Service availability can depend on the property location and project requirements.</p>
+<p className="text-muted-foreground text-sm mb-8 leading-relaxed max-w-2xl mx-auto">If you&apos;re unsure whether your home is within our service area, contact us with your address and we&apos;ll confirm availability.</p>
 
             {/* Focused hierarchy internal links */}
             <div className="flex flex-wrap justify-center gap-5 pt-6 border-t border-border">

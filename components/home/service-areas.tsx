@@ -35,12 +35,10 @@ export default function ServiceAreas() {
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-4 mb-6 text-foreground text-balance">
               Chandler, Ocotillo, Fulton Ranch, Sun Lakes & the East Valley
             </h2>
-            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">
-              From our Chandler location, we proudly serve homeowners throughout the city and surrounding East Valley communities. Whether you're in <strong>Ocotillo</strong>, <strong>Fulton Ranch</strong>, <strong>Sun Lakes</strong>, <strong>Downtown Chandler</strong>, <strong>Andersen Springs</strong>, <strong>Warner Ranch</strong>, <strong>The Islands</strong>, <strong>Pecos Ranch</strong>, or nearby neighbourhoods, we're here to help.
-            </p>
-            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
-              Our service area also extends to nearby communities including <strong>Gilbert</strong>, <strong>Mesa</strong>, <strong>Tempe</strong>, <strong>Queen Creek</strong>, and <strong>South Phoenix</strong>. Convenient access via <strong>Loop 101</strong>, <strong>Loop 202</strong>, <strong>Arizona Avenue</strong>, <strong>Alma School Road</strong>, <strong>Ray Road</strong>, <strong>McQueen Road</strong>, and <strong>Kyrene Road</strong> allows us to reach homeowners across the East Valley efficiently.
-            </p>
+            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">From our Chandler location, we proudly serve homeowners throughout the city and surrounding East Valley communities.</p>
+<p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">Whether you're in <strong>Ocotillo</strong>, <strong>Fulton Ranch</strong>, <strong>Sun Lakes</strong>, <strong>Downtown Chandler</strong>, <strong>Andersen Springs</strong>, <strong>Warner Ranch</strong>, <strong>The Islands</strong>, <strong>Pecos Ranch</strong>, or nearby neighbourhoods, we're here to help.</p>
+            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">Our service area also extends to nearby communities including <strong>Gilbert</strong>, <strong>Mesa</strong>, <strong>Tempe</strong>, <strong>Queen Creek</strong>, and <strong>South Phoenix</strong>.</p>
+<p className="text-muted-foreground text-base sm:text-lg leading-relaxed">Convenient access via <strong>Loop 101</strong>, <strong>Loop 202</strong>, <strong>Arizona Avenue</strong>, <strong>Alma School Road</strong>, <strong>Ray Road</strong>, <strong>McQueen Road</strong>, and <strong>Kyrene Road</strong> allows us to reach homeowners across the East Valley efficiently.</p>
           </div>
 
           <div className="h-full min-h-[300px]">

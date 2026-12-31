@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "What should I prepare before requesting a bathroom remodeling consultation?",
-    a: "Note what does not work in the room, how the bathroom is used, whether the tub is needed, where storage is lacking, and which finishes you prefer. Photos, approximate dimensions, inspiration images, and questions about access, ventilation, maintenance, permits, and budget can make the initial conversation more productive.",
+    a: "Note what does not work in the room, how the bathroom is used, whether the tub is needed, where storage is lacking, and which finishes you prefer. Photos, approximate dimensions, inspiration images, and questions about access, ventilation, maintenance, permits, and priorities can make the initial conversation more productive.",
   },
 ];
 
@@ -129,9 +129,8 @@ export default function Chandler85286Page() {
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground mb-6 leading-tight">
               Bathroom Remodeling in Chandler, AZ 85286
             </h1>
-            <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
-              Planning a bathroom remodel in South Chandler? ARZ Home Remodeling helps 85286 homeowners compare shower updates, tub conversions, master-bath renovations, guest-bath improvements, and complete room changes with practical guidance for Arizona homes.
-            </p>
+            <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">Planning a bathroom remodel in South Chandler?</p>
+<p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">ARZ Home Remodeling helps 85286 homeowners compare shower updates, tub conversions, master-bath renovations, guest-bath improvements, and complete room changes with practical guidance for Arizona homes.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
               <a href={`tel:${siteConfig.phoneClean}`} className="trackable-phone call-to-action bg-primary text-white px-8 py-4 rounded-xl hover:bg-primary/90 transition shadow-lg font-bold text-lg w-full sm:w-auto flex items-center justify-center gap-2">
                 <Phone className="w-5 h-5" />
@@ -155,15 +154,13 @@ export default function Chandler85286Page() {
               <div>
                 <h2 className="text-3xl font-serif font-semibold mb-6 text-foreground">Bathroom Remodeling Options for South Chandler Homes</h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
-                  <p>
-                    A bathroom remodel can be a focused improvement or a broader renovation. In the 85286 area, homeowners may be weighing a dated tub, a difficult shower entry, limited storage, worn tile, poor lighting, or a layout that no longer fits the household. The useful starting point is not a one-size-fits-all package; it is a clear look at what needs to change and what can remain.
-                  </p>
-                  <p>
-                    ARZ Home Remodeling serves South Chandler communities including Sun Groves, Carino Estates, Springfield, and nearby areas around Tumbleweed Park. Neighborhood references help identify the service area, but the right scope still depends on the individual room, existing plumbing and electrical, selections, and the homeowner’s priorities.
-                  </p>
-                  <p>
-                    If you are comparing a shower-only update with a complete renovation, start by listing the daily problems you want solved. That list can guide decisions about access, storage, ventilation, surfaces, lighting, and whether changing the footprint is worth considering.
-                  </p>
+                  <p>A bathroom remodel can be a focused improvement or a broader renovation.</p>
+<p>In the 85286 area, homeowners may be weighing a dated tub, a difficult shower entry, limited storage, worn tile, poor lighting, or a layout that no longer fits the household.</p>
+<p>The useful starting point is not a one-size-fits-all package; it is a clear look at what needs to change and what can remain.</p>
+                  <p>ARZ Home Remodeling serves South Chandler communities including Sun Groves, Carino Estates, Springfield, and nearby areas around Tumbleweed Park.</p>
+<p>Neighborhood references help identify the service area, but the right scope still depends on the individual room, existing plumbing and electrical, selections, and the homeowner’s priorities.</p>
+                  <p>If you are comparing a shower-only update with a complete renovation, start by listing the daily problems you want solved.</p>
+<p>That list can guide decisions about access, storage, ventilation, surfaces, lighting, and whether changing the footprint is worth considering.</p>
                 </div>
                 <div className="mt-8 flex flex-col sm:flex-row gap-4">
                   <Link href="/" className="text-primary font-bold hover:underline flex items-center gap-2">Explore ARZ Home Remodeling <ArrowRight className="w-5 h-5" /></Link>
@@ -190,25 +187,37 @@ export default function Chandler85286Page() {
               <div className="p-8 border border-border rounded-2xl bg-secondary/30">
                 <Bath className="w-10 h-10 text-primary mb-4" />
                 <h3 className="text-2xl font-semibold mb-3">Tub-to-Shower Conversion</h3>
-                <p className="text-muted-foreground mb-4 leading-relaxed">A tub-to-shower conversion can make a frequently used bathroom easier to enter and more aligned with daily routines. Planning should account for the shower footprint, drain location, waterproofing, threshold, glass, niche or shelving, handheld controls, and whether another bathroom will retain a tub.</p>
+                <p className="text-muted-foreground mb-4 leading-relaxed">A tub-to-shower conversion can make a frequently used bathroom easier to enter and more aligned with daily routines.</p>
+<p className="text-muted-foreground mb-4 leading-relaxed">Planning should account for the shower footprint, drain location, waterproofing, threshold, glass, niche or shelving, handheld controls, and whether another bathroom will retain a tub.</p>
                 <Link href="/tub-to-shower-conversion/" className="text-primary font-medium hover:underline">Review tub-to-shower options →</Link>
               </div>
               <div className="p-8 border border-border rounded-2xl bg-secondary/30">
                 <Home className="w-10 h-10 text-primary mb-4" />
                 <h3 className="text-2xl font-semibold mb-3">Walk-In and Accessible Showers</h3>
-                <p className="text-muted-foreground mb-4 leading-relaxed">A lower-threshold or curbless shower may be considered when mobility, balance, or future ease of use matters. The design may include seating, grab-bar blocking, handheld controls, stronger lighting, non-slip surfaces, and useful clearances. The room and user needs determine the details.</p>
+                <p className="text-muted-foreground mb-4 leading-relaxed">A lower-threshold or curbless shower may be considered when mobility, balance, or future ease of use matters.</p>
+<p className="text-muted-foreground mb-4 leading-relaxed">The design may include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Seating</li>
+<li>Grab-bar blocking</li>
+<li>Handheld controls</li>
+<li>Stronger lighting</li>
+<li>Non-slip surfaces</li>
+<li>Useful clearances. The room and user needs determine the details</li>
+</ul>
                 <Link href="/handicap-accessible-bathroom/" className="text-primary font-medium hover:underline">Explore accessible bathroom planning →</Link>
               </div>
               <div className="p-8 border border-border rounded-2xl bg-secondary/30">
                 <Wrench className="w-10 h-10 text-primary mb-4" />
                 <h3 className="text-2xl font-semibold mb-3">Master Bathroom Renovation</h3>
-                <p className="text-muted-foreground mb-4 leading-relaxed">A master-bathroom remodel can coordinate the shower, tub, vanity, storage, lighting, flooring, ventilation, and finish palette. If the layout is changing, existing plumbing, electrical paths, wall conditions, and inspection needs should be part of the early discussion.</p>
+                <p className="text-muted-foreground mb-4 leading-relaxed">A master-bathroom remodel can coordinate the shower, tub, vanity, storage, lighting, flooring, ventilation, and finish palette.</p>
+<p className="text-muted-foreground mb-4 leading-relaxed">If the layout is changing, existing plumbing, electrical paths, wall conditions, and inspection needs should be part of the early discussion.</p>
                 <Link href="/master-bathroom-remodel/" className="text-primary font-medium hover:underline">See master-bathroom remodeling →</Link>
               </div>
               <div className="p-8 border border-border rounded-2xl bg-secondary/30">
                 <Droplets className="w-10 h-10 text-primary mb-4" />
                 <h3 className="text-2xl font-semibold mb-3">Guest, Hall, and Focused Repairs</h3>
-                <p className="text-muted-foreground mb-4 leading-relaxed">A guest or hallway bathroom may need a durable tub, updated tile, better storage, a new vanity, improved lighting, or a focused shower-pan evaluation. A complete room renovation is not always the only useful starting point; the visible symptoms and underlying conditions should guide the scope.</p>
+                <p className="text-muted-foreground mb-4 leading-relaxed">A guest or hallway bathroom may need a durable tub, updated tile, better storage, a new vanity, improved lighting, or a focused shower-pan evaluation.</p>
+<p className="text-muted-foreground mb-4 leading-relaxed">A complete room renovation is not always the only useful starting point; the visible symptoms and underlying conditions should guide the scope.</p>
                 <Link href="/guest-bathroom-remodeling/" className="text-primary font-medium hover:underline">Explore guest-bathroom remodeling →</Link>
               </div>
             </div>
@@ -221,19 +230,23 @@ export default function Chandler85286Page() {
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-background rounded-2xl border border-border p-8">
                 <h3 className="text-2xl font-semibold mb-4">Layout, plumbing, and electrical</h3>
-                <p className="text-muted-foreground leading-relaxed">Keeping fixtures in their current positions may simplify a project, while moving drains, supply lines, walls, lighting, outlets, or ventilation may add design and inspection considerations. Discuss the desired layout early so the proposal reflects the work that matters to you.</p>
+                <p className="text-muted-foreground leading-relaxed">Keeping fixtures in their current positions may simplify a project, while moving drains, supply lines, walls, lighting, outlets, or ventilation may add design and inspection considerations.</p>
+<p className="text-muted-foreground leading-relaxed">Discuss the desired layout early so the proposal reflects the work that matters to you.</p>
               </div>
               <div className="bg-background rounded-2xl border border-border p-8">
                 <h3 className="text-2xl font-semibold mb-4">Waterproofing and ventilation</h3>
-                <p className="text-muted-foreground leading-relaxed">A shower is more than its visible tile. Ask how the shower base, transitions, wall assembly, penetrations, slopes, and drainage will be addressed. Adequate ventilation and a practical cleaning plan also matter in a warm Arizona climate.</p>
+                <p className="text-muted-foreground leading-relaxed">A shower is more than its visible tile. Ask how the shower base, transitions, wall assembly, penetrations, slopes, and drainage will be addressed.</p>
+<p className="text-muted-foreground leading-relaxed">Adequate ventilation and a practical cleaning plan also matter in a warm Arizona climate.</p>
               </div>
               <div className="bg-background rounded-2xl border border-border p-8">
                 <h3 className="text-2xl font-semibold mb-4">Storage, lighting, and daily use</h3>
-                <p className="text-muted-foreground leading-relaxed">Recessed niches, drawers, medicine cabinets, vanity outlets, layered lighting, mirrors, and towel locations should be considered alongside the finish selections. A beautiful room is more useful when the things you reach for each day have a logical place.</p>
+                <p className="text-muted-foreground leading-relaxed">Recessed niches, drawers, medicine cabinets, vanity outlets, layered lighting, mirrors, and towel locations should be considered alongside the finish selections.</p>
+<p className="text-muted-foreground leading-relaxed">A beautiful room is more useful when the things you reach for each day have a logical place.</p>
               </div>
               <div className="bg-background rounded-2xl border border-border p-8">
                 <h3 className="text-2xl font-semibold mb-4">Permits and community questions</h3>
-                <p className="text-muted-foreground leading-relaxed">Permit requirements depend on the work proposed and existing conditions. Plumbing, electrical, structural, and layout changes may need different review than a limited cosmetic update. Confirm current requirements with the <a href="https://www.chandleraz.gov/government/departments/development-services/building-safety-plan-review-permits-and-inspections" target="_blank" rel="noreferrer" className="text-primary hover:underline">City of Chandler Building Safety department</a>, and check any applicable community or HOA process before ordering materials.</p>
+                <p className="text-muted-foreground leading-relaxed">Permit requirements depend on the work proposed and existing conditions. Plumbing, electrical, structural, and layout changes may need different review than a limited cosmetic update.</p>
+<p className="text-muted-foreground leading-relaxed">Confirm current requirements with the <a href="https://www.chandleraz.gov/government/departments/development-services/building-safety-plan-review-permits-and-inspections" target="_blank" rel="noreferrer" className="text-primary hover:underline">City of Chandler Building Safety department</a>, and check any applicable community or HOA process before ordering materials.</p>
               </div>
             </div>
             <div className="mt-10 text-center">
@@ -247,8 +260,10 @@ export default function Chandler85286Page() {
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div>
                 <h2 className="text-3xl md:text-4xl font-serif font-semibold mb-6 text-foreground">Materials and Maintenance in Chandler</h2>
-                <p className="text-muted-foreground leading-relaxed mb-5">Porcelain and ceramic tile, large-format surfaces, shower panels, grout, glass, quartz, cabinetry, and resilient flooring each have different installation and maintenance considerations. The best choice depends on the look, traffic, cleaning routine, budget, and installation conditions.</p>
-                <p className="text-muted-foreground leading-relaxed mb-5">Homeowners may also want to plan for mineral residue, grout care, ventilation, drainage, and access for routine cleaning. No surface eliminates maintenance, so it is useful to ask how joints, edges, hardware, and transitions should be cleaned and inspected over time.</p>
+                <p className="text-muted-foreground leading-relaxed mb-5">Porcelain and ceramic tile, large-format surfaces, shower panels, grout, glass, quartz, cabinetry, and resilient flooring each have different installation and maintenance considerations.</p>
+<p className="text-muted-foreground leading-relaxed mb-5">The best choice depends on the look, traffic, cleaning routine, priorities, and installation conditions.</p>
+                <p className="text-muted-foreground leading-relaxed mb-5">Homeowners may also want to plan for mineral residue, grout care, ventilation, drainage, and access for routine cleaning.</p>
+<p className="text-muted-foreground leading-relaxed mb-5">No surface eliminates maintenance, so it is useful to ask how joints, edges, hardware, and transitions should be cleaned and inspected over time.</p>
                 <div className="flex flex-wrap gap-x-6 gap-y-3">
                   <Link href="/bathroom-tile-installation/" className="text-primary font-medium hover:underline">Bathroom tile installation →</Link>
                   <Link href="/bathroom-flooring-installation/" className="text-primary font-medium hover:underline">Bathroom flooring →</Link>
@@ -309,7 +324,8 @@ export default function Chandler85286Page() {
         <section className="py-24 bg-primary text-white">
           <div className="container mx-auto px-4 text-center max-w-4xl">
             <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Plan Your Chandler 85286 Bathroom Remodel</h2>
-            <p className="text-xl mb-10 opacity-90 leading-relaxed">Bring your goals, photos, approximate measurements, and questions to the conversation. ARZ Home Remodeling can help clarify whether your project is a shower update, tub conversion, focused repair, or broader renovation and outline the next practical step.</p>
+            <p className="text-xl mb-10 opacity-90 leading-relaxed">Bring your goals, photos, approximate measurements, and questions to the conversation.</p>
+<p className="text-xl mb-10 opacity-90 leading-relaxed">ARZ Home Remodeling can help clarify whether your project is a shower update, tub conversion, focused repair, or broader renovation and outline the next practical step.</p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
               <a href={`tel:${siteConfig.phoneClean}`} className="trackable-phone bg-white text-primary px-10 py-5 rounded-xl hover:bg-gray-100 transition shadow-2xl font-bold text-xl w-full sm:w-auto flex items-center justify-center gap-2"><Phone className="w-5 h-5" /> Call {siteConfig.phone}</a>
               <a href="/contact/" className="border-2 border-white text-white px-10 py-5 rounded-xl hover:bg-white/10 transition font-bold text-xl w-full sm:w-auto">Request a Consultation</a>

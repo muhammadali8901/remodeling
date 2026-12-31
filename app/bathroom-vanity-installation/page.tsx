@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   Phone,
@@ -113,11 +114,6 @@ const vanityFaqs = [
       "The available wall width, depth, plumbing, fixture clearance, storage needs, and surrounding bathroom layout should all be considered before selecting a vanity.",
   },
   {
-    question: "How much does bathroom vanity installation cost?",
-    answer:
-      "Pricing depends on the vanity, countertop, sink, plumbing, installation requirements, materials, and other project details. A project-specific estimate provides a more useful figure than a generic price range.",
-  },
-  {
     question: "Can a vanity be installed as part of a bathroom remodel?",
     answer:
       "Yes. A vanity can be installed as part of a larger bathroom renovation involving showers, tile, flooring, lighting, countertops, and other improvements.",
@@ -203,11 +199,6 @@ export default function BathroomVanityInstallationPage() {
         serviceName="Bathroom Vanity Installation in Chandler, AZ"
         serviceDescription="Bathroom vanity installation in Chandler, AZ with custom, floating, single and double-sink vanities, countertops, sinks, and storage."
         serviceUrl={`${siteConfig.url}/bathroom-vanity-installation/`}
-      />
-      <PriceSchema
-        serviceName="Bathroom Vanity Installation"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-vanity-installation/`}
       />
       <FAQSchema faqs={vanityFaqs} />
       <Header />
@@ -322,9 +313,14 @@ export default function BathroomVanityInstallationPage() {
                   <p className="text-muted-foreground text-base leading-relaxed mb-3">
                     A single-sink vanity can be a practical choice for guest bathrooms, hall bathrooms, smaller primary bathrooms, and other spaces where efficient use of floor area is important.
                   </p>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Available configurations can include different cabinet widths, drawer arrangements, countertop materials, sink styles, and finishes.
-                  </p>
+                  <p className="text-muted-foreground text-sm leading-relaxed">Available configurations can include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Different cabinet widths</li>
+<li>Drawer arrangements</li>
+<li>Countertop materials</li>
+<li>Sink styles</li>
+<li>Finishes</li>
+</ul>
                 </div>
 
                 <div className="bg-card border border-border p-8 rounded-2xl shadow-sm">
@@ -404,9 +400,8 @@ export default function BathroomVanityInstallationPage() {
               </div>
 
               <div className="bg-card border border-border p-6 rounded-2xl">
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  Before installation, the existing space should be checked for dimensions, plumbing locations, wall conditions, flooring, and other factors that could affect the new vanity. This helps avoid choosing a vanity that looks good but doesn&apos;t fit the actual bathroom.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed">Before installation, the existing space should be checked for dimensions, plumbing locations, wall conditions, flooring, and other factors that could affect the new vanity.</p>
+<p className="text-muted-foreground text-base leading-relaxed">This helps avoid choosing a vanity that looks good but doesn&apos;t fit the actual bathroom.</p>
               </div>
             </div>
           </div>
@@ -460,7 +455,7 @@ export default function BathroomVanityInstallationPage() {
 
               <div className="bg-card border border-border p-6 rounded-2xl">
                 <p className="text-muted-foreground text-base leading-relaxed">
-                  The right countertop depends on your preferred appearance, maintenance expectations, budget, and the rest of the bathroom design.
+                  The right countertop depends on your preferred appearance, maintenance expectations, priorities, and the rest of the bathroom design.
                 </p>
               </div>
             </div>
@@ -529,7 +524,7 @@ export default function BathroomVanityInstallationPage() {
                     </span>
                     <div>
                       <h3 className="font-serif text-xl font-bold text-foreground mb-1">{step.title}</h3>
-                      <p className="text-muted-foreground text-base leading-relaxed">{step.body}</p>
+                      <ShortParagraphs text={step.body} className="text-muted-foreground text-base leading-relaxed mb-3 last:mb-0" />
                     </div>
                   </div>
                 ))}
@@ -552,9 +547,8 @@ export default function BathroomVanityInstallationPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
                 <div className="bg-card border border-border p-6 rounded-2xl">
                   <h3 className="font-serif text-xl font-bold text-foreground mb-2">Not Enough Storage</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    A poorly configured vanity can leave toiletries, towels, and everyday items without enough dedicated storage. A better cabinet layout can provide drawers, doors, shelves, and other storage options suited to the bathroom.
-                  </p>
+                  <p className="text-muted-foreground text-sm leading-relaxed">A poorly configured vanity can leave toiletries, towels, and everyday items without enough dedicated storage.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">A better cabinet layout can provide drawers, doors, shelves, and other storage options suited to the bathroom.</p>
                 </div>
 
                 <div className="bg-card border border-border p-6 rounded-2xl">
@@ -587,9 +581,8 @@ export default function BathroomVanityInstallationPage() {
 
                 <div className="bg-card border border-border p-6 rounded-2xl">
                   <h3 className="font-serif text-xl font-bold text-foreground mb-2">Plumbing Doesn&apos;t Match</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Changing vanity configurations can sometimes require adjustments to plumbing connections. The plumbing should be reviewed before installation so the selected vanity works with existing conditions.
-                  </p>
+                  <p className="text-muted-foreground text-sm leading-relaxed">Changing vanity configurations can sometimes require adjustments to plumbing connections.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">The plumbing should be reviewed before installation so the selected vanity works with existing conditions.</p>
                 </div>
               </div>
             </div>
@@ -631,9 +624,8 @@ export default function BathroomVanityInstallationPage() {
               </div>
 
               <div className="bg-card border border-border p-6 rounded-2xl">
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  A vanity that looks perfect online may not work well if it interferes with another bathroom fixture. Proper measurements are therefore one of the most important parts of the installation process.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed">A vanity that looks perfect online may not work well if it interferes with another bathroom fixture.</p>
+<p className="text-muted-foreground text-base leading-relaxed">Proper measurements are therefore one of the most important parts of the installation process.</p>
               </div>
             </div>
           </div>
@@ -729,59 +721,6 @@ export default function BathroomVanityInstallationPage() {
                 <p className="text-muted-foreground text-base leading-relaxed">
                   The vanity should be planned together with the shower, toilet, lighting, flooring, and other bathroom elements so the finished room feels cohesive and balanced.
                 </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 12. HOW MUCH DOES IT COST? */}
-        <section className="py-16 lg:py-24 bg-background">
-          <div className="w-full max-w-[1400px] mx-auto px-8 lg:px-12">
-            <div className="max-w-4xl mx-auto">
-              <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-3 block">
-                Pricing & Factors
-              </span>
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-foreground leading-tight">
-                How Much Does Bathroom Vanity Installation Cost in Chandler?
-              </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                The cost of a vanity installation depends on the project scope. Factors that can affect the total include:
-              </p>
-
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mb-8">
-                {[
-                  "Vanity size",
-                  "Cabinet construction",
-                  "Custom vs. standard vanity",
-                  "Single vs. double sink",
-                  "Countertop material",
-                  "Sink type",
-                  "Faucet selection",
-                  "Plumbing modifications",
-                  "Existing vanity removal",
-                  "Wall or floor preparation",
-                  "Hardware",
-                  "Mirror installation",
-                ].map((factor, idx) => (
-                  <div key={idx} className="bg-secondary/60 border border-border p-3 rounded-xl text-center text-xs font-semibold text-foreground flex items-center justify-center min-h-[48px]">
-                    {factor}
-                  </div>
-                ))}
-              </div>
-
-              <div className="bg-card border border-border p-6 rounded-2xl mb-8">
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  A straightforward replacement can have a very different cost from a custom vanity installation involving a new countertop, plumbing changes, double sinks, and related bathroom improvements. For that reason, an accurate estimate should be based on the actual bathroom and selected materials.
-                </p>
-              </div>
-
-              <div className="text-center">
-                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
-                  <a href="#contact">
-                    Request a Free Bathroom Vanity Estimate
-                    <ArrowRight className="w-4 h-4 ml-2" />
-                  </a>
-                </Button>
               </div>
             </div>
           </div>
@@ -1065,9 +1004,7 @@ export default function BathroomVanityInstallationPage() {
                       <HelpCircle className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                       <span>{faq.question}</span>
                     </h3>
-                    <p className="text-muted-foreground text-base leading-relaxed pl-8">
-                      {faq.answer}
-                    </p>
+                    <ShortParagraphs text={faq.answer} className="text-muted-foreground text-base leading-relaxed pl-8 mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>
@@ -1082,9 +1019,8 @@ export default function BathroomVanityInstallationPage() {
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
                 Ready for a New Bathroom Vanity?
               </h2>
-              <p className="text-primary-foreground/90 text-lg sm:text-xl leading-relaxed mb-8">
-                Whether you&apos;re replacing a damaged vanity, improving storage, upgrading a primary bathroom, or completing a larger renovation, the right vanity can make the room more functional and easier to use. ARZ Home Remodeling helps Chandler homeowners plan and install bathroom vanities around their available space, preferred materials, and project goals.
-              </p>
+              <p className="text-primary-foreground/90 text-lg sm:text-xl leading-relaxed mb-8">Whether you&apos;re replacing a damaged vanity, improving storage, upgrading a primary bathroom, or completing a larger renovation, the right vanity can make the room more functional and easier to use.</p>
+<p className="text-primary-foreground/90 text-lg sm:text-xl leading-relaxed mb-8">ARZ Home Remodeling helps Chandler homeowners plan and install bathroom vanities around their available space, preferred materials, and project goals.</p>
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Button asChild size="lg" className="bg-background text-foreground hover:bg-background/90 font-bold shadow-lg">
                   <a href="#contact">

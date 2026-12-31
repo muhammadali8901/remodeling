@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling in The Islands, AZ | ARZ Home Remodeling",
@@ -91,7 +92,7 @@ const islandsFaqs = [
   {
     question: "What tile works well for a Chandler bathroom?",
     answer:
-      "Porcelain is a popular option because it is durable and has low water absorption. The appropriate tile depends on the installation location, design, maintenance requirements, and budget.",
+      "Porcelain is a popular option because it is durable and has low water absorption. The appropriate tile depends on the installation location, design, maintenance requirements, and priorities.",
   },
   {
     question: "Do you remodel older bathrooms in The Islands?",
@@ -134,7 +135,7 @@ const processSteps = [
   {
     step: "1",
     title: "Initial Consultation",
-    body: "We discuss your bathroom, remodeling goals, preferred style, budget considerations, and the problems you want to solve.",
+    body: "We discuss your bathroom, remodeling goals, preferred style, project priorities, and the problems you want to solve.",
   },
   {
     step: "2",
@@ -225,11 +226,6 @@ export default function TheIslandsBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-the-islands/`}
       />
       <FAQSchema faqs={islandsFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling The Islands"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-the-islands/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO SECTION */}
@@ -250,15 +246,26 @@ export default function TheIslandsBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Bathroom Renovations for Homes in The Islands
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              The Islands is a distinctive Chandler community known for its interconnected lakes, walking paths, mature landscaping, and established homes. Many properties were built during the late 1980s and 1990s, which means some bathrooms now have dated finishes, older fixtures, limited storage, or layouts that no longer suit modern needs.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              ARZ Home Remodeling provides <strong className="font-semibold text-foreground">bathroom remodeling in The Islands</strong> with an emphasis on practical design and quality installation. Depending on the condition of the existing bathroom, an update may include a new shower, tub conversion, tile and flooring, vanity replacement, lighting improvements, or a complete renovation.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              For tiled shower projects, we focus on proper preparation, waterproofing, drainage, tile installation, and finish details. Material selections can include porcelain tile, quartz surfaces, durable plumbing fixtures, and easy-to-maintain shower finishes.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">The Islands is a distinctive Chandler community known for its interconnected lakes, walking paths, mature landscaping, and established homes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Many properties were built during the late 1980s and 1990s, which means some bathrooms now have dated finishes, older fixtures, limited storage, or layouts that no longer suit modern needs.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">ARZ Home Remodeling provides <strong className="font-semibold text-foreground">bathroom remodeling in The Islands</strong> with an emphasis on practical design and quality installation.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Depending on the condition of the existing bathroom, an update may include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>A new shower</li>
+<li>Tub conversion</li>
+<li>Tile and flooring</li>
+<li>Vanity replacement</li>
+<li>Lighting improvements</li>
+<li>Or a complete renovation</li>
+</ul>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">For tiled shower projects, we focus on proper preparation, waterproofing, drainage, tile installation, and finish details.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">Material selections can include:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Porcelain tile</li>
+<li>Quartz surfaces</li>
+<li>Durable plumbing fixtures</li>
+<li>Easy-to-maintain shower finishes</li>
+</ul>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
@@ -283,9 +290,8 @@ export default function TheIslandsBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground">
               Remodeling Bathrooms in The Islands
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Homes throughout The Islands have different layouts, architectural styles, and renovation requirements. A successful bathroom renovation starts with understanding the existing space before deciding which features should be changed.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Homes throughout The Islands have different layouts, architectural styles, and renovation requirements.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A successful bathroom renovation starts with understanding the existing space before deciding which features should be changed.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               Properties around <strong className="font-semibold text-foreground">McQueen Road, Warner Road, and Elliot Road</strong> may have established layouts that require careful planning when updating showers, vanities, plumbing, flooring, or electrical components.
             </p>
@@ -351,7 +357,7 @@ export default function TheIslandsBathroomRemodelingPage() {
             </div>
 
             <p className="text-muted-foreground text-lg leading-relaxed">
-              The right combination depends on the existing layout, condition of the bathroom, design preferences, and project budget.
+              The right combination depends on the existing layout, condition of the bathroom, design preferences, and project priorities.
             </p>
           </div>
         </section>
@@ -365,9 +371,8 @@ export default function TheIslandsBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               One bathroom renovation in The Islands involved updating an older primary bathroom with dated finishes and a cramped shower area.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              The renovation included removing the existing finishes, improving the shower layout, installing a custom walk-in shower, and replacing the vanity and countertop. Large-format porcelain tile was selected for the shower walls, while smaller-format flooring was used in the shower area for improved traction.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">The renovation included removing the existing finishes, improving the shower layout, installing a custom walk-in shower, and replacing the vanity and countertop.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Large-format porcelain tile was selected for the shower walls, while smaller-format flooring was used in the shower area for improved traction.</p>
             <p className="text-muted-foreground text-lg leading-relaxed">
               The updated space also included a frameless glass enclosure, double vanity, quartz countertop, and improved lighting.
             </p>
@@ -386,9 +391,8 @@ export default function TheIslandsBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Projects involving plumbing changes, electrical modifications, structural alterations, or other regulated construction may require permits before work begins.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed">
-              When applicable, ARZ Home Remodeling can help coordinate the required project documentation and inspection process. This is particularly important when changing plumbing locations, modifying walls, altering electrical circuits, or making significant changes to the existing bathroom layout.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed">When applicable, ARZ Home Remodeling can help coordinate the required project documentation and inspection process.</p>
+<p className="text-muted-foreground text-lg leading-relaxed">This is particularly important when changing plumbing locations, modifying walls, altering electrical circuits, or making significant changes to the existing bathroom layout.</p>
           </div>
         </section>
 
@@ -407,8 +411,8 @@ export default function TheIslandsBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -430,9 +434,8 @@ export default function TheIslandsBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
                 Custom Bathroom Remodeling for The Islands Homes
               </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                A complete bathroom remodel can combine several improvements into one coordinated renovation. Instead of replacing one feature at a time, homeowners can redesign the space around how they actually use the bathroom.
-              </p>
+              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">A complete bathroom remodel can combine several improvements into one coordinated renovation.</p>
+<p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">Instead of replacing one feature at a time, homeowners can redesign the space around how they actually use the bathroom.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6">
@@ -454,9 +457,8 @@ export default function TheIslandsBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground text-center">
               Proper Waterproofing & Shower Installation
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-              A quality bathroom renovation depends on the installation beneath the visible finishes. Shower walls, floors, drains, and transitions need to be properly prepared before tile and glass are installed.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">A quality bathroom renovation depends on the installation beneath the visible finishes.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Shower walls, floors, drains, and transitions need to be properly prepared before tile and glass are installed.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
               For tiled shower projects, we use appropriate waterproofing systems and installation methods based on the specific shower design. <strong className="font-semibold text-foreground">Schluter-KERDI</strong> products may be used where appropriate as part of the waterproofing assembly.
             </p>
@@ -530,7 +532,7 @@ export default function TheIslandsBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-background rounded-2xl border border-border flex flex-col justify-between">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -547,9 +549,8 @@ export default function TheIslandsBathroomRemodelingPage() {
                 <h2 className="font-serif text-3xl font-semibold text-foreground mb-4">
                   Bathroom Materials for Chandler&apos;s Hard Water
                 </h2>
-                <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-                  Mineral deposits can accumulate on shower glass, faucets, tile, and grout when water evaporates on bathroom surfaces. Choosing materials that are practical to maintain can help reduce cleaning concerns.
-                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mb-4">Mineral deposits can accumulate on shower glass, faucets, tile, and grout when water evaporates on bathroom surfaces.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-4">Choosing materials that are practical to maintain can help reduce cleaning concerns.</p>
                 <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                   For bathroom renovations in The Islands, we can recommend:
                 </p>
@@ -587,7 +588,7 @@ export default function TheIslandsBathroomRemodelingPage() {
             </div>
 
             <p className="text-muted-foreground text-lg leading-relaxed text-center">
-              Material recommendations depend on the bathroom design, budget, and homeowner preferences.
+              Material recommendations depend on the bathroom design, priorities, and homeowner preferences.
             </p>
           </div>
         </section>
@@ -610,7 +611,7 @@ export default function TheIslandsBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}

@@ -10,14 +10,14 @@ import ProcessSection from "@/components/home/process-section";
 import Testimonials from "@/components/home/testimonials";
 import ServiceCTA from "@/components/service-cta";
 import ServiceFAQ from "@/components/service-faq";
-import {  ServiceSchema, FAQSchema , BreadcrumbSchema, PriceSchema } from "@/components/seo/json-ld";
+import {  ServiceSchema, FAQSchema , BreadcrumbSchema } from "@/components/seo/json-ld";
 import { siteConfig } from "@/lib/site-config";
 import { serviceContent } from "@/lib/service-content-data";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {title: "Bathroom Remodeling Chandler AZ | Custom Layouts | ARZ",description: "Get expert bathroom remodeling in Chandler, AZ by ARZ. Specialized in custom walk-in showers, tub conversions, & tile work. Call for a free quote!",
-  openGraph: {title: "Bathroom Remodel Services | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel services, custom showers, tile, vanities, clear pricing, and free estimates.",
+  openGraph: {title: "Bathroom Remodel Services | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel services, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/bathroom-remodeling`,
     type: "website",
     images: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {title: "Bathroom Remodeling Chandler AZ | Cus
     ],
   },
   twitter: {
-    card: 'summary_large_image',title: "Bathroom Remodel Services | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel services, custom showers, tile, vanities, clear pricing, and free estimates.",
+    card: 'summary_large_image',title: "Bathroom Remodel Services | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore bathroom remodel services, custom showers, tile, vanities, clear written scope, and free estimates.",
     images: [`${siteConfig.url}/images/bathroom-remodeling-chandler.jpg`],
   },
   alternates: {
@@ -52,18 +52,13 @@ export default function BathroomRemodelingPage() {
         serviceDescription="Comprehensive renovation services including custom showers, bathtub installation, vanity upgrades, tile work, flooring, and complete bathroom makeovers. Serving Chandler, Arizona and surrounding areas."
         serviceUrl={`${siteConfig.url}/bathroom-remodeling/`}
       />
-      <PriceSchema
-        serviceName="Bathroom Remodeling"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling/`}
-      />
       <FAQSchema faqs={serviceFaqs} />
       <Header />
       <main>
         <ServiceHero
           title="Custom Bathroom Remodeling Built to Last"
-          subtitle="Lifetime Waterproofing & Fixed-Price Contracts"
-          description="Transform your bathroom with advanced Schluter-KERDI waterproofing systems, stain-resistant epoxy grouting, and custom engineering designed to withstand Arizona's hard water. Enjoy a seamless, stress-free remodel with our dedicated design-build team and a guaranteed fixed-price contract."
+          subtitle="Lifetime Waterproofing & Written Contracts"
+          description="Transform your bathroom with advanced Schluter-KERDI waterproofing systems, stain-resistant epoxy grouting, and custom engineering designed to withstand Arizona's hard water. Enjoy a seamless, stress-free remodel with our dedicated design-build team and a guaranteed written contract."
         />
 
         {/* CHANDLER-SPECIFIC CTA BANNER */}
@@ -75,7 +70,7 @@ export default function BathroomRemodelingPage() {
                   Looking for our Chandler, AZ dedicated page?
                 </p>
                 <p className="text-primary-foreground/75 text-sm mt-1">
-                  Full local content, pricing guide, neighborhood coverage, and Chandler-specific FAQs.
+                  Full local content, project guide, neighborhood coverage, and Chandler-specific FAQs.
                 </p>
               </div>
               <Link
@@ -108,9 +103,8 @@ export default function BathroomRemodelingPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="bg-secondary/40 border border-border rounded-2xl p-8 hover:border-primary/50 transition-colors">
                 <h3 className="font-serif text-2xl font-semibold text-foreground mb-4">Master Bathroom Remodeling & Luxury Renovations</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Transform your master suite into a private spa retreat. We specialize in layout expansions, converting standard alcove spaces into large curbless walk-in showers with dual heads, freestanding soaking tubs, and custom-lit recess niches.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-4">Transform your master suite into a private spa retreat.</p>
+<p className="text-muted-foreground text-sm leading-relaxed mb-4">We specialize in layout expansions, converting standard alcove spaces into large curbless walk-in showers with dual heads, freestanding soaking tubs, and custom-lit recess niches.</p>
                 <ul className="text-xs text-muted-foreground space-y-2 border-t border-border/50 pt-4">
                   <li>• Custom walk-in tiled showers with integrated bench seating</li>
                   <li>• Freestanding acrylic and cast-iron soaking tubs</li>
@@ -120,9 +114,8 @@ export default function BathroomRemodelingPage() {
 
               <div className="bg-secondary/40 border border-border rounded-2xl p-8 hover:border-primary/50 transition-colors">
                 <h3 className="font-serif text-2xl font-semibold text-foreground mb-4">Double Vanity Installation & Custom Storage</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Eliminate morning bottlenecks by upgrading to a double vanity. We reroute plumbing, relocate electrical outlets for integrated styling, and install custom quartz countertops with undermount sinks and soft-close cabinetry.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-4">Eliminate morning bottlenecks by upgrading to a double vanity.</p>
+<p className="text-muted-foreground text-sm leading-relaxed mb-4">We reroute plumbing, relocate electrical outlets for integrated styling, and install custom quartz countertops with undermount sinks and soft-close cabinetry.</p>
                 <ul className="text-xs text-muted-foreground space-y-2 border-t border-border/50 pt-4">
                   <li>• Seamless plumbing rerouting for dual sink configurations</li>
                   <li>• Durable quartz, granite, and engineered stone vanity tops</li>
@@ -132,9 +125,8 @@ export default function BathroomRemodelingPage() {
 
               <div className="bg-secondary/40 border border-border rounded-2xl p-8 hover:border-primary/50 transition-colors">
                 <h3 className="font-serif text-2xl font-semibold text-foreground mb-4">Walk-In Shower Remodeling & Tub Conversions</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Replace outdated tub-shower combos with high-end walk-in showers. Every shower we build utilizes vapor-tight Schluter-KERDI waterproofing systems, linear drains, and custom-cut frameless glass enclosures.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-4">Replace outdated tub-shower combos with high-end walk-in showers.</p>
+<p className="text-muted-foreground text-sm leading-relaxed mb-4">Every shower we build utilizes vapor-tight Schluter-KERDI waterproofing systems, linear drains, and custom-cut frameless glass enclosures.</p>
                 <ul className="text-xs text-muted-foreground space-y-2 border-t border-border/50 pt-4">
                   <li>• Zero-threshold curbless entry designs for seamless transitions</li>
                   <li>• Linear shower drains and custom sloped mud pans</li>
@@ -144,9 +136,8 @@ export default function BathroomRemodelingPage() {
 
               <div className="bg-secondary/40 border border-border rounded-2xl p-8 hover:border-primary/50 transition-colors">
                 <h3 className="font-serif text-2xl font-semibold text-foreground mb-4">Small & Guest Bathroom Remodeling</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Maximize every square inch of secondary bathrooms and powder rooms. We install floating vanities, wall-hung toilets, and large-format tiles to visually expand compact footprints while creating smart storage.
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-4">Maximize every square inch of secondary bathrooms and powder rooms.</p>
+<p className="text-muted-foreground text-sm leading-relaxed mb-4">We install floating vanities, wall-hung toilets, and large-format tiles to visually expand compact footprints while creating smart storage.</p>
                 <ul className="text-xs text-muted-foreground space-y-2 border-t border-border/50 pt-4">
                   <li>• Floating vanities and wall-hung fixtures to free up floor space</li>
                   <li>• Large-format porcelain tiles to minimize grout lines</li>
@@ -175,120 +166,6 @@ export default function BathroomRemodelingPage() {
           tips={bathRemodelData.tips}
         />
         <ProcessSection />
-
-        {/* CHANDLER REMODELING COST SECTION */}
-        <section className="py-20 lg:py-32 bg-muted/40 border-t border-b border-border">
-          <div className="container mx-auto px-4 lg:px-8 max-w-6xl">
-            <div className="text-center mb-16">
-              <p className="text-primary text-sm font-medium tracking-wider uppercase mb-4">
-                Remodeling Budget & Pricing
-              </p>
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 text-foreground">
-                Bathroom Remodeling Costs in Chandler, AZ
-              </h2>
-              <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                Understanding typical budget brackets and planning for the key physical factors that influence your final investment.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
-              {/* ENTRY TIER */}
-              <div className="bg-background rounded-2xl border border-border p-8 relative flex flex-col">
-                <h3 className="font-serif text-xl font-semibold text-foreground mb-2">Entry-Level Updates</h3>
-                <p className="text-xs text-primary font-medium tracking-wide uppercase mb-6">Secondary & Powder Baths</p>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6 flex-grow">
-                  Ideal for half-baths or minor cosmetic updates where all structural assets remain in place. Typically includes replacing floor surfaces, mounting a new pre-fabricated stock vanity with standard undermount bowls, and installing water-efficient toilets.
-                </p>
-                <div className="border-t border-border pt-6 mt-auto">
-                  <p className="text-xs text-muted-foreground mb-1">Typical Investment Range</p>
-                  <p className="text-2xl font-semibold text-foreground font-serif">Free Custom Estimate</p>
-                </div>
-              </div>
-
-              {/* MID TIER */}
-              <div className="bg-background rounded-2xl border-2 border-primary/20 p-8 relative flex flex-col shadow-sm">
-                <div className="absolute top-0 right-8 transform -translate-y-1/2 bg-primary text-primary-foreground text-[10px] font-semibold tracking-wider uppercase py-1 px-3 rounded-full">
-                  Most Popular
-                </div>
-                <h3 className="font-serif text-xl font-semibold text-foreground mb-2">Mid-Range Renovations</h3>
-                <p className="text-xs text-primary font-medium tracking-wide uppercase mb-6">Full Guest & Family Baths</p>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6 flex-grow">
-                  A complete space overhaul including full drywall demolition. Includes upgrading standard tub enclosures to porcelain tile surrounds, installing custom-sized double vanities with quartz tops, replacing flooring, and relocating light fixtures.
-                </p>
-                <div className="border-t border-border pt-6 mt-auto">
-                  <p className="text-xs text-muted-foreground mb-1">Typical Investment Range</p>
-                  <p className="text-2xl font-semibold text-foreground font-serif">Free Custom Estimate</p>
-                </div>
-              </div>
-
-              {/* LUXURY TIER */}
-              <div className="bg-background rounded-2xl border border-border p-8 relative flex flex-col">
-                <h3 className="font-serif text-xl font-semibold text-foreground mb-2">Luxury Master Suites</h3>
-                <p className="text-xs text-primary font-medium tracking-wide uppercase mb-6">Full Layout Conversions</p>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6 flex-grow">
-                  Full custom master bedroom suite integration. Includes layout expansion, replacing old tubs with zero-threshold curbless tile showers, custom-fit frameless glass enclosures, premium freestanding soaking tubs, custom double vanities, and built-in niches.
-                </p>
-                <div className="border-t border-border pt-6 mt-auto">
-                  <p className="text-xs text-muted-foreground mb-1">Typical Investment Range</p>
-                  <p className="text-2xl font-semibold text-foreground font-serif">Free Custom Estimate</p>
-                </div>
-              </div>
-            </div>
-
-            {/* COST FACTORS */}
-            <div className="bg-secondary/35 rounded-3xl p-8 lg:p-12 border border-border">
-              <h3 className="font-serif text-2xl font-semibold text-foreground mb-6 text-center lg:text-left">
-                Primary Factors Influencing Your Total Remodeling Cost
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div>
-                  <h4 className="font-semibold text-foreground text-base mb-2">Bathroom Size & Scope</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Expanding your master layout or tearing down walls for a larger footprint requires added framing, drywall repairs, and local permit coordination, boosting structural costs.
-                  </p>
-                </div>
-                <div>
-                  <h4 className="font-semibold text-foreground text-base mb-2">Tile Selection & Layout</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Stock ceramic options keep costs low, whereas large-format porcelain, natural stone, or intricate mosaic patterns require highly skilled layout labor and specialized thin-sets.
-                  </p>
-                </div>
-                <div>
-                  <h4 className="font-semibold text-foreground text-base mb-2">Plumbing Relocation</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Keeping sinks and toilets in their original physical footprint is cost-effective. Moving drain stacks or water lines underneath your subfloor can add significantly to the budget.
-                  </p>
-                </div>
-                <div>
-                  <h4 className="font-semibold text-foreground text-base mb-2">Custom Double Vanities</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Upgrading to dual sink layouts with solid wood frames, soft-close hardware, custom quartz countertops, and built-in power outlets increases utility and adds long-term home value.
-                  </p>
-                </div>
-                <div>
-                  <h4 className="font-semibold text-foreground text-base mb-2">Frameless Glass Showers</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Custom-cut frameless heavy glass panels with hydrophobic nano-coating offer a high-end visual aesthetic and are required for curbless zero-threshold walk-ins.
-                  </p>
-                </div>
-                <div>
-                  <h4 className="font-semibold text-foreground text-base mb-2">Premium Solid Metal Fixtures</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Solid brass mixing valves and pressure-balanced shower fixtures resist mineral buildup from Chandler's hard water, providing better long-term reliability than plastic alternatives.
-                  </p>
-                </div>
-              </div>
-              <div className="mt-10 pt-8 border-t border-border/50 text-center">
-                <p className="text-muted-foreground text-sm">
-                  Want a detailed itemized breakdown of bathroom costs in your neighborhood? View our complete{" "}
-                  <Link href="/bathroom-remodeling-cost-chandler-az/" className="text-primary hover:underline font-medium">
-                    Chandler Bathroom Remodeling Cost Guide
-                  </Link>.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <Testimonials category="bathroom-remodeling" />
 

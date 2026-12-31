@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import GalleryPreview from "@/components/home/gallery-preview";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LocalTrust from "@/components/home/local-trust";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Dobson Ranch, Chandler AZ | ARZ",
@@ -41,7 +42,6 @@ export const metadata: Metadata = {
     "bathroom tile installation Dobson Ranch",
     "small bathroom remodeling Dobson Ranch",
     "accessible bathroom remodeling Dobson Ranch",
-    "bathroom remodel cost Dobson Ranch",
     "bathroom remodeling Mesa AZ"
   ],
   openGraph: {
@@ -72,11 +72,6 @@ export const metadata: Metadata = {
 };
 
 const dobsonRanchFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Dobson Ranch?",
-    answer:
-      "The cost depends on the bathroom size, existing conditions, materials, shower or bathtub configuration, tile, vanity, flooring, fixtures, glass, demolition, plumbing changes, and overall project scope.",
-  },
   {
     question: "How long does a bathroom remodel take?",
     answer:
@@ -299,11 +294,6 @@ export default function DobsonRanchBathroomRemodelingPage() {
         serviceUrl={`${siteConfig.url}/bathroom-remodeling-dobson-ranch/`}
       />
       <FAQSchema faqs={dobsonRanchFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Dobson Ranch"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-dobson-ranch/`}
-      />
       <Header />
       <main>
         {/* SECTION 2: HERO */}
@@ -365,9 +355,8 @@ export default function DobsonRanchBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Dobson Ranch is an established residential community in Mesa, and homes within the area can have very different bathroom layouts and renovation requirements.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              An older bathroom may benefit from better storage, a more practical shower configuration, updated surfaces, or a new vanity. In other cases, homeowners may want to completely change the appearance and functionality of the room.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">An older bathroom may benefit from better storage, a more practical shower configuration, updated surfaces, or a new vanity.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">In other cases, homeowners may want to completely change the appearance and functionality of the room.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               That&apos;s why we don&apos;t treat every <strong className="font-semibold text-foreground">Dobson Ranch bathroom remodel</strong> as the same project.
             </p>
@@ -395,8 +384,8 @@ export default function DobsonRanchBathroomRemodelingPage() {
                 <div key={svc.title} className="bg-secondary rounded-2xl p-8 border border-border flex flex-col justify-between shadow-sm hover:border-primary/50 transition-all">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-4">{svc.description}</p>
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">{svc.detail}</p>
+                    <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed mb-4 mb-3 last:mb-0" />
+                    <ShortParagraphs text={svc.detail} className="text-muted-foreground text-sm leading-relaxed mb-6 mb-3 last:mb-0" />
                   </div>
                   <Link
                     href={svc.href}
@@ -419,9 +408,8 @@ export default function DobsonRanchBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Tile and flooring have a major impact on both the appearance and usability of a remodeled bathroom.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Bathroom tile can be used throughout shower walls, floors, backsplashes, niches, and accent areas. Different tile sizes, patterns, textures, and finishes can be combined to create anything from a simple updated bathroom to a more distinctive custom design.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Bathroom tile can be used throughout shower walls, floors, backsplashes, niches, and accent areas.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Different tile sizes, patterns, textures, and finishes can be combined to create anything from a simple updated bathroom to a more distinctive custom design.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               Bathroom flooring can also be selected to coordinate with the shower, vanity, walls, and other finishes.
             </p>
@@ -448,9 +436,8 @@ export default function DobsonRanchBathroomRemodelingPage() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               Replacing the vanity gives you an opportunity to reconsider cabinet size, countertop space, sink configuration, hardware, and overall appearance.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              For smaller Dobson Ranch bathrooms, the vanity should be sized carefully so it provides useful storage without making the room feel crowded. For larger primary bathrooms, homeowners may prefer more countertop and storage space.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">For smaller Dobson Ranch bathrooms, the vanity should be sized carefully so it provides useful storage without making the room feel crowded.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">For larger primary bathrooms, homeowners may prefer more countertop and storage space.</p>
             <div>
               <Link href="/cabinet-countertop-installation/" className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg">
                 Explore Bathroom Vanity Installation →
@@ -530,55 +517,6 @@ export default function DobsonRanchBathroomRemodelingPage() {
           </div>
         </section>
 
-        {/* SECTION 10: COST SECTION */}
-        <section className="py-16 lg:py-24 bg-secondary">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Project Budgeting</span>
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
-                How Much Does a Bathroom Remodel Cost in Dobson Ranch?
-              </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                The cost of a <strong className="font-semibold text-foreground">bathroom remodel in Dobson Ranch</strong> depends on the size and condition of the bathroom, material selections, shower or bathtub configuration, tile, vanity, flooring, fixtures, glass, demolition, plumbing changes, and overall project scope.
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                A focused shower renovation will have different requirements from a complete bathroom renovation.
-              </p>
-            </div>
-
-            <div className="space-y-4 mb-8">
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Shower Remodel</h3>
-                <p className="text-muted-foreground text-sm">A focused shower project may include new tile, waterproofing, fixtures, storage, and glass.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Tub-to-Shower Conversion</h3>
-                <p className="text-muted-foreground text-sm">This can involve tub removal, shower preparation, tile, fixtures, storage, flooring, and an enclosure.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Primary Bathroom Remodel</h3>
-                <p className="text-muted-foreground text-sm">A larger project may combine a new shower, vanity, flooring, tile, lighting, fixtures, and storage.</p>
-              </div>
-
-              <div className="bg-background p-6 rounded-xl border border-border">
-                <h3 className="font-semibold text-foreground text-lg mb-1">Complete Bathroom Renovation</h3>
-                <p className="text-muted-foreground text-sm">A full renovation may address several areas of the bathroom at once, including surfaces, fixtures, storage, layout, and finishes.</p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg"
-              >
-                View Our Bathroom Remodeling Cost Guide →
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 11: PROCESS */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8">
@@ -594,7 +532,7 @@ export default function DobsonRanchBathroomRemodelingPage() {
                   <div>
                     <span className="text-4xl font-bold text-primary/25 font-mono">0{step.step}</span>
                     <h3 className="font-semibold text-foreground mt-2 mb-2 text-lg">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                    <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -608,9 +546,8 @@ export default function DobsonRanchBathroomRemodelingPage() {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-6 text-foreground text-center">
               Shower Waterproofing & Proper Preparation
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-              A shower&apos;s finished tile is only one part of the overall construction. Before tile is installed, the shower area needs appropriate preparation and moisture protection for the specific system being used.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">A shower&apos;s finished tile is only one part of the overall construction.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6 text-center max-w-2xl mx-auto">Before tile is installed, the shower area needs appropriate preparation and moisture protection for the specific system being used.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 text-center max-w-2xl mx-auto">
               Depending on the project, this can involve:
             </p>
@@ -833,7 +770,7 @@ export default function DobsonRanchBathroomRemodelingPage() {
                 <div key={pt.title} className="p-6 bg-background rounded-2xl border border-border flex flex-col justify-between shadow-sm">
                   <div>
                     <h3 className="font-semibold text-foreground text-lg mb-2">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
                 </div>
               ))}
@@ -849,16 +786,15 @@ export default function DobsonRanchBathroomRemodelingPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-semibold mt-4 text-foreground">
                 Bathroom Remodeling Projects in Dobson Ranch
               </h2>
-              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">
-                Every bathroom has different dimensions, layouts, and remodeling requirements. Our completed projects can demonstrate how different spaces can be updated through changes to showers, tile, flooring, vanities, storage, fixtures, and other finishes.
-              </p>
+              <p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">Every bathroom has different dimensions, layouts, and remodeling requirements.</p>
+<p className="text-muted-foreground text-lg mt-4 max-w-2xl mx-auto">Our completed projects can demonstrate how different spaces can be updated through changes to showers, tile, flooring, vanities, storage, fixtures, and other finishes.</p>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 mb-8">
               {projectExamples.map((proj) => (
                 <div key={proj.title} className="bg-secondary p-6 rounded-2xl border border-border shadow-sm">
                   <h3 className="font-serif text-lg font-semibold text-foreground mb-2">{proj.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{proj.description}</p>
+                  <ShortParagraphs text={proj.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

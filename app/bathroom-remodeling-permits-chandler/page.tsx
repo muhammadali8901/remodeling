@@ -29,11 +29,6 @@ const permitFaqs = [
       "It depends on the scope of work. Simple cosmetic upgrades, like replacing a toilet, updating a vanity, or retiling a wall within the existing footprint, do not require a permit. However, any structural modifications, plumbing relocations, adding new electrical outlets (GFCI), or expanding layout sizes require a permit from the City of Chandler Development Services."
   },
   {
-    question: "How much do bathroom remodeling permits cost in Chandler?",
-    answer:
-      "City of Chandler permit fees are calculated based on the project's overall valuation and the specific trade categories involved (such as structural, electrical, plumbing, or mechanical updates). We handle all permit applications, plans, and city coordinator fees, integrating them directly into our line-item written bids."
-  },
-  {
     question: "How long does it take to get a bathroom permit in Chandler?",
     answer:
       "Over-the-counter permits for simple projects can be issued on the same day. For more complex projects requiring layout plans and plan review, the City of Chandler Development Services Department typically takes two to four weeks to review and issue the permits."
@@ -96,7 +91,7 @@ export default function PermitsPage() {
         <ServiceHero
           title="Bathroom Remodeling Permits in Chandler, AZ"
           subtitle="Navigating Municipal Building Codes"
-          description="A complete guide on when you need a permit to remodel a bathroom in Chandler, what fees to expect, and how the city inspection process works."
+          description="A complete guide on when you need a permit to remodel a bathroom in Chandler, what to expect and how the city inspection process works."
           image="/images/hero/luxury-shower-remodel-chandler.avif"
           breadcrumbs={[
             { name: "Home", url: siteConfig.url },
@@ -111,17 +106,14 @@ export default function PermitsPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Do I Need a Permit to Remodel My Bathroom?
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              When planning a bathroom remodel, understanding local building codes is vital. A permit is a legal document issued by the City of Chandler that certifies your design and construction methods meet the International Residential Code (IRC) and local safety amendments.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Failing to secure required permits can lead to severe consequences. Homeowner's insurance policies often refuse to cover water damage or fire losses caused by unpermitted work. also, you may face fines and be forced to tear down finished tile work if code violations are discovered during a future home sale.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">When planning a bathroom remodel, understanding local building codes is vital.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">A permit is a legal document issued by the City of Chandler that certifies your design and construction methods meet the International Residential Code (IRC) and local safety amendments.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Failing to secure required permits can lead to severe consequences.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homeowner's insurance policies often refuse to cover water damage or fire losses caused by unpermitted work. also, you may face fines and be forced to tear down finished tile work if code violations are discovered during a future home sale.</p>
             <div className="flex items-start gap-3 bg-secondary border border-border rounded-xl p-5 mt-6">
               <FileText className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-              <p className="text-sm text-muted-foreground">
-                As a licensed remodeling team (<strong className="text-foreground"></strong>), ARZ Home Remodeling handles the entire permit process. We prepare the design drawings, submit documentation to the City of Chandler, and host inspectors at your home. Call us at <a href="tel:+14808061275" className="text-primary hover:underline font-medium">(480) 806-1275</a> to discuss your plans.
-              </p>
+              <p className="text-sm text-muted-foreground">As a licensed remodeling team (<strong className="text-foreground"></strong>), ARZ Home Remodeling handles the entire permit process.</p>
+<p className="text-sm text-muted-foreground">We prepare the design drawings, submit documentation to the City of Chandler, and host inspectors at your home. Call us at <a href="tel:+14808061275" className="text-primary hover:underline font-medium">(480) 806-1275</a> to discuss your plans.</p>
             </div>
           </div>
         </section>
@@ -162,9 +154,8 @@ export default function PermitsPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               The City of Chandler Inspection Process
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              The City of Chandler Development Services Department is located at <strong className="text-foreground">215 E Buffalo St</strong> in Downtown Chandler. We coordinate all meetings, plan submissions, and inspections with their code enforcement officers.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">The City of Chandler Development Services Department is located at <strong className="text-foreground">215 E Buffalo St</strong> in Downtown Chandler.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We coordinate all meetings, plan submissions, and inspections with their code enforcement officers.</p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               During a typical permitted remodel, we host the inspector for two key milestones:
             </p>
@@ -175,9 +166,8 @@ export default function PermitsPage() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-foreground text-lg mb-1">Rough-In Inspection</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Completed after we demolish the old space, frame any new walls, run plumbing supply/drain modifications, and lay down new electrical wiring. The inspector checks wall framing, pipe pressure, and electrical junction boxes BEFORE we hang drywall or lay waterproofing membranes.
-                  </p>
+                  <p className="text-muted-foreground text-sm leading-relaxed">Completed after we demolish the old space, frame any new walls, run plumbing supply/drain modifications, and lay down new electrical wiring.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">The inspector checks wall framing, pipe pressure, and electrical junction boxes BEFORE we hang drywall or lay waterproofing membranes.</p>
                 </div>
               </div>
               <div className="flex gap-4">
@@ -186,9 +176,9 @@ export default function PermitsPage() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-foreground text-lg mb-1">Final Inspection</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Completed after construction is 100% finished. The inspector verifies that all GFCI outlets operate correctly, shower valves are pressure-balanced, fans vent outside properly, and fixtures are leak-free. Passing this inspection closes the permit.
-                  </p>
+                  <p className="text-muted-foreground text-sm leading-relaxed">Completed after construction is 100% finished.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">The inspector verifies that all GFCI outlets operate correctly, shower valves are pressure-balanced, fans vent outside properly, and fixtures are leak-free.</p>
+<p className="text-muted-foreground text-sm leading-relaxed">Passing this inspection closes the permit.</p>
                 </div>
               </div>
             </div>
@@ -196,21 +186,13 @@ export default function PermitsPage() {
         </section>
 
         {/* INTERNAL LINKS */}
+                {/* INTERNAL LINKS */}
         <section className="py-12 bg-secondary">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
             <h2 className="font-serif text-2xl font-semibold text-center mb-6 text-foreground">
-              Related Cost & Design Guides
+              Related Design Guides
             </h2>
-            <div className="grid sm:grid-cols-3 gap-4">
-              <Link
-                href="/bathroom-remodeling-cost-chandler-az/"
-                className="bg-background border border-border rounded-xl p-5 hover:border-primary transition-colors group flex items-center justify-between no-underline"
-              >
-                <span className="font-semibold text-foreground group-hover:text-primary text-sm">
-                  Bathroom Remodeling Costs
-                </span>
-                <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-primary" />
-              </Link>
+            <div className="grid sm:grid-cols-2 gap-4">
               <Link
                 href="/bathroom-remodeling-timeline/"
                 className="bg-background border border-border rounded-xl p-5 hover:border-primary transition-colors group flex items-center justify-between no-underline"

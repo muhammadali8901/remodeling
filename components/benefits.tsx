@@ -1,7 +1,6 @@
 import {
   TrendingUp,
   Heart,
-  DollarSign,
   Clock,
   Sparkles,
   ShieldCheck,
@@ -9,10 +8,12 @@ import {
   Accessibility,
   Timer,
   Droplets,
+  FileText,
   Bath,
   type LucideIcon,
 } from "lucide-react";
 
+import ShortParagraphs from "@/components/short-paragraphs";
 const benefits = [
   {
     icon: TrendingUp,
@@ -25,9 +26,9 @@ const benefits = [
     description: "Enjoy a more comfortable and functional space tailored to your needs."
   },
   {
-    icon: DollarSign,
+    icon: Droplets,
     title: "Energy Savings",
-    description: "Modern fixtures and lighting can significantly reduce utility costs."
+    description: "Modern fixtures and lighting can significantly reduce utility use."
   },
   {
     icon: Clock,
@@ -52,7 +53,6 @@ interface BenefitsProps {
 const iconMap: Record<string, LucideIcon> = {
   TrendingUp,
   Heart,
-  DollarSign,
   Clock,
   Sparkles,
   ShieldCheck,
@@ -60,6 +60,7 @@ const iconMap: Record<string, LucideIcon> = {
   Accessibility,
   Timer,
   Droplets,
+  FileText,
   Bath,
 };
 
@@ -89,9 +90,7 @@ export default function Benefits({
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-4 text-foreground">
             {title}
           </h2>
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-            {description}
-          </p>
+          <ShortParagraphs text={description} className="text-muted-foreground text-lg max-w-3xl mx-auto mb-3 last:mb-0" />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
@@ -109,9 +108,7 @@ export default function Benefits({
                 <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
                   {benefit.title}
                 </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {benefit.description}
-                </p>
+                <ShortParagraphs text={benefit.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
               </div>
             );
           })}

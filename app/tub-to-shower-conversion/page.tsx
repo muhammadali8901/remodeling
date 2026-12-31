@@ -4,7 +4,7 @@ import { Footer } from "@/components/layout/footer";
 import ServiceHero from "@/components/service-hero";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   Phone,
@@ -23,11 +23,12 @@ import {
   Check,
   Droplets,
   Clock,
-  DollarSign,
+  FileText,
   Accessibility,
   Grid,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Tub to Shower Conversion Chandler AZ | Free Estimate",
@@ -77,11 +78,6 @@ const tubConversionFaqs = [
     question: "Can I replace my bathtub with a walk-in shower?",
     answer:
       "Yes. A bathtub can be removed and replaced with a walk-in shower designed around the existing bathroom footprint. The final configuration depends on the available space, plumbing, drainage, floor conditions, and desired features.",
-  },
-  {
-    question: "How much does a tub-to-shower conversion cost in Chandler?",
-    answer:
-      "The cost varies based on demolition, plumbing, waterproofing, tile, glass, fixtures, shower size, accessibility features, and material selections. A project estimate should be based on the actual bathroom and planned scope.",
   },
   {
     question: "How long does a bathtub-to-shower conversion take?",
@@ -214,11 +210,6 @@ export default function TubToShowerConversionPage() {
         serviceDescription="Convert your bathtub to a walk-in shower in Chandler, AZ. Choose custom tile, glass, low-threshold options, storage, and updated fixtures."
         serviceUrl={`${siteConfig.url}/tub-to-shower-conversion/`}
       />
-      <PriceSchema
-        serviceName="Tub to Shower Conversion"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/tub-to-shower-conversion/`}
-      />
       <FAQSchema faqs={tubConversionFaqs} />
       <Header />
       <main className="min-h-screen bg-background">
@@ -323,9 +314,8 @@ export default function TubToShowerConversionPage() {
               <p className="text-muted-foreground text-lg leading-relaxed mb-4">
                 Every bathtub conversion is different.
               </p>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-10">
-                Some homeowners want to replace an outdated tub with a straightforward walk-in shower. Others want a completely updated shower with custom tile, glass, seating, storage, and modern fixtures. Depending on the project, your conversion can include:
-              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-10">Some homeowners want to replace an outdated tub with a straightforward walk-in shower.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-10">Others want a completely updated shower with custom tile, glass, seating, storage, and modern fixtures. Depending on the project, your conversion can include:</p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-card border border-border p-6 rounded-2xl shadow-sm hover:border-primary/40 transition-colors">
@@ -452,9 +442,8 @@ export default function TubToShowerConversionPage() {
                 <p className="text-foreground text-base leading-relaxed font-medium mb-2">
                   Sized for your home:
                 </p>
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  The best configuration depends on the available space and existing construction. A tub does not automatically need to be replaced with a large shower. The new design should be sized around the bathroom and the way the homeowner intends to use it.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed">The best configuration depends on the available space and existing construction. A tub does not automatically need to be replaced with a large shower.</p>
+<p className="text-muted-foreground text-base leading-relaxed">The new design should be sized around the bathroom and the way the homeowner intends to use it.</p>
               </div>
             </div>
           </div>
@@ -496,9 +485,9 @@ export default function TubToShowerConversionPage() {
                   <p className="text-muted-foreground text-base leading-relaxed mb-4">
                     A curbless shower minimizes or eliminates the raised threshold between the bathroom floor and shower area. This can create a cleaner appearance and provide easier entry.
                   </p>
-                  <p className="text-muted-foreground text-sm leading-relaxed bg-secondary/60 p-4 rounded-xl border border-border">
-                    <strong className="text-foreground">Feasibility Note:</strong> Converting a tub area to a curbless shower involves more than simply removing the bathtub. Floor structure, shower depth, drainage, waterproofing, and floor slope all need to work together based on the specific bathroom.
-                  </p>
+                  <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Feasibility Note</h3>
+<p className="text-muted-foreground text-sm leading-relaxed bg-secondary/60 p-4 rounded-xl border border-border">Converting a tub area to a curbless shower involves more than simply removing the bathtub.</p>
+<p className="text-muted-foreground text-sm leading-relaxed bg-secondary/60 p-4 rounded-xl border border-border">Floor structure, shower depth, drainage, waterproofing, and floor slope all need to work together based on the specific bathroom.</p>
                 </div>
               </div>
             </div>
@@ -587,9 +576,8 @@ export default function TubToShowerConversionPage() {
 
               <div className="bg-card border border-border p-6 rounded-2xl">
                 <h4 className="font-serif text-lg font-bold text-foreground mb-2">Evaluating Exposed Conditions</h4>
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  Once the tub is removed, the exposed area can be evaluated before the new shower construction begins. This is important because conditions hidden behind older finishes may need to be addressed before new materials are installed.
-                </p>
+                <p className="text-muted-foreground text-base leading-relaxed">Once the tub is removed, the exposed area can be evaluated before the new shower construction begins.</p>
+<p className="text-muted-foreground text-base leading-relaxed">This is important because conditions hidden behind older finishes may need to be addressed before new materials are installed.</p>
               </div>
             </div>
           </div>
@@ -617,7 +605,7 @@ export default function TubToShowerConversionPage() {
                     </span>
                     <div>
                       <h3 className="font-serif text-xl font-bold text-foreground mb-1">{step.title}</h3>
-                      <p className="text-muted-foreground text-base leading-relaxed">{step.body}</p>
+                      <ShortParagraphs text={step.body} className="text-muted-foreground text-base leading-relaxed mb-3 last:mb-0" />
                     </div>
                   </div>
                 ))}
@@ -935,61 +923,6 @@ export default function TubToShowerConversionPage() {
           </div>
         </section>
 
-        {/* 14. HOW MUCH DOES A TUB-TO-SHOWER CONVERSION COST? */}
-        <section className="py-16 lg:py-24 bg-background">
-          <div className="w-full max-w-[1400px] mx-auto px-8 lg:px-12">
-            <div className="max-w-4xl mx-auto">
-              <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-3 block">
-                Cost & Pricing Factors
-              </span>
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-foreground leading-tight">
-                How Much Does a Tub-to-Shower Conversion Cost in Chandler, AZ?
-              </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                The cost of converting a bathtub into a shower depends on the specific bathroom and the amount of work required. Factors that can affect the project cost include:
-              </p>
-
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mb-8">
-                {[
-                  "Bathroom dimensions",
-                  "Bathtub removal",
-                  "Demolition scope",
-                  "Wall conditions",
-                  "Plumbing changes",
-                  "Drainage modifications",
-                  "Waterproofing system",
-                  "Shower tile",
-                  "Shower flooring",
-                  "Glass enclosure",
-                  "Fixtures & hardware",
-                  "Niches & seating",
-                  "Accessibility features",
-                  "Material selections",
-                ].map((factor, idx) => (
-                  <div key={idx} className="bg-secondary/60 border border-border p-3 rounded-xl text-center text-xs font-semibold text-foreground flex items-center justify-center min-h-[48px]">
-                    {factor}
-                  </div>
-                ))}
-              </div>
-
-              <div className="bg-card border border-border p-6 rounded-2xl mb-8">
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  A basic conversion can have a very different scope from a highly customized shower with new plumbing, premium finishes, glass, seating, and other features. For that reason, the most useful estimate comes after reviewing the existing bathroom and understanding the desired project scope.
-                </p>
-              </div>
-
-              <div className="text-center">
-                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
-                  <a href="#contact">
-                    Request a Free Tub-to-Shower Estimate
-                    <ArrowRight className="w-4 h-4 ml-2" />
-                  </a>
-                </Button>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* 15. HOW LONG DOES A CONVERSION TAKE? */}
         <section className="py-16 lg:py-24 bg-secondary">
           <div className="w-full max-w-[1400px] mx-auto px-8 lg:px-12">
@@ -1035,9 +968,8 @@ export default function TubToShowerConversionPage() {
                     This Service
                   </span>
                   <h3 className="font-serif text-2xl font-bold text-foreground mb-2 mt-2">Tub-to-Shower Conversion</h3>
-                  <p className="text-primary font-semibold text-base mb-4">
-                    Primary Goal: Replace an existing bathtub with a shower.
-                  </p>
+                  <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Primary Goal</h3>
+<p className="text-primary font-semibold text-base mb-4">Replace an existing bathtub with a shower.</p>
                   <p className="text-muted-foreground text-sm leading-relaxed">
                     The existing tub is removed, the area is remediated and waterproofed, and the bathing area is completely redesigned around a new shower.
                   </p>
@@ -1045,9 +977,8 @@ export default function TubToShowerConversionPage() {
 
                 <div className="bg-card border border-border p-8 rounded-2xl shadow-sm">
                   <h3 className="font-serif text-2xl font-bold text-foreground mb-2">Shower Remodeling</h3>
-                  <p className="text-foreground font-semibold text-base mb-4">
-                    Primary Goal: Upgrade or rebuild an existing shower.
-                  </p>
+                  <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Primary Goal</h3>
+<p className="text-foreground font-semibold text-base mb-4">Upgrade or rebuild an existing shower.</p>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-6">
                     This may include new tile, glass enclosures, waterproofing, fixtures, storage niches, or other shower improvements without tub removal.
                   </p>
@@ -1205,9 +1136,7 @@ export default function TubToShowerConversionPage() {
                       <HelpCircle className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                       <span>{faq.question}</span>
                     </h3>
-                    <p className="text-muted-foreground text-base leading-relaxed pl-8">
-                      {faq.answer}
-                    </p>
+                    <ShortParagraphs text={faq.answer} className="text-muted-foreground text-base leading-relaxed pl-8 mb-3 last:mb-0" />
                   </div>
                 ))}
               </div>
@@ -1222,9 +1151,8 @@ export default function TubToShowerConversionPage() {
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
                 Ready to Replace Your Bathtub?
               </h2>
-              <p className="text-primary-foreground/90 text-lg sm:text-xl leading-relaxed mb-8">
-                If your bathtub is rarely used, difficult to enter, outdated, or simply no longer fits your lifestyle, a tub-to-shower conversion can transform the space without requiring a completely different bathroom footprint. ARZ Home Remodeling can help you plan a new shower around your existing bathroom, preferred style, accessibility needs, and project goals.
-              </p>
+              <p className="text-primary-foreground/90 text-lg sm:text-xl leading-relaxed mb-8">If your bathtub is rarely used, difficult to enter, outdated, or simply no longer fits your lifestyle, a tub-to-shower conversion can transform the space without requiring a completely different bathroom footprint.</p>
+<p className="text-primary-foreground/90 text-lg sm:text-xl leading-relaxed mb-8">ARZ Home Remodeling can help you plan a new shower around your existing bathroom, preferred style, accessibility needs, and project goals.</p>
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Button asChild size="lg" className="bg-background text-foreground hover:bg-background/90 font-bold shadow-lg">
                   <a href="#contact">

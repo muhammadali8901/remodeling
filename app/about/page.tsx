@@ -6,6 +6,7 @@ import { siteConfig } from "@/lib/site-config";
 import { Button } from "@/components/ui/button";
 import { Award, Users, Clock, Shield, CheckCircle2, ArrowRight, Phone, Pencil, Hammer, Sparkles } from "lucide-react";
 import { BreadcrumbSchema, FAQSchema } from "@/components/seo/json-ld";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "About ARZ Home Remodeling | Chandler Bathroom Team",
@@ -95,9 +96,8 @@ export default function AboutPage() {
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground text-balance leading-tight">
                 Top-Rated Bathroom Remodeling Contractor in Chandler AZ
               </h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-                ARZ Home Remodeling is a professional residential remodeling team serving the East Valley. Our professional crew has helped families across Chandler, Gilbert, Mesa, and surrounding communities transform their bathrooms with custom craftsmanship and reliable service.
-              </p>
+              <p className="mt-6 text-lg text-muted-foreground leading-relaxed">ARZ Home Remodeling is a professional residential remodeling team serving the East Valley.</p>
+<p className="mt-6 text-lg text-muted-foreground leading-relaxed">Our professional crew has helped families across Chandler, Gilbert, Mesa, and surrounding communities transform their bathrooms with custom craftsmanship and reliable service.</p>
             </div>
           </div>
         </section>
@@ -129,12 +129,11 @@ export default function AboutPage() {
                 <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground text-balance">
                   Why We Started ARZ Home Remodeling
                 </h2>
-                <p className="mt-6 text-muted-foreground leading-relaxed">
-                  Every homeowner deserves a bathroom that feels comfortable, functional, and built around their lifestyle. ARZ Home Remodeling was created to help Chandler homeowners transform outdated bathrooms into modern spaces with thoughtful design, quality materials, and attention to every detail.
-                </p>
-                <p className="mt-4 text-muted-foreground leading-relaxed">
-                  We believe remodeling should be simple, transparent, and centered on your goals. Whether you're planning a custom shower, bathroom tile installation, vanity replacement, or a complete bathroom renovation, we focus on solutions that fit your home, budget, and everyday needs. From your first consultation to the final walkthrough, our priority is helping you make confident decisions while creating a bathroom you'll enjoy for years to come.
-                </p>
+                <p className="mt-6 text-muted-foreground leading-relaxed">Every homeowner deserves a bathroom that feels comfortable, functional, and built around their lifestyle.</p>
+<p className="mt-6 text-muted-foreground leading-relaxed">ARZ Home Remodeling was created to help Chandler homeowners transform outdated bathrooms into modern spaces with thoughtful design, quality materials, and attention to every detail.</p>
+                <p className="mt-4 text-muted-foreground leading-relaxed">We believe remodeling should be simple, transparent, and centered on your goals.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">Whether you're planning a custom shower, bathroom tile installation, vanity replacement, or a complete bathroom renovation, we focus on solutions that fit your home and everyday needs.</p>
+<p className="mt-4 text-muted-foreground leading-relaxed">From your first consultation to the final walkthrough, our priority is helping you make confident decisions while creating a bathroom you'll enjoy for years to come.</p>
 
                 <ul className="mt-6 space-y-3">
                   {["Locally operated", "Local Chandler, AZ business", "Experienced design support", "Premium materials"].map((item) => (
@@ -170,9 +169,7 @@ export default function AboutPage() {
                   <h3 className="text-lg font-serif font-semibold text-foreground mb-3">
                     {value.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    {value.description}
-                  </p>
+                  <ShortParagraphs text={value.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>
@@ -224,9 +221,7 @@ export default function AboutPage() {
                   <h3 className="text-lg font-serif font-semibold text-foreground mb-3">
                     {step.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    {step.description}
-                  </p>
+                  <ShortParagraphs text={step.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

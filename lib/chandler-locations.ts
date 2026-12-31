@@ -115,7 +115,7 @@ export const chandlerLocations: ZipCodeData[] = [
           "Family oriented neighborhood with high demand for dual sink vanity upgrades, tub to shower safety conversions, and guest bathroom updates. Project budgets vary depending on the scope and materials selected.",
         homeStylesCommon: ["Contemporary Southwestern", "Transitional Family", "Modern Ranch"],
         customerBehavior:
-          "Homeowners prioritize water efficient EPA WaterSense certified low flow faucets and toilets to reduce utility bills while maintaining excellent pressure.",
+          "Homeowners prioritize water efficient EPA WaterSense certified low flow faucets and toilets to reduce utility use while maintaining excellent pressure.",
         localContext:
           "Riggs Ranch is located near Riggs Road and Cooper Road, close to Basha High School and Riggs Elementary School."
       },

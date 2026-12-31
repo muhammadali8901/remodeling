@@ -3,6 +3,7 @@ import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { siteConfig } from "@/lib/site-config"
 import { ShieldCheck, FileText, PackageCheck, ClipboardCheck, Phone, ArrowRight, AlertTriangle } from "lucide-react"
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
   title: "Bathroom Remodeling Warranty | ARZ Home Remodeling",
@@ -100,9 +101,8 @@ export default function WarrantyPage() {
               <h1 className="mb-6 font-serif text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl">
                 Bathroom Remodeling Warranty Information
               </h1>
-              <p className="mx-auto max-w-3xl text-lg leading-relaxed text-slate-300 md:text-xl">
-                Planning a bathroom remodel in Chandler, Arizona? Use this guide to understand which warranty questions to ask, which documents to keep, and where project-specific terms should be confirmed. Last reviewed: August 22, 2026.
-              </p>
+              <p className="mx-auto max-w-3xl text-lg leading-relaxed text-slate-300 md:text-xl">Planning a bathroom remodel in Chandler, Arizona?</p>
+<p className="mx-auto max-w-3xl text-lg leading-relaxed text-slate-300 md:text-xl">Use this guide to understand which warranty questions to ask, which documents to keep, and where project-specific terms should be confirmed. Last reviewed: August 22, 2026.</p>
             </div>
           </div>
         </section>
@@ -111,9 +111,8 @@ export default function WarrantyPage() {
           <div className="container mx-auto px-4">
             <div className="mx-auto flex max-w-5xl items-start gap-4 rounded-2xl border border-primary/20 bg-background p-6 shadow-sm">
               <AlertTriangle className="mt-0.5 h-6 w-6 shrink-0 text-primary" />
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                This page is an informational guide, not a warranty or contract. Coverage, exclusions, timing, and remedies should be confirmed in the written documents for the specific project. It is not a substitute for legal advice; have a qualified attorney review documents when appropriate.
-              </p>
+              <p className="text-sm leading-relaxed text-muted-foreground">This page is an informational guide, not a warranty or contract. Coverage, exclusions, timing, and remedies should be confirmed in the written documents for the specific project.</p>
+<p className="text-sm leading-relaxed text-muted-foreground">It is not a substitute for legal advice; have a qualified attorney review documents when appropriate.</p>
             </div>
           </div>
         </section>
@@ -124,9 +123,9 @@ export default function WarrantyPage() {
               <div className="mb-12 max-w-3xl">
                 <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Start with the documents</p>
                 <h2 className="mb-5 font-serif text-3xl font-semibold text-foreground md:text-4xl">What a bathroom-remodeling warranty may address</h2>
-                <p className="text-lg leading-relaxed text-muted-foreground">
-                  Warranty language can be easy to skim and difficult to interpret later. Before work begins, look for a clear description of the work covered, the products involved, the period of coverage, homeowner responsibilities, and the steps for reporting a concern. These are review categories—not promises about a particular project or provider.
-                </p>
+                <p className="text-lg leading-relaxed text-muted-foreground">Warranty language can be easy to skim and difficult to interpret later.</p>
+<p className="text-lg leading-relaxed text-muted-foreground">Before work begins, look for a clear description of the work covered, the products involved, the period of coverage, homeowner responsibilities, and the steps for reporting a concern.</p>
+<p className="text-lg leading-relaxed text-muted-foreground">These are review categories—not promises about a particular project or provider.</p>
               </div>
 
               <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -141,7 +140,7 @@ export default function WarrantyPage() {
                     <div key={item.title} className="rounded-2xl border border-border bg-card p-6 shadow-sm">
                       <Icon className="mb-5 h-8 w-8 text-primary" />
                       <h3 className="mb-3 font-serif text-xl font-semibold text-foreground">{item.title}</h3>
-                      <p className="text-sm leading-relaxed text-muted-foreground">{item.text}</p>
+                      <ShortParagraphs text={item.text} className="text-sm leading-relaxed text-muted-foreground mb-3 last:mb-0" />
                     </div>
                   )
                 })}
@@ -156,9 +155,9 @@ export default function WarrantyPage() {
               <div>
                 <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Two documents may be involved</p>
                 <h2 className="mb-5 font-serif text-3xl font-semibold text-foreground md:text-4xl">Contractor workmanship versus manufacturer coverage</h2>
-                <p className="leading-relaxed text-muted-foreground">
-                  A bathroom project may involve both installation work and manufactured products. A contractor document may address how work was performed, while a manufacturer document may address a defect in a fixture or material. Their coverage, exclusions, registration requirements, and claim instructions can differ.
-                </p>
+                <p className="leading-relaxed text-muted-foreground">A bathroom project may involve both installation work and manufactured products.</p>
+<p className="leading-relaxed text-muted-foreground">A contractor document may address how work was performed, while a manufacturer document may address a defect in a fixture or material.</p>
+<p className="leading-relaxed text-muted-foreground">Their coverage, exclusions, registration requirements, and claim instructions can differ.</p>
               </div>
               <div className="space-y-5">
                 <div className="rounded-2xl border border-border bg-background p-6 shadow-sm">
@@ -170,9 +169,8 @@ export default function WarrantyPage() {
                     <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />Which written document controls if two descriptions do not match?</li>
                   </ul>
                 </div>
-                <p className="text-sm leading-relaxed text-muted-foreground">
-                  Public Arizona workmanship guidance is separate from a private project agreement. Use the signed documents for the actual scope and terms, and ask for clarification before signing if a warranty statement is unclear.
-                </p>
+                <p className="text-sm leading-relaxed text-muted-foreground">Public Arizona workmanship guidance is separate from a private project agreement.</p>
+<p className="text-sm leading-relaxed text-muted-foreground">Use the signed documents for the actual scope and terms, and ask for clarification before signing if a warranty statement is unclear.</p>
               </div>
             </div>
           </div>
@@ -213,9 +211,8 @@ export default function WarrantyPage() {
               <div>
                 <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">Keep a project record</p>
                 <h2 className="mb-5 font-serif text-3xl font-semibold md:text-4xl">Save the information you may need later</h2>
-                <p className="leading-relaxed text-slate-300">
-                  Keep the signed scope, selections, change orders, invoices, product manuals, manufacturer documents, maintenance instructions, photographs, and written project communications together. Organized records do not change the terms of a warranty, but they can make a future question easier to explain and review.
-                </p>
+                <p className="leading-relaxed text-slate-300">Keep the signed scope, selections, change orders, invoices, product manuals, manufacturer documents, maintenance instructions, photographs, and written project communications together.</p>
+<p className="leading-relaxed text-slate-300">Organized records do not change the terms of a warranty, but they can make a future question easier to explain and review.</p>
               </div>
               <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
                 <p className="mb-2 text-sm font-semibold uppercase tracking-[0.16em] text-accent">ARZ Home Remodeling</p>
@@ -247,7 +244,7 @@ export default function WarrantyPage() {
                     <summary className="cursor-pointer list-none pr-8 font-serif text-lg font-semibold text-foreground marker:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                       <span className="flex items-start justify-between gap-4">{item.question}<span className="text-2xl font-normal text-primary transition-transform group-open:rotate-45">+</span></span>
                     </summary>
-                    <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">{item.answer}</p>
+                    <ShortParagraphs text={item.answer} className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground mb-3 last:mb-0" />
                   </details>
                 ))}
               </div>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
@@ -19,9 +20,7 @@ export default function ServiceCTA({
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 text-primary-foreground">
             {title}
           </h2>
-          <p className="text-primary-foreground text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
-            {description}
-          </p>
+          <ShortParagraphs text={description} className="text-primary-foreground text-lg mb-8 max-w-2xl mx-auto leading-relaxed mb-3 last:mb-0" />
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button

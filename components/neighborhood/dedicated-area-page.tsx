@@ -9,9 +9,10 @@ import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { getAreaData, type AreaData } from "@/lib/bathroom-remodeling-areas";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, BreadcrumbSchema, PriceSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import { ShieldCheck, MapPin, Phone, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 type DedicatedAreaPageProps = {
   areaSlug: string;
@@ -50,11 +51,6 @@ export default function DedicatedAreaPage({ areaSlug, path }: DedicatedAreaPageP
         serviceDescription={areaData.heroDescription}
         serviceUrl={pageUrl}
       />
-      <PriceSchema
-        serviceName={areaData.fullName}
-        priceRange="Free Custom Estimate"
-        url={pageUrl}
-      />
       <FAQSchema faqs={areaData.areaFaqs} />
       <Header />
       <main>
@@ -75,9 +71,7 @@ export default function DedicatedAreaPage({ areaSlug, path }: DedicatedAreaPageP
               {areaData.introSection.title}
             </h2>
             {areaData.introSection.description.split("\n\n").map((para, i) => (
-              <p key={i} className="text-muted-foreground text-lg leading-relaxed mb-6">
-                {para}
-              </p>
+              <ShortParagraphs key={i} text={para} className="text-muted-foreground text-lg leading-relaxed mb-6" />
             ))}
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">

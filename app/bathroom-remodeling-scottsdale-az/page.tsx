@@ -7,7 +7,7 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema , BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema , BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import AreaBenefits from "@/components/area-benefits";
 import Link from "next/link";
 import {
@@ -15,7 +15,7 @@ import {
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
@@ -34,11 +34,6 @@ export const metadata: Metadata = {title: "Bathroom Remodeling in Scottsdale, AZ
 };
 
 const scottsdaleFaqs = [
-  {
-    question: "How much does a bathroom remodel cost in Scottsdale, AZ?",
-    answer:
-      "Bathroom remodeling costs in Scottsdale depend entirely on the scope of the project, including structural changes, luxury material selections, and fixture upgrades. We offer free design consultations and prepare a detailed, line-item written estimate before any work begins, ensuring a fixed-price guarantee. Contact us today to schedule your quote."
-  },
   {
     question: "Do you handle permits for Scottsdale bathroom projects?",
     answer:
@@ -73,11 +68,6 @@ export default function ScottsdalePage() {
       />
       <LocalBusinessSchema />
       <FAQSchema faqs={scottsdaleFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling Scottsdale"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-scottsdale-az/`}
-      />
       <Header />
       <main>
         <ServiceHero
@@ -94,16 +84,14 @@ export default function ScottsdalePage() {
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
             <h2 className="font-serif text-3xl font-semibold mb-6">Expert Bathroom Renovations in Scottsdale</h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Scottsdale homeowners demand the best in design and execution. Whether you are updating a modern condo in 
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Scottsdale homeowners demand the best in design and execution.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Whether you are updating a modern condo in 
               Old Town or transforming a sprawling master suite in North Scottsdale, we bring the expertise and 
-              attention to detail required for high-end home improvements.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              We specialize in <strong>luxury bathroom remodeling in Scottsdale, AZ</strong>, focusing on premium materials 
-              like Carrara marble, custom cabinetry, and state-of-the-art shower systems. As a professional Arizona 
-              contractor, we serve communities across <strong>85250, 85251, 85255, 85258, and 85260</strong>.
-            </p>
+              attention to detail required for high-end home improvements.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">We specialize in <strong>luxury bathroom remodeling in Scottsdale, AZ</strong>, focusing on premium materials 
+              like Carrara marble, custom cabinetry, and state-of-the-art shower systems.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">As a professional Arizona 
+              contractor, we serve communities across <strong>85250, 85251, 85255, 85258, and 85260</strong>.</p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg">
                 <a href={`tel:${siteConfig.phoneClean}`}>Speak to a Project Supervisor</a>
@@ -121,13 +109,18 @@ export default function ScottsdalePage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Bathroom Services We Bring to Scottsdale
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              A Scottsdale remodel typically includes Carrara marble or large-format porcelain tile,
-              custom cabinetry, a spa-style walk-in shower with frameless glass, digital shower
-              valves, floating double vanities, and backlit mirrors. Every project starts with a
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">A Scottsdale remodel typically includes:</p>
+<ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed mb-6">
+<li>Carrara marble or large-format porcelain tile</li>
+<li>Custom cabinetry</li>
+<li>A spa-style walk-in shower with frameless glass</li>
+<li>Digital shower valves</li>
+<li>Floating double vanities</li>
+<li>Backlit mirrors</li>
+</ul>
+<p className="text-muted-foreground text-lg leading-relaxed mb-8">Every project starts with a
               free design consultation and 3D renderings, so you see the finished bathroom before
-              construction begins.
-            </p>
+              construction begins.</p>
             <div className="grid sm:grid-cols-2 gap-4">
               <Link href="/shower-remodeling/" className="bg-secondary border border-border rounded-xl p-5 hover:border-primary transition-colors group flex items-center justify-between">
                 <div>
@@ -189,21 +182,18 @@ export default function ScottsdalePage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               Scottsdale Landmarks & Local Remodeling Projects
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Scottsdale is a world-renowned destination famous for its spectacular <strong>McCormick-Stillman Railroad Park</strong>, the upscale <strong>Scottsdale Fashion Square</strong>, and the historic cultural hubs of <strong>Old Town Scottsdale</strong>. When we execute bathroom makeovers here, we deliver premium, bespoke craftsmanship. In communities like <strong>Gainey Ranch</strong> or <strong>McCormick Ranch</strong>, we prioritize custom marble and high-end tile.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">Scottsdale is a world-renowned destination famous for its spectacular <strong>McCormick-Stillman Railroad Park</strong>, the upscale <strong>Scottsdale Fashion Square</strong>, and the historic cultural hubs of <strong>Old Town Scottsdale</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">When we execute bathroom makeovers here, we deliver premium, bespoke craftsmanship. In communities like <strong>Gainey Ranch</strong> or <strong>McCormick Ranch</strong>, we prioritize custom marble and high-end tile.</p>
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Recent Scottsdale Remodeling Example:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              A recent project completed near the <strong>DC Ranch</strong> area involved a custom master bathroom renovation. We replaced an oversized unused tub with a large curbless walk-in shower with premium Carrara marble tile, digital Moen U shower valves, floating double-sink vanities, and elegant backlit mirrors.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">A recent project completed near the <strong>DC Ranch</strong> area involved a custom master bathroom renovation.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We replaced an oversized unused tub with a large curbless walk-in shower with premium Carrara marble tile, digital Moen U shower valves, floating double-sink vanities, and elegant backlit mirrors.</p>
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Scottsdale Permitting & Building Safety Guidelines:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
-              If your Scottsdale bathroom upgrade involves structural reconfigurations, partition wall removals, or electrical modifications, we coordinate the complete permitting process with the <strong>City of Scottsdale Planning & Development Department</strong> (located at 7447 E Indian School Rd). We manage all planning, blueprint submissions, and municipal inspections directly.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed">If your Scottsdale bathroom upgrade involves structural reconfigurations, partition wall removals, or electrical modifications, we coordinate the complete permitting process with the <strong>City of Scottsdale Planning & Development Department</strong> (located at 7447 E Indian School Rd).</p>
+<p className="text-muted-foreground text-lg leading-relaxed">We manage all planning, blueprint submissions, and municipal inspections directly.</p>
           </div>
         </section>
 

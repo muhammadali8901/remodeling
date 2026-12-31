@@ -7,20 +7,21 @@ import ServiceFAQ from "@/components/service-faq";
 import Testimonials from "@/components/home/testimonials";
 import ContactSection from "@/components/home/contact-section";
 import { siteConfig } from "@/lib/site-config";
-import { ServiceSchema, FAQSchema, PriceSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
+import { ServiceSchema, FAQSchema, BreadcrumbSchema, LocalBusinessSchema } from "@/components/seo/json-ld";
 import Link from "next/link";
 import {
   ShieldCheck,
   Star,
   MapPin,
   Clock,
-  DollarSign,
+  FileText,
   Droplets,
   CheckCircle2,
   ArrowRight,
   Phone,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {title: "Bathroom Remodeling San Tan Valley AZ | ARZ Home Remodel",description: "Bathroom remodeling for San Tan Valley, AZ homes with showers, tubs, tile, vanities, flooring, and complete updates. Request an estimate.",
   openGraph: {title: "Bathroom Remodeling San Tan Valley AZ | ARZ Home Remodel",description: "Bathroom remodeling for San Tan Valley, AZ homes with showers, tubs, tile, vanities, flooring, and complete updates. Request an estimate.",
@@ -70,21 +71,21 @@ const services = [
     href: "/ada-bathroom-remodeling/",
     description:
       "Ideal for modern luxury and universal access. We lower the subfloor substrate to build a perfectly flat, barrier-free tiled shower entry, equipped with safety grab bars, linear drains, and frameless glass panels.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
   {
     title: "Tub-to-Shower Conversions",
     href: "/tub-to-shower-conversion/",
     description:
       "We replace old, high-sided acrylic bathtubs or fiberglass surrounds with spacious tiled walk-in showers. This is our most popular service to optimize floor plans.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
   {
     title: "Complete Master Bath Overhauls",
     href: "/master-bathroom-remodel/",
     description:
       "Transform your master bath with custom double vanities, premium quartz tops, luxury freestanding tubs, custom porcelain wall tiling, and updated ambient led lighting setups.",
-    price: "Free Custom Estimate",
+    label: "Free Custom Estimate",
   },
 ];
 
@@ -105,9 +106,9 @@ const trustPoints = [
     body: "Remodeling bathrooms in premium master-planned neighborhoods and active-adult developments.",
   },
   {
-    icon: DollarSign,
-    title: "Fixed-Price Guarantee",
-    body: "You receive a fully itemized proposal with guaranteed final pricing. No hidden costs, no change-order games.",
+    icon: FileText,
+    title: "Written Scope Guarantee",
+    body: "You receive a fully itemized proposal with a clear written scope. No change-order games.",
   },
   {
     icon: Droplets,
@@ -145,7 +146,7 @@ const pricingTiers = [
 ];
 
 const process = [
-  { step: "01", title: "Free Phone Consultation", body: "We discuss your specific safety and aesthetic goals, layout ideas, and budget." },
+  { step: "01", title: "Free Phone Consultation", body: "We discuss your specific safety and aesthetic goals, layout ideas, and priorities." },
   { step: "02", title: "In-Home Assessment", body: "We evaluate your current plumbing, take precise measurements, and review catalogs." },
   { step: "03", title: "Detailed Fixed Proposal", body: "You get a transparent, fully itemized quote outlining all labor, materials, and permits." },
   { step: "04", title: "Zoning & Permitting", body: "We pull all necessary permits through Pinal County and City of Florence offices." },
@@ -169,11 +170,6 @@ export default function SanTanValleyPage() {
       />
       <LocalBusinessSchema />
       <FAQSchema faqs={sanTanValleyFaqs} />
-      <PriceSchema
-        serviceName="Bathroom Remodeling in San Tan Valley AZ"
-        priceRange="Free Custom Estimate"
-        url={`${siteConfig.url}/bathroom-remodeling-san-tan-valley-az/`}
-      />
       <Header />
       <main>
         {/* HERO */}
@@ -191,18 +187,18 @@ export default function SanTanValleyPage() {
         {/* OPENING CONTENT */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              San Tan Valley homes feature spacious, modern floor plans that deserve matching custom interiors. Whether you own a beautiful resort property in the gated <strong className="font-semibold text-foreground">Encanterra</strong> community or a spacious family home in <strong className="font-semibold text-foreground">Johnson Ranch</strong>, a custom bathroom remodel is one of the most reliable ways to improve comfort, safety, and home equity. If you are seeking an expert <strong className="font-semibold text-foreground">bathroom remodel san tan valley</strong>, a trusted <strong className="font-semibold text-foreground">bathroom remodeling san tan valley</strong>, or a premium <strong className="font-semibold text-foreground">bath remodeler in san tan valley</strong>, ARZ Home Remodeling is at your service.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At ARZ Home Remodeling, we specialize in high-end <strong className="font-semibold text-foreground">bathroom remodeling in San Tan Valley, AZ</strong>: delivering custom walk-in tiled showers, zero-threshold safety entryways, and premium master bathroom transformations across <strong className="font-semibold text-foreground">85140 and 85143</strong>. We are a licensed & insured residential remodeling firm, ensuring expert craftsmanship, code-compliant plumbing, and fixed-price contracts.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Resort-Style Upgrades in Encanterra:</strong> Resort homes require a high degree of luxury and clean finishing. We specialize in retrofitting master baths with premium zero-threshold linear drain showers, custom wood double vanities with natural stone countertops, freestanding soaking tubs, and custom smart ambient LED backlit mirrors. We ensure complete HOA compliance regarding company registration, gate codes, and dumpster placements.
-            </p>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              <strong className="font-semibold text-foreground">Pinal County Permitting & Building Safety:</strong> Any structural framing modifications (like removing a wall) or mechanical relocations (like moving a toilet plumbing stack) require a permit through the <strong className="font-semibold text-foreground">Pinal County Planning & Development Department</strong> (located in Florence, AZ). ARZ Home Remodeling manages the entire drafting, engineering, permit submission, and county inspections pipeline, ensuring absolute safety and structural code compliance.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">San Tan Valley homes feature spacious, modern floor plans that deserve matching custom interiors.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Whether you own a beautiful resort property in the gated <strong className="font-semibold text-foreground">Encanterra</strong> community or a spacious family home in <strong className="font-semibold text-foreground">Johnson Ranch</strong>, a custom bathroom remodel is one of the most reliable ways to improve comfort, safety, and home equity.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">If you are seeking an expert <strong className="font-semibold text-foreground">bathroom remodel san tan valley</strong>, a trusted <strong className="font-semibold text-foreground">bathroom remodeling san tan valley</strong>, or a premium <strong className="font-semibold text-foreground">bath remodeler in san tan valley</strong>, ARZ Home Remodeling is at your service.</p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">At ARZ Home Remodeling, we specialize in high-end <strong className="font-semibold text-foreground">bathroom remodeling in San Tan Valley, AZ</strong>: delivering custom walk-in tiled showers, zero-threshold safety entryways, and premium master bathroom transformations across <strong className="font-semibold text-foreground">85140 and 85143</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We are a licensed & insured residential remodeling firm, ensuring expert craftsmanship, code-compliant plumbing, and written contracts.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Resort-Style Upgrades in Encanterra</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Resort homes require a high degree of luxury and clean finishing.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We specialize in retrofitting master baths with premium zero-threshold linear drain showers, custom wood double vanities with natural stone countertops, freestanding soaking tubs, and custom smart ambient LED backlit mirrors.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We ensure complete HOA compliance regarding company registration, gate codes, and dumpster placements.</p>
+            <h3 className="font-serif text-xl font-semibold text-foreground mb-3">Pinal County Permitting & Building Safety</h3>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Any structural framing modifications (like removing a wall) or mechanical relocations (like moving a toilet plumbing stack) require a permit through the <strong className="font-semibold text-foreground">Pinal County Planning & Development Department</strong> (located in Florence, AZ).</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">ARZ Home Remodeling manages the entire drafting, engineering, permit submission, and county inspections pipeline, ensuring absolute safety and structural code compliance.</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
                 <a href={`tel:${siteConfig.phoneClean}`} className="flex items-center gap-2">
@@ -226,15 +222,14 @@ export default function SanTanValleyPage() {
             <h2 className="font-serif text-3xl font-semibold mb-6 text-foreground">
               San Tan Valley Scenery & Recent Renovations
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              San Tan Valley is a thriving, picturesque community situated near <strong className="font-semibold text-foreground">San Tan Mountain Regional Park</strong>, <strong className="font-semibold text-foreground">Encanterra Golf Club</strong>, and the famous <strong className="font-semibold text-foreground">Schnepf Farms</strong>. The beautiful desert landscapes inspire many of our rustic modern designs. Homes in newer developments like <strong className="font-semibold text-foreground">San Tan Heights</strong>, <strong className="font-semibold text-foreground">Pecan Creek</strong>, and <strong className="font-semibold text-foreground">Skyline Ranch</strong> benefit significantly from our professional hard water scaling defense systems.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">San Tan Valley is a thriving, picturesque community situated near <strong className="font-semibold text-foreground">San Tan Mountain Regional Park</strong>, <strong className="font-semibold text-foreground">Encanterra Golf Club</strong>, and the famous <strong className="font-semibold text-foreground">Schnepf Farms</strong>.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">The beautiful desert landscapes inspire many of our rustic modern designs.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">Homes in newer developments like <strong className="font-semibold text-foreground">San Tan Heights</strong>, <strong className="font-semibold text-foreground">Pecan Creek</strong>, and <strong className="font-semibold text-foreground">Skyline Ranch</strong> benefit significantly from our professional hard water scaling defense systems.</p>
             <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
               Recent San Tan Valley Project Highlight:
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              We recently completed a luxury master suite remodel in an Encanterra resort home. We removed a cramped corner fiberglass shower and outdated builder-grade garden tub, expanding the footprint to construct a massive double-entry custom walk-in shower with linear drains, integrated heated floor systems, custom oak double vanities with quartzite tops, and floor-to-ceiling textured porcelain tiles, utilizing stain-resistant epoxy grout.
-            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-6">We recently completed a luxury master suite remodel in an Encanterra resort home.</p>
+<p className="text-muted-foreground text-lg leading-relaxed mb-6">We removed a cramped corner fiberglass shower and outdated builder-grade garden tub, expanding the footprint to construct a massive double-entry custom walk-in shower with linear drains, integrated heated floor systems, custom oak double vanities with quartzite tops, and floor-to-ceiling textured porcelain tiles, utilizing stain-resistant epoxy grout.</p>
           </div>
         </section>
 
@@ -251,10 +246,10 @@ export default function SanTanValleyPage() {
               {services.map((svc) => (
                 <div key={svc.title} className="bg-background rounded-2xl p-8 border border-border flex flex-col">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.price}</span>
+                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">{svc.label}</span>
                   </div>
                   <h3 className="font-serif text-xl font-semibold text-foreground mb-3">{svc.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6">{svc.description}</p>
+                  <ShortParagraphs text={svc.description} className="text-muted-foreground text-sm leading-relaxed flex-1 mb-6 mb-3 last:mb-0" />
                   <Link
                     href={svc.href}
                     className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:underline mt-auto"
@@ -282,31 +277,8 @@ export default function SanTanValleyPage() {
                   <pt.icon className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">{pt.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{pt.body}</p>
+                    <ShortParagraphs text={pt.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                   </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* COST GUIDE */}
-        <section className="py-16 lg:py-24 bg-background border-t border-border">
-          <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
-            <div className="text-center mb-12">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Transparent Pricing</span>
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mt-4 text-foreground">
-                San Tan Valley Bathroom Remodel Cost Guide
-              </h2>
-            </div>
-            <div className="grid sm:grid-cols-2 gap-4 mb-8">
-              {pricingTiers.map((tier) => (
-                <div key={tier.label} className="bg-secondary rounded-2xl p-6 border border-border flex justify-between items-center gap-4">
-                  <div>
-                    <p className="font-semibold text-foreground">{tier.label}</p>
-                    <p className="text-muted-foreground text-sm">{tier.detail}</p>
-                  </div>
-                  <span className="text-primary font-bold text-lg whitespace-nowrap">{tier.range}</span>
                 </div>
               ))}
             </div>
@@ -327,7 +299,7 @@ export default function SanTanValleyPage() {
                 <div key={step.step} className="bg-background rounded-2xl p-6 border border-border">
                   <span className="text-4xl font-bold text-primary/20">{step.step}</span>
                   <h3 className="font-semibold text-foreground mt-2 mb-2">{step.title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{step.body}</p>
+                  <ShortParagraphs text={step.body} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
                 </div>
               ))}
             </div>

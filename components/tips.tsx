@@ -7,6 +7,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
+import ShortParagraphs from "@/components/short-paragraphs";
 const tips = [
   {
     icon: Lightbulb,
@@ -75,9 +76,7 @@ export default function Tips({
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-semibold mb-4 text-foreground">
             {title}
           </h2>
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-            {description}
-          </p>
+          <ShortParagraphs text={description} className="text-muted-foreground text-lg max-w-3xl mx-auto mb-3 last:mb-0" />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
@@ -96,9 +95,7 @@ export default function Tips({
                 <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">
                   {normalizedTip.title}
                 </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {normalizedTip.description}
-                </p>
+                <ShortParagraphs text={normalizedTip.description} className="text-muted-foreground text-sm leading-relaxed mb-3 last:mb-0" />
               </div>
             );
           })}
