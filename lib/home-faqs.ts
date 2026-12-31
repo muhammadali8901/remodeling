@@ -3,11 +3,6 @@ export type HomeFaq = { question: string; answer: string };
 /** Homepage + FAQ schema (plain text for JSON-LD; HTML for UI) */
 export const homeFaqs: HomeFaq[] = [
   {
-    question: "How much does bathroom remodeling cost in Chandler, AZ?",
-    answer:
-      "Bathroom remodeling costs depend on the size of your bathroom, the materials you choose, and whether you're planning a simple update or a complete bathroom renovation. We provide free consultations to discuss your goals and budget.",
-  },
-  {
     question: "How long does a bathroom remodel usually take?",
     answer:
       "Project timelines vary depending on the scope of work. Smaller bathroom updates may take less time, while complete bath renovation projects typically require additional planning, design, and installation.",
@@ -30,7 +25,7 @@ export const homeFaqs: HomeFaq[] = [
   {
     question: "Can you help with bathroom design and material selection?",
     answer:
-      "Absolutely. We help homeowners choose layouts, tile, vanities, fixtures, lighting, and finishes that match their style, space, and budget.",
+      "Absolutely. We help homeowners choose layouts, tile, vanities, fixtures, lighting, and finishes that match their style, space, and everyday needs.",
   },
   {
     question: "What materials work best for Arizona bathrooms?",

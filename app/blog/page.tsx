@@ -187,7 +187,9 @@ function BlogHubSchema({ posts }: { posts: Awaited<ReturnType<typeof getPublishe
 }
 
 export default async function BlogPage() {
-  const posts = await getPublishedPosts()
+  const posts = (await getPublishedPosts()).filter(
+    (post) => !/cost|price|pricing|budget/i.test(`${post.slug} ${post.title} ${post.excerpt ?? ""}`)
+  )
   const featuredPost = posts[0]
   const remainingPosts = posts.slice(1)
 

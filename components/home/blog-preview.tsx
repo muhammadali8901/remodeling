@@ -6,7 +6,9 @@ import { getPublishedPosts } from "@/lib/actions/blog";
 
 export default async function BlogPreview() {
   const posts = await getPublishedPosts();
-  const recentPosts = posts.slice(0, 3);
+  const recentPosts = posts
+    .filter((post) => !/cost|price|pricing|budget/i.test(`${post.slug} ${post.title} ${post.excerpt ?? ""}`))
+    .slice(0, 3);
 
   return (
     <section className="py-20 lg:py-32 bg-background border-t border-border/50">

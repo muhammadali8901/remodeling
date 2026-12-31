@@ -1,3 +1,4 @@
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Ruler, ShowerHead, Layers, LayoutGrid, Palette, Phone } from "lucide-react";
 
 const reasons = [
@@ -29,7 +30,7 @@ const reasons = [
     icon: Palette,
     title: "Personalized Bathroom Design",
     description:
-      "Whether you're planning a small bathroom remodel or a complete bathroom renovation, every design is customized to match your home's style, needs, and budget.",
+      "Whether you're planning a small bathroom remodel or a complete bathroom renovation, every design is customized to match your home's style and everyday needs.",
   },
   {
     icon: Phone,
@@ -51,7 +52,10 @@ export default function WhyChooseUs() {
             Why Homeowners Choose ARZ Home Remodeling
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed">
-            At ARZ Home Remodeling, we help Chandler homeowners create beautiful, functional bathrooms with personalized designs, quality craftsmanship, and a remodeling experience focused on your comfort from consultation to completion.
+            At ARZ Home Remodeling, we help Chandler homeowners create beautiful, functional bathrooms.
+          </p>
+          <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+            Personalized designs, quality craftsmanship, and a remodeling experience focused on your comfort from consultation to completion.
           </p>
         </div>
 
@@ -65,7 +69,7 @@ export default function WhyChooseUs() {
                 <reason.icon className="w-7 h-7 text-primary group-hover:text-primary-foreground transition-colors" />
               </div>
               <h3 className="font-serif text-xl font-bold mb-3 text-foreground">{reason.title}</h3>
-              <p className="text-muted-foreground leading-relaxed text-sm">{reason.description}</p>
+              <ShortParagraphs text={reason.description} className="text-muted-foreground leading-relaxed text-sm mb-3 last:mb-0" />
             </div>
           ))}
         </div>

@@ -1,3 +1,4 @@
+import ShortParagraphs from "@/components/short-paragraphs";
 import { Phone, Ruler, HardHat, Sparkles } from "lucide-react";
 
 const steps = [
@@ -13,7 +14,7 @@ const steps = [
     icon: Ruler,
     title: "Custom Bathroom Design",
     description:
-      "Choose the perfect layout, walk-in shower, vanity, tile, and finishes for your bathroom renovation. We'll help create a design that fits your style, space, and budget.",
+      "Choose the perfect layout, walk-in shower, vanity, tile, and finishes for your bathroom renovation. We'll help create a design that fits your style, space, and priorities.",
   },
   {
     number: "03",
@@ -61,7 +62,7 @@ export default function ProcessSection() {
                   <step.icon className="w-8 h-8 text-accent" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold mb-3 text-background">{step.title}</h3>
-                <p className="text-background/60 text-sm leading-relaxed">{step.description}</p>
+                <ShortParagraphs text={step.description} className="text-background/60 text-sm leading-relaxed mb-3 last:mb-0" />
               </div>
             </div>
           ))}
