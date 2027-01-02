@@ -22,9 +22,8 @@ import { Button } from "@/components/ui/button";
 import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
-  title: "Shower Remodeling Chandler AZ | Walk-In Showers & ARZ Home",
-  description:
-    "Shower remodeling in Chandler, AZ: walk-in shower installation, tub-to-shower conversion, tile, glass, benches, niches, and accessible features. Call (480) 806-1275.",
+  title: "Arizona Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Arizona? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "shower remodeling Chandler AZ",
     "walk-in shower company services",
@@ -763,6 +762,13 @@ export default function ShowerRemodelingPage() {
           </div>
         </section>
 
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Arizona for 2027</h2>
+          <p className="mt-3">Homeowners search for Arizona shower remodeling, shower remodeling Arizona and shower remodeling services Arizona when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses walk-in shower installation services, accessible shower remodeling Arizona and accessible shower installation Arizona during a project consultation.</p>
+          <p className="mt-3">Ask about acrylic shower installers and shower renovation near me when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
       </main>
       <Footer />

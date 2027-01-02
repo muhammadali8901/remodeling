@@ -27,9 +27,8 @@ import LocalTrust from "@/components/home/local-trust";
 import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
-  title: "Bathroom Remodeling in Mesa, AZ | ARZ Home Remodeling",
-  description:
-    "Bathroom remodeling in Mesa, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
+  title: "Mesa Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Mesa? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "bathroom remodeling Mesa AZ",
     "bathroom remodel Mesa AZ",
@@ -622,6 +621,13 @@ export default function MesaBathroomRemodelingPage() {
         <Testimonials />
 
         {/* CONTACT */}
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Mesa for 2027</h2>
+          <p className="mt-3">Homeowners search for bathroom remodel Mesa, bathroom remodeling Mesa and bathroom remodeling in Mesa when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses Mesa bathroom remodeling, bathroom remodel Mesa AZ and bathroom remodeling Mesa AZ during a project consultation.</p>
+          <p className="mt-3">Ask about shower remodeling Mesa, shower remodeling services Mesa and tub to shower conversion Mesa when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
 
         {/* FINAL CTA */}

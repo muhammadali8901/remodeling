@@ -36,9 +36,8 @@ import LocalTrust from "@/components/home/local-trust";
 import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
-  title: "Bathroom Remodeling in Queen Creek, AZ | ARZ Home Remodeling",
-  description:
-    "Quality bathroom remodeling in Queen Creek, AZ. Walk-in showers, tub-to-shower conversions, vanities, tile, primary & guest baths. Free estimate.",
+  title: "Queen Creek Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Queen Creek? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "Bathroom Remodeling Queen Creek AZ",
     "bathroom remodel Queen Creek",
@@ -876,6 +875,13 @@ export default function QueenCreekBathroomRemodelingPage() {
         <Testimonials />
 
         {/* SECTION 14: LEADSMART FORM & CONTACT ESTIMATE */}
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Queen Creek for 2027</h2>
+          <p className="mt-3">Homeowners search for bathroom remodeling Queen Creek, bathroom remodel Queen Creek and Queen Creek bathroom remodeling when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses shower remodeling services Queen Creek, shower remodeling Queen Creek and Queen Creek shower remodeling during a project consultation.</p>
+          <p className="mt-3">Ask about tile shower installation Queen Creek, tub to shower conversion Queen Creek and bathroom remodeling companies in Queen Creek when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
 
         {/* SECTION 15: FINAL CTA */}

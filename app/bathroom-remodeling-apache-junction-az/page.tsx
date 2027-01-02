@@ -38,9 +38,8 @@ import LocalTrust from "@/components/home/local-trust";
 import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
-  title: "Bathroom Remodeling Apache Junction AZ | ARZ Home Remodeling",
-  description:
-    "Bathroom remodeling in Apache Junction, AZ for walk-in showers, tub conversions, tile, vanities, accessible upgrades, and complete bathroom renovations.",
+  title: "Apache Junction Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Apache Junction? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "bathroom remodeling Apache Junction AZ",
     "bathroom remodel Apache Junction",
@@ -842,6 +841,13 @@ export default function ApacheJunctionPage() {
         <Testimonials />
 
         {/* SECTION 13: LEADSMART FORM & CONTACT */}
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Apache Junction for 2027</h2>
+          <p className="mt-3">Homeowners search for bath remodeling Apache Junction, bathtub remodeling in Apache Junction and Apache Junction bathtub remodeling when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses bathroom renovation company in Apache Junction, tub remodeling Apache Junction and shower remodeling in Apache Junction during a project consultation.</p>
+          <p className="mt-3">Ask about Apache Junction bathroom remodeling contractor and Apache Junction bathroom remodeling service when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
 
         {/* SECTION 14: FINAL CTA */}

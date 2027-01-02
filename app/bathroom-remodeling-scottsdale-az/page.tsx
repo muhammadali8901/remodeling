@@ -23,7 +23,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-export const metadata: Metadata = {title: "Bathroom Remodeling in Scottsdale, AZ | ARZ Home Remodeling",description: "Bathroom remodeling in Scottsdale, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
+export const metadata: Metadata = {title: "Scottsdale Bathroom Remodeling 2027 | Call (480) 806-1275",description: "Planning a bathroom remodel in Scottsdale? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   openGraph: {title: "Bathroom Remodeling in Scottsdale, AZ | ARZ Home Remodeling",description: "Bathroom remodeling in Scottsdale, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
     url: `${siteConfig.url}/bathroom-remodeling-scottsdale-az/`,
     type: "website",
@@ -211,6 +211,13 @@ export default function ScottsdalePage() {
         
         <ServiceFAQ faqs={scottsdaleFaqs} />
         <Testimonials />
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Scottsdale for 2027</h2>
+          <p className="mt-3">Homeowners search for Scottsdale bathroom remodel, bathroom remodel Scottsdale and bathroom remodeling Scottsdale when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses Scottsdale bathroom remodeling, bathroom remodel Scottsdale AZ and bathroom remodeling Scottsdale AZ during a project consultation.</p>
+          <p className="mt-3">Ask about bathroom renovations Scottsdale AZ, bathroom remodel Scottsdale Arizona and bath remodeling Scottsdale AZ when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
         
         <ServiceCTA

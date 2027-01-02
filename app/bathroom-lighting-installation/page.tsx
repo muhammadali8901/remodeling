@@ -20,8 +20,8 @@ const ServiceAreas = dynamic(() => import("@/components/home/service-areas"));
 const SubServices = dynamic(() => import("@/components/sub-services"));
 
 export const metadata: Metadata = {
-  title: "Bathroom Lighting Installation Chandler AZ | ARZ Home",
-  description: "Bathroom lighting installation in Chandler, AZ for vanity, recessed, and layered lighting updates. Discuss your bathroom plan with ARZ.",
+  title: "Arizona Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Arizona? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   openGraph: {
     title: "Bathroom Lighting Installation Chandler AZ | ARZ Home",
     description: "Bathroom lighting installation in Chandler, AZ for vanity, recessed, and layered lighting updates. Discuss your bathroom plan with ARZ.",
@@ -191,6 +191,13 @@ export default function BathroomLightingInstallationPage() {
           description="Get a free consultation with premium lighting layout planning and upfront estimates." 
         />
 
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Arizona for 2027</h2>
+          <p className="mt-3">Homeowners search for bathroom lighting contractor and bathroom lighting upgrades near me when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses bathroom lighting installation Arizona during a project consultation.</p>
+          <p className="mt-3">Ask about lighting upgrades for bathroom remodeling when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
       </main>
       <Footer />

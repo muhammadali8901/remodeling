@@ -20,7 +20,7 @@ const Tips = dynamic(() => import("@/components/tips"));
 const ContactSection = dynamic(() => import("@/components/home/contact-section"));
 const SubServices = dynamic(() => import("@/components/sub-services"));
 
-export const metadata: Metadata = {title: "ADA Bathroom Remodeling Chandler AZ | Senior Safety - ARZ",description: "Safe, beautiful walk-in showers in Chandler & Mesa. Certified ADA modifications, senior-safe tub conversions, & grab bars. Get a free estimate today!",
+export const metadata: Metadata = {title: "Arizona Bathroom Remodeling 2027 | Call (480) 806-1275",description: "Planning a bathroom remodel in Arizona? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   openGraph: {title: "ADA Bath Remodel | Chandler AZ Bathroom Remodeling",description: "Bathroom remodeling service in Chandler, AZ by ARZ. Explore ada bath remodel, custom showers, tile, vanities, clear written scope, and free estimates.",
     url: `${siteConfig.url}/ada-bathroom-remodeling/`,
     type: "website",
@@ -105,7 +105,7 @@ export default function ADAPage() {
             { number: "01", icon: "Layout", title: "Safety Audit", description: "We assess your current bathroom for hazards and identify necessary mobility modifications." },
             { number: "02", icon: "Ruler", title: "Custom Design", description: "Create a layout that maximizes accessibility while matching your home's aesthetic." },
             { number: "03", icon: "ShieldCheck", title: "Expert Install", description: "Professional installation of grab bars, non slip flooring, and accessible fixtures." },
-            { number: "04", icon: "Sparkles", title: "Quality Check", description: "We test all features to ensure they meet 2026 safety and accessibility standards." }
+            { number: "04", icon: "Sparkles", title: "Quality Check", description: "We test all features to ensure they meet 2027 safety and accessibility standards." }
           ]}
         />
 
@@ -178,6 +178,13 @@ export default function ADAPage() {
 
         <ServiceFAQ faqs={faqs} />
         <Testimonials category="ada-bathroom-remodeling" />
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Arizona for 2027</h2>
+          <p className="mt-3">Homeowners search for ADA bathroom remodel Arizona and accessible shower remodeling Arizona when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses accessible bathroom remodeling Arizona during a project consultation.</p>
+          <p className="mt-3">Ask about accessible shower installation Arizona when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
       </main>
       <Footer />

@@ -12,8 +12,8 @@ import BelowFoldLoader from "@/components/home/below-fold-loader";
 import BlogPreview from "@/components/home/blog-preview";
 
 export const metadata: Metadata = {
-  title: "Bathroom Remodeling in Chandler, AZ | Custom Showers & Tile",
-  description: "Upgrade your bathroom with custom remodeling, shower renovations, tile installation, and vanity solutions in Chandler, AZ. Call now for a free consultation.",
+  title: "Chandler Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Chandler? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "bathroom remodeling in chandler, AZ",
     "bathroom remodeling chandler",
@@ -57,6 +57,13 @@ export default function HomePage() {
       <main id="main-content" role="main">
         <Hero />
         <BelowFoldLoader />
+      
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom renovation services in Arizona for 2027</h2>
+          <p className="mt-3">Homeowners compare a bathroom remodeling company, bathroom remodeling contractor and bathroom renovation company before they call.</p>
+          <p className="mt-3">We discuss bath remodeling, bathroom remodeling near me searches and shower remodeling in Arizona.</p>
+          <p className="mt-3">Call (480) 806-1275 to talk through your bathroom project.</p>
+        </section>
       </main>
       <Footer />
     </>

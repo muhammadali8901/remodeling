@@ -28,9 +28,8 @@ import LocalTrust from "@/components/home/local-trust";
 import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
-  title: "Bathroom Remodeling in Phoenix, AZ | ARZ Home Remodeling",
-  description:
-    "Bathroom remodeling in Phoenix, AZ for showers, tubs, tile, vanities, flooring and complete bathroom updates. Request a free project estimate.",
+  title: "Phoenix Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Phoenix? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "bathroom remodeling Phoenix AZ",
     "bathroom remodel Phoenix AZ",
@@ -978,6 +977,13 @@ export default function PhoenixBathroomRemodelingPage() {
         <Testimonials />
 
         {/* CONTACT */}
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Phoenix for 2027</h2>
+          <p className="mt-3">Homeowners search for bathroom remodel Phoenix, bathroom remodeling Phoenix and bathroom remodeling in Phoenix when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses Phoenix bathroom remodeling, bathroom remodeling Phoenix AZ and a Phoenix bathroom remodeling service during a project consultation.</p>
+          <p className="mt-3">Ask about shower remodeling Phoenix, Phoenix shower remodeling and bathroom renovations Phoenix when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
 
         {/* SECTION 23: FINAL CTA */}

@@ -31,9 +31,8 @@ import { Button } from "@/components/ui/button";
 import ShortParagraphs from "@/components/short-paragraphs";
 
 export const metadata: Metadata = {
-  title: "Tub to Shower Conversion Chandler AZ | Free Estimate",
-  description:
-    "Replace your bathtub with a walk-in shower in Chandler, AZ. Choose custom tile, glass, storage and low-threshold options. Get an estimate.",
+  title: "Arizona Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Arizona? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "tub to shower conversion Chandler AZ",
     "tub to shower conversion Chandler",
@@ -1171,6 +1170,13 @@ export default function TubToShowerConversionPage() {
         </section>
 
         {/* 21. CONTACT SECTION WITH LEADSMART FORM & CALL INFO */}
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Arizona for 2027</h2>
+          <p className="mt-3">Homeowners search for tub to shower conversion service and tub to shower conversion Arizona when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses tub to shower conversion Mesa, tub to shower conversion Gilbert and tub to shower conversion Chandler during a project consultation.</p>
+          <p className="mt-3">Ask about tub to shower conversion Queen Creek and tub to shower conversion Phoenix when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
       </main>
       <Footer />

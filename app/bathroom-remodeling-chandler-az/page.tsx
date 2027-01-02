@@ -25,9 +25,8 @@ import {
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
-  title: "Bathroom Remodeling Chandler AZ | ARZ Home Remodeling",
-  description:
-    "Bathroom remodeling in Chandler, AZ for showers, tub conversions, tile, vanities, flooring, and complete bathroom renovations. Call (480) 806-1275.",
+  title: "Chandler Bathroom Remodeling 2027 | Call (480) 806-1275",
+  description: "Planning a bathroom remodel in Chandler? See shower, tub, tile and vanity options, then call (480) 806-1275 to discuss your project.",
   keywords: [
     "bathroom remodeling in chandler, AZ",
     "bathroom remodeling chandler",
@@ -1010,6 +1009,13 @@ export default function ChandlerBathroomRemodelingPage() {
         </section>
 
         {/* CONTACT SECTION WITH FORM */}
+        
+        <section className="mx-auto max-w-5xl px-4 py-10">
+          <h2 className="text-2xl font-semibold">Bathroom remodeling help in Chandler for 2027</h2>
+          <p className="mt-3">Homeowners search for bathroom remodel Chandler, bathroom remodeling Chandler and bathroom remodel Chandler AZ when they want a clearer plan.</p>
+          <p className="mt-3">Our team also discusses Chandler bathroom remodeling, bathroom remodeling services Chandler and a bathroom remodeling contractor Chandler during a project consultation.</p>
+          <p className="mt-3">Ask about home remodeling Chandler, home remodeling Chandler AZ and shower remodeling services Chandler when you call (480) 806-1275.</p>
+        </section>
         <ContactSection />
       </main>
       <Footer />
